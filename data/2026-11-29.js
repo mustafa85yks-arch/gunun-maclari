@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-28T15:50:29+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-28T20:17:39+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-29",
- "generatedAt": "2026-11-28T15:50:29+03:00",
+ "generatedAt": "2026-11-28T20:17:39+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -1355,6 +1355,7 @@ GM_REGISTER_DAY({
    "competitionId": "bundesliga",
    "kickoff": "2026-11-29T17:30:00+03:00",
    "broadcasters": [
+    "Idman TV Youtube",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
