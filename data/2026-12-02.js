@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-02",
- "generatedAt": "2026-11-29T16:08:36+03:00",
+ "generatedAt": "2026-11-29T20:22:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -140,6 +140,74 @@ GM_REGISTER_DAY({
    "away": "Utah Jazz"
   },
   {
+   "id": "se-499513",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-02T13:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kahramanmaraş İstiklal",
+   "away": "Erzurumspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499514",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-02T14:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Eskişehir Anadolu Spor",
+   "away": "Samsunspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499515",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-02T15:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karacabey Bld.",
+   "away": "Çorum FK",
+   "turkish": true
+  },
+  {
+   "id": "se-499516",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-02T18:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kocaelispor",
+   "away": "Serik Bld.",
+   "turkish": true
+  },
+  {
    "id": "se-498977",
    "sport": "futbol",
    "competition": "Almanya Kupasi DFB Pokal",
@@ -172,6 +240,23 @@ GM_REGISTER_DAY({
    "away": "Leipzig"
   },
   {
+   "id": "se-499517",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-02T20:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Amedspor",
+   "away": "Karşıyaka",
+   "turkish": true
+  },
+  {
    "id": "se-496984",
    "sport": "futbol",
    "competition": "İspanya La Liga",
@@ -188,22 +273,6 @@ GM_REGISTER_DAY({
    "away": "Real Madrid"
   },
   {
-   "id": "se-499116",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-02T22:30:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Manchester City",
-   "away": "Leeds United"
-  },
-  {
    "id": "se-499115",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -218,6 +287,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Liverpool",
    "away": "Sunderland"
+  },
+  {
+   "id": "se-499116",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-02T22:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Manchester City",
+   "away": "Leeds United"
   },
   {
    "id": "se-499114",

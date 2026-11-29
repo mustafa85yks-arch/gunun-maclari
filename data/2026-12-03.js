@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-03",
- "generatedAt": "2026-11-29T16:08:36+03:00",
+ "generatedAt": "2026-11-29T20:22:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -172,6 +172,57 @@ GM_REGISTER_DAY({
    "away": "Minnesota TW"
   },
   {
+   "id": "se-499518",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-03T13:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bitlis 1916 FK",
+   "away": "Kasımpaşa",
+   "turkish": true
+  },
+  {
+   "id": "se-499519",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-03T15:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Eyüpspor",
+   "away": "Muşspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499520",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-03T18:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ankaragücü",
+   "away": "Gençlerbirliği",
+   "turkish": true
+  },
+  {
    "id": "se-497482",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -203,6 +254,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Al Hilal",
    "away": "Al Diriyah"
+  },
+  {
+   "id": "se-499521",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-03T20:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "Erciyes 38 FK",
+   "turkish": true
   },
   {
    "id": "se-497483",

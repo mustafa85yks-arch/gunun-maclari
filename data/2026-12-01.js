@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-01",
- "generatedAt": "2026-11-29T16:08:36+03:00",
+ "generatedAt": "2026-11-29T20:22:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -156,6 +156,40 @@ GM_REGISTER_DAY({
    "title": "Test Yayını İlk Seans"
   },
   {
+   "id": "se-499509",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-01T13:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gemlik Sümerbey",
+   "away": "Ç.Rizespor",
+   "turkish": true
+  },
+  {
+   "id": "se-499510",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-01T15:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gaziantep FK",
+   "away": "Aliağa FK",
+   "turkish": true
+  },
+  {
    "id": "se-498974",
    "sport": "motosiklet",
    "competition": "MotoGP",
@@ -172,6 +206,23 @@ GM_REGISTER_DAY({
    "title": "Test Yayını İkinci Seans"
   },
   {
+   "id": "se-499511",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-01T18:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Isparta 32 Spor",
+   "away": "Alanyaspor",
+   "turkish": true
+  },
+  {
    "id": "se-498975",
    "sport": "futbol",
    "competition": "Almanya Kupasi DFB Pokal",
@@ -186,6 +237,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Stuttgart",
    "away": "Dynamo Dresden"
+  },
+  {
+   "id": "se-499512",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-01T20:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karabük İY",
+   "away": "Konyaspor",
+   "turkish": true
   },
   {
    "id": "se-499225",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-11-29T16:08:36+03:00",
+ "generatedAt": "2026-11-29T20:22:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -201,6 +201,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Beşiktaş",
    "away": "Nilüfer Bld."
+  },
+  {
+   "id": "se-499622",
+   "sport": "futbol",
+   "competition": "Ukrayna Premier Ligi",
+   "competitionId": "ukrayna-premier-ligi",
+   "kickoff": "2026-12-04T19:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Shakhtar Donetsk",
+   "away": "Kryvbas"
   },
   {
    "id": "se-497156",

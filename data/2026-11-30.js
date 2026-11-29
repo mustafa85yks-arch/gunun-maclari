@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-30",
- "generatedAt": "2026-11-29T16:08:36+03:00",
+ "generatedAt": "2026-11-29T20:22:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -351,22 +351,6 @@ GM_REGISTER_DAY({
    "away": "Slovenya"
   },
   {
-   "id": "se-498172",
-   "sport": "basketbol",
-   "competition": "FIBA Dünya Kupasi Elemeleri",
-   "competitionId": "fiba-dunya-kupasi-elemeleri",
-   "kickoff": "2026-11-30T20:30:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "İsrail",
-   "away": "Letonya"
-  },
-  {
    "id": "se-494445",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -382,6 +366,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Lecce",
    "away": "Atalanta"
+  },
+  {
+   "id": "se-498172",
+   "sport": "basketbol",
+   "competition": "FIBA Dünya Kupasi Elemeleri",
+   "competitionId": "fiba-dunya-kupasi-elemeleri",
+   "kickoff": "2026-11-30T20:30:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İsrail",
+   "away": "Letonya"
   },
   {
    "id": "se-497155",

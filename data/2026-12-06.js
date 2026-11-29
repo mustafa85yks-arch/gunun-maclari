@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-11-29T16:08:36+03:00",
+ "generatedAt": "2026-11-29T20:22:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -78,21 +78,122 @@ GM_REGISTER_DAY({
    "away": "Niksar Bld."
   },
   {
-   "id": "se-498625",
+   "id": "se-499540",
    "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-06T13:30:00+03:00",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T13:00:00+03:00",
    "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
+    "Yaay"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Batman Petrol",
-   "away": "Keçiörengücü",
+   "home": "Muşspor",
+   "away": "Isparta 32 Spor",
+   "turkish": true
+  },
+  {
+   "id": "se-499541",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "52 Orduspor",
+   "away": "Karacabey Bld.",
+   "turkish": true
+  },
+  {
+   "id": "se-499542",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "24 Erzincanspor",
+   "away": "Ankaragücü",
+   "turkish": true
+  },
+  {
+   "id": "se-499543",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ankara Demir",
+   "away": "Serik Bld.",
+   "turkish": true
+  },
+  {
+   "id": "se-499544",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 3"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kütahyaspor",
+   "away": "Kahramanmaraş İstiklal",
+   "turkish": true
+  },
+  {
+   "id": "se-499545",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gebzespor",
+   "away": "Aliağa FK",
+   "turkish": true
+  },
+  {
+   "id": "se-497160",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-06T13:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Erzurumspor",
+   "away": "Kocaelispor",
    "turkish": true
   },
   {
@@ -114,20 +215,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497160",
+   "id": "se-498625",
    "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
    "kickoff": "2026-12-06T13:30:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 1"
+    "TRT Spor",
+    "beIN CONNECT"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Erzurumspor",
-   "away": "Kocaelispor",
+   "home": "Batman Petrol",
+   "away": "Keçiörengücü",
    "turkish": true
   },
   {
@@ -211,20 +313,54 @@ GM_REGISTER_DAY({
    "away": "Preston"
   },
   {
-   "id": "se-493824",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
-   "kickoff": "2026-12-06T15:30:00+03:00",
+   "id": "se-499546",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T15:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "Yaay"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Anadolu Efes",
-   "away": "Türk Telekom",
+   "home": "Kırklarelispor",
+   "away": "Adana 01 FK",
+   "turkish": true
+  },
+  {
+   "id": "se-499548",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-12-06T15:30:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karşıyaka",
+   "away": "Eskişehirspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499547",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T15:30:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sakaryaspor",
+   "away": "İnegölspor",
    "turkish": true
   },
   {
@@ -242,6 +378,90 @@ GM_REGISTER_DAY({
    ],
    "home": "Wolfsburg",
    "away": "Magdeburg"
+  },
+  {
+   "id": "se-493824",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-06T15:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Anadolu Efes",
+   "away": "Türk Telekom",
+   "turkish": true
+  },
+  {
+   "id": "se-498626",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Muğlaspor",
+   "away": "Antalyaspor",
+   "turkish": true
+  },
+  {
+   "id": "se-497865",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray Daikin",
+   "away": "Kuzeyboru",
+   "turkish": true
+  },
+  {
+   "id": "se-497845",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Final Spor",
+   "away": "OGM Orman"
+  },
+  {
+   "id": "se-497846",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Balıkesir BB",
+   "away": "Ankaragücü"
   },
   {
    "id": "se-493323",
@@ -309,73 +529,6 @@ GM_REGISTER_DAY({
    "away": "Giresunspor"
   },
   {
-   "id": "se-497845",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Final Spor",
-   "away": "OGM Orman"
-  },
-  {
-   "id": "se-497846",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Balıkesir BB",
-   "away": "Ankaragücü"
-  },
-  {
-   "id": "se-497865",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Galatasaray Daikin",
-   "away": "Kuzeyboru",
-   "turkish": true
-  },
-  {
-   "id": "se-498626",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Muğlaspor",
-   "away": "Antalyaspor",
-   "turkish": true
-  },
-  {
    "id": "se-497847",
    "sport": "basketbol",
    "competition": "Basketbol 1. Ligi",
@@ -392,20 +545,20 @@ GM_REGISTER_DAY({
    "away": "Mersin Spor"
   },
   {
-   "id": "se-499332",
-   "sport": "futbol",
-   "competition": "Hollanda Eredivisie",
-   "competitionId": "hollanda-eredivisie",
+   "id": "se-497848",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "HT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Ajax",
-   "away": "Utrecht"
+   "home": "Darüşşafaka",
+   "away": "Gaziantep Basket"
   },
   {
    "id": "se-497867",
@@ -425,20 +578,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497848",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
+   "id": "se-499332",
+   "sport": "futbol",
+   "competition": "Hollanda Eredivisie",
+   "competitionId": "hollanda-eredivisie",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "broadcasters": [
-    "HT Spor"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Darüşşafaka",
-   "away": "Gaziantep Basket"
+   "home": "Ajax",
+   "away": "Utrecht"
   },
   {
    "id": "se-499070",
@@ -570,38 +723,20 @@ GM_REGISTER_DAY({
    "away": "TED Kocaeli"
   },
   {
-   "id": "se-498627",
+   "id": "se-497163",
    "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
    "kickoff": "2026-12-06T19:00:00+03:00",
    "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Bursaspor",
-   "away": "Boluspor",
-   "turkish": true
-  },
-  {
-   "id": "se-497869",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
-   "kickoff": "2026-12-06T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "THY",
-   "away": "Zeren Spor",
+   "home": "Trabzonspor",
+   "away": "Çorum FK",
    "turkish": true
   },
   {
@@ -622,20 +757,38 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497163",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
+   "id": "se-497869",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
    "kickoff": "2026-12-06T19:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 1"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Trabzonspor",
-   "away": "Çorum FK",
+   "home": "THY",
+   "away": "Zeren Spor",
+   "turkish": true
+  },
+  {
+   "id": "se-498627",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-06T19:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bursaspor",
+   "away": "Boluspor",
    "turkish": true
   },
   {
