@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T00:31:47+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-30",
- "generatedAt": "2026-11-29T20:22:04+03:00",
+ "generatedAt": "2026-11-30T00:31:47+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-11-30"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -72,6 +80,25 @@ GM_REGISTER_DAY({
    ],
    "home": "Utah Jazz",
    "away": "Phoenix Suns"
+  },
+  {
+   "id": "se-499425",
+   "sport": "padel",
+   "competition": "Premier Padel Kadınlar Yarı Final",
+   "competitionId": "premier-padel-kadinlar-yari-final",
+   "kickoff": "2026-11-30T01:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Prieto/Fallada",
+   "away": "Martin/Fernandez",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-499443",
@@ -172,6 +199,25 @@ GM_REGISTER_DAY({
    "away": "Gimnasia Mendoza"
   },
   {
+   "id": "se-499426",
+   "sport": "padel",
+   "competition": "Premier Padel Erkekler Yarı Final",
+   "competitionId": "premier-padel-erkekler-yari-final",
+   "kickoff": "2026-11-30T03:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Alfonso/Libaak",
+   "away": "Jofre/Esbri",
+   "tags": [
+    "yari-final"
+   ]
+  },
+  {
    "id": "se-494903",
    "sport": "basketbol",
    "competition": "NBA",
@@ -202,6 +248,25 @@ GM_REGISTER_DAY({
    ],
    "home": "Sacramento Kings",
    "away": "Minnesota TW"
+  },
+  {
+   "id": "se-499428",
+   "sport": "padel",
+   "competition": "Premier Padel Erkekler Yarı Final",
+   "competitionId": "premier-padel-erkekler-yari-final",
+   "kickoff": "2026-11-30T07:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Coello/Tapia",
+   "away": "Bautista/Bergamini",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-497409",
@@ -286,6 +351,22 @@ GM_REGISTER_DAY({
    "away": "Bukovyna"
   },
   {
+   "id": "se-499224",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-11-30T19:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türk Telekom Gelişim",
+   "away": "İstanbul BB"
+  },
+  {
    "id": "se-497154",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -301,22 +382,6 @@ GM_REGISTER_DAY({
    "home": "Göztepe",
    "away": "Trabzonspor",
    "turkish": true
-  },
-  {
-   "id": "se-499224",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
-   "kickoff": "2026-11-30T19:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Türk Telekom Gelişim",
-   "away": "İstanbul BB"
   },
   {
    "id": "se-498170",
@@ -360,9 +425,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Lecce",
    "away": "Atalanta"
@@ -477,9 +543,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Cagliari",
    "away": "Milan"
@@ -494,9 +561,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Espanyol",
    "away": "Getafe"

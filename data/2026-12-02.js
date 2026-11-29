@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T20:22:04+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T00:31:47+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-02",
- "generatedAt": "2026-11-29T20:22:04+03:00",
+ "generatedAt": "2026-11-30T00:31:47+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-12-02"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -84,9 +92,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Houston Rockets",
    "away": "Toronto Raptors"
@@ -208,22 +217,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-498977",
-   "sport": "futbol",
-   "competition": "Almanya Kupasi DFB Pokal",
-   "competitionId": "almanya-kupasi-dfb-pokal",
-   "kickoff": "2026-12-02T20:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kaiserslautern",
-   "away": "Freiburg"
-  },
-  {
    "id": "se-498978",
    "sport": "futbol",
    "competition": "Almanya Kupasi DFB Pokal",
@@ -238,6 +231,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Bayer Leverkusen",
    "away": "Leipzig"
+  },
+  {
+   "id": "se-498977",
+   "sport": "futbol",
+   "competition": "Almanya Kupasi DFB Pokal",
+   "competitionId": "almanya-kupasi-dfb-pokal",
+   "kickoff": "2026-12-02T20:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kaiserslautern",
+   "away": "Freiburg"
   },
   {
    "id": "se-499517",
@@ -263,17 +272,19 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Real Sociedad",
    "away": "Real Madrid"
   },
   {
-   "id": "se-499115",
+   "id": "se-499113",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
    "competitionId": "premier-league",
@@ -285,8 +296,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Liverpool",
-   "away": "Sunderland"
+   "home": "Chelsea",
+   "away": "Crystal Palace"
   },
   {
    "id": "se-499116",
@@ -305,6 +316,22 @@ GM_REGISTER_DAY({
    "away": "Leeds United"
   },
   {
+   "id": "se-499115",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-02T22:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Liverpool",
+   "away": "Sunderland"
+  },
+  {
    "id": "se-499114",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -319,22 +346,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Hull City",
    "away": "Nottingham Forest"
-  },
-  {
-   "id": "se-499113",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-02T22:30:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Chelsea",
-   "away": "Crystal Palace"
   },
   {
    "id": "se-498979",
@@ -439,11 +450,13 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-12-02T23:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Barcelona",
    "away": "Atletico Madrid"
