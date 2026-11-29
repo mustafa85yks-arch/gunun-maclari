@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-03",
- "generatedAt": "2026-11-29T04:58:33+03:00",
+ "generatedAt": "2026-11-29T16:08:36+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -254,6 +254,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Bayern Münih",
    "away": "Paris"
+  },
+  {
+   "id": "se-499474",
+   "sport": "voleybol",
+   "competition": "CEV Kadinlar Şampiyonlar Ligi",
+   "competitionId": "cev-kadinlar-sampiyonlar-ligi",
+   "kickoff": "2026-12-03T22:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Paris Levallois",
+   "away": "Fenerbahçe Medicana"
   },
   {
    "id": "se-497486",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T04:58:33+03:00",
+ "generatedAt": "2026-11-29T16:08:36+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -202,7 +202,7 @@ GM_REGISTER_DAY({
   },
   {
    "id": "se-499360",
-   "sport": "kano",
+   "sport": "motor sporları",
    "competition": "MotoSurf Dünya Şampiyonasi",
    "competitionId": "motosurf-dunya-sampiyonasi",
    "kickoff": "2026-11-29T04:00:00+03:00",
@@ -288,22 +288,6 @@ GM_REGISTER_DAY({
    ]
   },
   {
-   "id": "se-499363",
-   "sport": "golf",
-   "competition": "Avustralya Championship",
-   "competitionId": "avustralya-championship",
-   "kickoff": "2026-11-29T06:00:00+03:00",
-   "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Avustralya"
-  },
-  {
    "id": "se-499428",
    "sport": "padel",
    "competition": "Premier Padel Erkekler Yarı Final",
@@ -338,6 +322,22 @@ GM_REGISTER_DAY({
    "title": "Gala"
   },
   {
+   "id": "se-499468",
+   "sport": "kano",
+   "competition": "MotoSurf Dünya Şampiyonasi",
+   "competitionId": "motosurf-dunya-sampiyonasi",
+   "kickoff": "2026-11-29T07:45:00+03:00",
+   "broadcasters": [
+    "Smart Spor 2",
+    "Spor Smart 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çin"
+  },
+  {
    "id": "se-497406",
    "sport": "basketbol",
    "competition": "FIBA Asya Kupasi Ön Eleme",
@@ -352,6 +352,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Fiji",
    "away": "Endonezya"
+  },
+  {
+   "id": "se-499446",
+   "sport": "motor sporları",
+   "competition": "MotoSurf Dünya Şampiyonasi",
+   "competitionId": "motosurf-dunya-sampiyonasi",
+   "kickoff": "2026-11-29T09:50:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çin"
   },
   {
    "id": "se-499209",
@@ -400,6 +415,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Kayseri Basket",
    "away": "TED Kolejliler"
+  },
+  {
+   "id": "se-499447",
+   "sport": "motor sporları",
+   "competition": "MotoSurf Dünya Şampiyonasi",
+   "competitionId": "motosurf-dunya-sampiyonasi",
+   "kickoff": "2026-11-29T10:45:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Shenzen"
   },
   {
    "id": "se-499268",
@@ -836,6 +866,7 @@ GM_REGISTER_DAY({
    "competitionId": "yelken-sail-gp",
    "kickoff": "2026-11-29T14:00:00+03:00",
    "broadcasters": [
+    "tabii Spor 6",
     "beIN SPORTS MAX 2"
    ],
    "verification": "tek_kaynak",
@@ -1056,6 +1087,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Adana BB",
    "away": "Turgutlu Bld."
+  },
+  {
+   "id": "se-499467",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-11-29T15:00:00+03:00",
+   "broadcasters": [
+    "Karşıyaka Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Uşakspor",
+   "away": "Karşıyaka",
+   "turkish": true
   },
   {
    "id": "se-494387",
@@ -2130,8 +2178,7 @@ GM_REGISTER_DAY({
    "competitionId": "brezilya-serie-a",
    "kickoff": "2026-11-29T22:00:00+03:00",
    "broadcasters": [
-    "Smart Spor 2",
-    "Spor Smart 2"
+    "D Smart Kanal 81"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -2222,6 +2269,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Almeria",
    "away": "Sporting Gijon"
+  },
+  {
+   "id": "se-499469",
+   "sport": "futbol",
+   "competition": "Arjantin Primera Division",
+   "competitionId": "arjantin-primera-division",
+   "kickoff": "2026-11-29T23:00:00+03:00",
+   "broadcasters": [
+    "Smart Spor 2",
+    "Spor Smart 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rosario Central",
+   "away": "Barracas Central"
   },
   {
    "id": "se-494898",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-02",
- "generatedAt": "2026-11-29T04:58:33+03:00",
+ "generatedAt": "2026-11-29T16:08:36+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -188,7 +188,7 @@ GM_REGISTER_DAY({
    "away": "Real Madrid"
   },
   {
-   "id": "se-499113",
+   "id": "se-499116",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
    "competitionId": "premier-league",
@@ -200,24 +200,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Chelsea",
-   "away": "Crystal Palace"
-  },
-  {
-   "id": "se-499114",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-02T22:30:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Hull City",
-   "away": "Nottingham Forest"
+   "home": "Manchester City",
+   "away": "Leeds United"
   },
   {
    "id": "se-499115",
@@ -236,7 +220,7 @@ GM_REGISTER_DAY({
    "away": "Sunderland"
   },
   {
-   "id": "se-499116",
+   "id": "se-499114",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
    "competitionId": "premier-league",
@@ -248,8 +232,24 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Manchester City",
-   "away": "Leeds United"
+   "home": "Hull City",
+   "away": "Nottingham Forest"
+  },
+  {
+   "id": "se-499113",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-02T22:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Chelsea",
+   "away": "Crystal Palace"
   },
   {
    "id": "se-498979",

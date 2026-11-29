@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T16:08:36+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-30",
- "generatedAt": "2026-11-29T04:58:33+03:00",
+ "generatedAt": "2026-11-29T16:08:36+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -80,8 +80,8 @@ GM_REGISTER_DAY({
    "competitionId": "brezilya-serie-a",
    "kickoff": "2026-11-30T01:30:00+03:00",
    "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
+    "Smart Spor 2",
+    "Spor Smart 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -153,6 +153,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Toronto Raptors",
    "away": "Denver Nuggets"
+  },
+  {
+   "id": "se-499470",
+   "sport": "futbol",
+   "competition": "Arjantin Primera Division",
+   "competitionId": "arjantin-primera-division",
+   "kickoff": "2026-11-30T02:30:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Boca Juniors",
+   "away": "Gimnasia Mendoza"
   },
   {
    "id": "se-494903",
