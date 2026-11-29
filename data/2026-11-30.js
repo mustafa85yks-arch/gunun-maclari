@@ -1,19 +1,11 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T00:29:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-30",
- "generatedAt": "2026-11-29T00:29:06+03:00",
+ "generatedAt": "2026-11-29T04:58:33+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-11-30"
-  },
-  {
-   "name": "ssport.tv",
-   "url": "https://www.ssport.tv/yayin-akisi"
-  },
-  {
-   "name": "beinsports.com.tr",
-   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -82,23 +74,21 @@ GM_REGISTER_DAY({
    "away": "Phoenix Suns"
   },
   {
-   "id": "se-494898",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-11-30T02:00:00+03:00",
+   "id": "se-499443",
+   "sport": "futbol",
+   "competition": "Brezilya Serie A",
+   "competitionId": "brezilya-serie-a",
+   "kickoff": "2026-11-30T01:30:00+03:00",
    "broadcasters": [
-    "Prime Video",
-    "S Sport Plus",
-    "S Sport"
+    "Spor Smart",
+    "Smart Spor HD"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "ssport.tv"
+    "sporekrani.com"
    ],
-   "home": "Cleveland Cavaliers",
-   "away": "Miami Heat"
+   "home": "Atletico Mineiro",
+   "away": "Vasco Da Gama"
   },
   {
    "id": "se-494899",
@@ -484,7 +474,8 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-11-30T23:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [

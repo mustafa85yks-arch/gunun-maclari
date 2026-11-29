@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T00:29:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-01",
- "generatedAt": "2026-11-29T00:29:06+03:00",
+ "generatedAt": "2026-11-29T04:58:33+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -190,8 +190,8 @@ GM_REGISTER_DAY({
   {
    "id": "se-499225",
    "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi  SahaKirala",
+   "competitionId": "intercity-buz-hokeyi-super-ligi-sahakirala",
    "kickoff": "2026-12-01T21:15:00+03:00",
    "broadcasters": [
     "Buz Hokeyi TV"

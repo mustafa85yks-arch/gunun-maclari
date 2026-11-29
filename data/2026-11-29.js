@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T00:29:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-29T04:58:33+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T00:29:06+03:00",
+ "generatedAt": "2026-11-29T04:58:33+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -32,6 +32,25 @@ GM_REGISTER_DAY({
    ],
    "home": "Washington Wizards",
    "away": "Orlando Magic"
+  },
+  {
+   "id": "se-499425",
+   "sport": "padel",
+   "competition": "Premier Padel Kadınlar Yarı Final",
+   "competitionId": "premier-padel-kadinlar-yari-final",
+   "kickoff": "2026-11-29T01:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Prieto/Fallada",
+   "away": "Martin/Fernandez",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-499322",
@@ -81,6 +100,25 @@ GM_REGISTER_DAY({
    ],
    "home": "Velez Sarsfield",
    "away": "CA Independiente"
+  },
+  {
+   "id": "se-499426",
+   "sport": "padel",
+   "competition": "Premier Padel Erkekler Yarı Final",
+   "competitionId": "premier-padel-erkekler-yari-final",
+   "kickoff": "2026-11-29T03:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Alfonso/Libaak",
+   "away": "Jofre/Esbri",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-499323",
@@ -196,6 +234,22 @@ GM_REGISTER_DAY({
    "away": "River Plate"
   },
   {
+   "id": "se-499441",
+   "sport": "golf",
+   "competition": "Avustralya Championship",
+   "competitionId": "avustralya-championship",
+   "kickoff": "2026-11-29T04:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Avustralya"
+  },
+  {
    "id": "se-494894",
    "sport": "basketbol",
    "competition": "NBA",
@@ -215,6 +269,25 @@ GM_REGISTER_DAY({
    "away": "Philadelphia 76ers"
   },
   {
+   "id": "se-499427",
+   "sport": "padel",
+   "competition": "Premier Padel Kadınlar Yarı Final",
+   "competitionId": "premier-padel-kadinlar-yari-final",
+   "kickoff": "2026-11-29T05:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Senesi/Pons",
+   "away": "Sanchez/Santamaria",
+   "tags": [
+    "yari-final"
+   ]
+  },
+  {
    "id": "se-499363",
    "sport": "golf",
    "competition": "Avustralya Championship",
@@ -229,6 +302,25 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Avustralya"
+  },
+  {
+   "id": "se-499428",
+   "sport": "padel",
+   "competition": "Premier Padel Erkekler Yarı Final",
+   "competitionId": "premier-padel-erkekler-yari-final",
+   "kickoff": "2026-11-29T07:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Coello/Tapia",
+   "away": "Bautista/Bergamini",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-499229",
@@ -1069,13 +1161,11 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-11-29T16:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "ssport.tv"
+    "sporekrani.com"
    ],
    "home": "Valencia",
    "away": "Osasuna"
@@ -1105,7 +1195,8 @@ GM_REGISTER_DAY({
    "competitionId": "motogp",
    "kickoff": "2026-11-29T16:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1278,7 +1369,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Final",
+   "home": "İtalya",
+   "away": "İspanya",
    "tags": [
     "final"
    ]
@@ -2015,6 +2107,40 @@ GM_REGISTER_DAY({
    "title": "1'inci Tur"
   },
   {
+   "id": "se-499442",
+   "sport": "futbol",
+   "competition": "Brezilya Serie A",
+   "competitionId": "brezilya-serie-a",
+   "kickoff": "2026-11-29T22:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Coritiba",
+   "away": "Flamengo"
+  },
+  {
+   "id": "se-499444",
+   "sport": "futbol",
+   "competition": "Brezilya Serie A",
+   "competitionId": "brezilya-serie-a",
+   "kickoff": "2026-11-29T22:00:00+03:00",
+   "broadcasters": [
+    "Smart Spor 2",
+    "Spor Smart 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Vitoria",
+   "away": "Santos"
+  },
+  {
    "id": "se-494416",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -2096,6 +2222,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Almeria",
    "away": "Sporting Gijon"
+  },
+  {
+   "id": "se-494898",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-11-29T23:30:00+03:00",
+   "broadcasters": [
+    "Prime Video",
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Cleveland Cavaliers",
+   "away": "Miami Heat"
   },
   {
    "id": "se-499240",
