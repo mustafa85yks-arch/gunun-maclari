@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T00:31:47+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T05:38:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-01",
- "generatedAt": "2026-11-30T00:31:47+03:00",
+ "generatedAt": "2026-11-30T05:38:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -230,7 +230,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Isparta 32 Spor",
-   "away": "Alanyaspor",
+   "away": "Alanyaspor Sporyayın aboneliği",
    "turkish": true
   },
   {

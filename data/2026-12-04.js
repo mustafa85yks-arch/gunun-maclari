@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T00:31:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T05:38:53+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-11-30T00:31:48+03:00",
+ "generatedAt": "2026-11-30T05:38:53+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -228,21 +228,22 @@ GM_REGISTER_DAY({
    "away": "Kryvbas"
   },
   {
-   "id": "se-497156",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
+   "id": "se-497488",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
    "kickoff": "2026-12-04T20:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 1"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
-   "home": "Galatasaray",
-   "away": "Ç.Rizespor",
-   "turkish": true
+   "home": "Beşiktaş Fuzul",
+   "away": "Panathinaikos"
   },
   {
    "id": "se-498989",
@@ -261,22 +262,22 @@ GM_REGISTER_DAY({
    "away": "J.Aleksejevs"
   },
   {
-   "id": "se-497488",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-497156",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
    "kickoff": "2026-12-04T20:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "beIN SPORTS 1"
    ],
    "verification": "dogrulandi",
    "sources": [
     "sporekrani.com",
-    "ssport.tv"
+    "beinsports.com.tr"
    ],
-   "home": "Beşiktaş Fuzul",
-   "away": "Panathinaikos"
+   "home": "Galatasaray",
+   "away": "Ç.Rizespor",
+   "turkish": true
   },
   {
    "id": "se-498990",

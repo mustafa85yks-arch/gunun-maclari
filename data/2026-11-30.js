@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T00:31:47+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T05:38:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T00:31:47+03:00",
+ "generatedAt": "2026-11-30T05:38:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -351,6 +351,24 @@ GM_REGISTER_DAY({
    "away": "Bukovyna"
   },
   {
+   "id": "se-497154",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-11-30T19:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Göztepe",
+   "away": "Trabzonspor",
+   "turkish": true
+  },
+  {
    "id": "se-499224",
    "sport": "basketbol",
    "competition": "Basketbol 2. Ligi",
@@ -365,23 +383,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Türk Telekom Gelişim",
    "away": "İstanbul BB"
-  },
-  {
-   "id": "se-497154",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-11-30T19:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 2"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Göztepe",
-   "away": "Trabzonspor",
-   "turkish": true
   },
   {
    "id": "se-498170",
@@ -458,9 +459,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Beşiktaş",
    "away": "Galatasaray",
@@ -578,9 +580,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Benfica",
    "away": "Famalicao"
@@ -594,9 +597,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Casa Pia",
    "away": "Braga"

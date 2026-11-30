@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T00:31:52+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T05:39:02+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-11-30T00:31:52+03:00",
+ "generatedAt": "2026-11-30T05:39:02+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -50,24 +50,21 @@ GM_REGISTER_DAY({
    "away": "Perth Wildcats"
   },
   {
-   "id": "se-493823",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "id": "se-499541",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
    "kickoff": "2026-12-06T13:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "Tivibu Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Trabzonspor",
-   "turkish": true,
-   "tags": [
-    "derbi"
-   ]
+   "home": "52 Orduspor",
+   "away": "Karacabey Bld.",
+   "turkish": true
   },
   {
    "id": "se-499545",
@@ -138,23 +135,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-499541",
-   "sport": "futbol",
-   "competition": "TFF 2. Lig",
-   "competitionId": "tff-2-lig",
-   "kickoff": "2026-12-06T13:00:00+03:00",
-   "broadcasters": [
-    "Tivibu Spor 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "52 Orduspor",
-   "away": "Karacabey Bld.",
-   "turkish": true
-  },
-  {
    "id": "se-499540",
    "sport": "futbol",
    "competition": "TFF 2. Lig",
@@ -188,6 +168,26 @@ GM_REGISTER_DAY({
    "away": "Niksar Bld."
   },
   {
+   "id": "se-493823",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Tarfin",
+   "away": "Trabzonspor",
+   "turkish": true,
+   "tags": [
+    "derbi"
+   ]
+  },
+  {
    "id": "se-497160",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -196,9 +196,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Erzurumspor",
    "away": "Kocaelispor",
@@ -340,22 +341,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-499045",
-   "sport": "futbol",
-   "competition": "Almanya Bundesliga 2",
-   "competitionId": "almanya-bundesliga-2",
-   "kickoff": "2026-12-06T15:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Wolfsburg",
-   "away": "Magdeburg"
-  },
-  {
    "id": "se-499548",
    "sport": "futbol",
    "competition": "TFF 3. Lig",
@@ -390,6 +375,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-499045",
+   "sport": "futbol",
+   "competition": "Almanya Bundesliga 2",
+   "competitionId": "almanya-bundesliga-2",
+   "kickoff": "2026-12-06T15:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Wolfsburg",
+   "away": "Magdeburg"
+  },
+  {
    "id": "se-493824",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -404,6 +405,24 @@ GM_REGISTER_DAY({
    ],
    "home": "Anadolu Efes",
    "away": "Türk Telekom",
+   "turkish": true
+  },
+  {
+   "id": "se-498626",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Muğlaspor",
+   "away": "Antalyaspor",
    "turkish": true
   },
   {
@@ -425,24 +444,6 @@ GM_REGISTER_DAY({
    "away": "Elche"
   },
   {
-   "id": "se-498626",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Muğlaspor",
-   "away": "Antalyaspor",
-   "turkish": true
-  },
-  {
    "id": "se-497865",
    "sport": "voleybol",
    "competition": "TVF Sultanlar Ligi",
@@ -458,22 +459,6 @@ GM_REGISTER_DAY({
    "home": "Galatasaray Daikin",
    "away": "Kuzeyboru",
    "turkish": true
-  },
-  {
-   "id": "se-497845",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Final Spor",
-   "away": "OGM Orman"
   },
   {
    "id": "se-497846",
@@ -515,9 +500,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Gençlerbirliği",
    "away": "Eyüpspor",
@@ -540,6 +526,22 @@ GM_REGISTER_DAY({
    "away": "Giresunspor"
   },
   {
+   "id": "se-497845",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Final Spor",
+   "away": "OGM Orman"
+  },
+  {
    "id": "se-497162",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -548,9 +550,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Beşiktaş",
    "away": "Samsunspor",
@@ -622,22 +625,6 @@ GM_REGISTER_DAY({
    "away": "Utrecht"
   },
   {
-   "id": "se-499070",
-   "sport": "futbol",
-   "competition": "Fransa Ligue 1",
-   "competitionId": "ligue-1",
-   "kickoff": "2026-12-06T17:00:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Troyes",
-   "away": "Lyon"
-  },
-  {
    "id": "se-499130",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -686,6 +673,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Lazio",
    "away": "Atalanta"
+  },
+  {
+   "id": "se-499070",
+   "sport": "futbol",
+   "competition": "Fransa Ligue 1",
+   "competitionId": "ligue-1",
+   "kickoff": "2026-12-06T17:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Troyes",
+   "away": "Lyon"
   },
   {
    "id": "se-499017",
@@ -795,9 +798,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Trabzonspor",
    "away": "Çorum FK",
@@ -872,22 +876,6 @@ GM_REGISTER_DAY({
    "away": "Brest"
   },
   {
-   "id": "se-499131",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-06T19:30:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Tottenham",
-   "away": "Arsenal"
-  },
-  {
    "id": "se-499018",
    "sport": "futbol",
    "competition": "Almanya Bundesliga",
@@ -902,6 +890,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Elversberg",
    "away": "Stuttgart"
+  },
+  {
+   "id": "se-499131",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-06T19:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Tottenham",
+   "away": "Arsenal"
   },
   {
    "id": "se-499088",
