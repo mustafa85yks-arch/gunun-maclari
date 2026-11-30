@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:06:53+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T00:51:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-03",
- "generatedAt": "2026-11-30T18:06:53+03:00",
+ "generatedAt": "2026-12-01T00:51:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,22 +18,6 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-494921",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-03T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Philadelphia 76ers",
-   "away": "Denver Nuggets"
-  },
-  {
    "id": "se-494920",
    "sport": "basketbol",
    "competition": "NBA",
@@ -48,6 +32,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Detroit Pistons",
    "away": "Memphis Grizzlies"
+  },
+  {
+   "id": "se-494921",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-03T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Philadelphia 76ers",
+   "away": "Denver Nuggets"
   },
   {
    "id": "se-498981",
@@ -200,6 +200,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-499999",
+   "sport": "futbol",
+   "competition": "Engelsiz Futbol Maçi",
+   "competitionId": "engelsiz-futbol-maci",
+   "kickoff": "2026-12-03T13:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Depsaş Enerji",
+   "away": "Ünlüler Karmasi"
+  },
+  {
    "id": "se-499519",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -247,6 +263,38 @@ GM_REGISTER_DAY({
    "home": "Ankaragücü",
    "away": "Gençlerbirliği",
    "turkish": true
+  },
+  {
+   "id": "se-499983",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Avrupa Şampiyonasi",
+   "competitionId": "hentbol-kadinlar-avrupa-sampiyonasi",
+   "kickoff": "2026-12-03T18:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "Yunanistan"
+  },
+  {
+   "id": "se-500000",
+   "sport": "voleybol",
+   "competition": "CEV Kadinlar Şampiyonlar Ligi",
+   "competitionId": "cev-kadinlar-sampiyonlar-ligi",
+   "kickoff": "2026-12-03T19:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray Daikin",
+   "away": "Suhl"
   },
   {
    "id": "se-497482",
@@ -364,20 +412,20 @@ GM_REGISTER_DAY({
    "away": "Olimpia Milano"
   },
   {
-   "id": "se-497485",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-500001",
+   "sport": "voleybol",
+   "competition": "CEV Kadinlar Şampiyonlar Ligi",
+   "competitionId": "cev-kadinlar-sampiyonlar-ligi",
    "kickoff": "2026-12-03T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Bayern Münih",
-   "away": "Paris"
+   "home": "Paris Levallois",
+   "away": "Fenerbahçe Medicana"
   },
   {
    "id": "se-499474",
@@ -394,6 +442,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Paris Levallois",
    "away": "Fenerbahçe Medicana"
+  },
+  {
+   "id": "se-497485",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-03T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bayern Münih",
+   "away": "Paris"
   },
   {
    "id": "se-499900",
@@ -493,6 +557,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Tottenham",
    "away": "Fulham"
+  },
+  {
+   "id": "se-499954",
+   "sport": "futbol",
+   "competition": "İtalya Kupasi",
+   "competitionId": "italya-kupasi",
+   "kickoff": "2026-12-03T23:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Juventus",
+   "away": "Sassuolo"
   }
  ]
 });

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:07:00+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T00:51:46+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-11-30T18:07:00+03:00",
+ "generatedAt": "2026-12-01T00:51:46+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -995,6 +995,22 @@ GM_REGISTER_DAY({
    ],
    "home": "M.Tuchalov",
    "away": "I.Cutelaba"
+  },
+  {
+   "id": "se-499984",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Avrupa Şampiyonasi",
+   "competitionId": "hentbol-kadinlar-avrupa-sampiyonasi",
+   "kickoff": "2026-12-05T21:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Danimarka",
+   "away": "Türkiye"
   },
   {
    "id": "se-497811",

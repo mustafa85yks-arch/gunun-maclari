@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:06:53+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T00:51:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-01",
- "generatedAt": "2026-11-30T18:06:53+03:00",
+ "generatedAt": "2026-12-01T00:51:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -298,58 +298,6 @@ GM_REGISTER_DAY({
    "away": "Zeytinburnu Bld."
   },
   {
-   "id": "se-499896",
-   "sport": "snooker",
-   "competition": "Snooker Birleşik Krallik Şampiyonasi",
-   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
-   "kickoff": "2026-12-01T22:00:00+03:00",
-   "broadcasters": [
-    "Eurosport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "1'inci Tur"
-  },
-  {
-   "id": "se-499913",
-   "sport": "espor",
-   "competition": "TEFL Türkiye Espor Futbol Ligi",
-   "competitionId": "tefl-turkiye-espor-futbol-ligi",
-   "kickoff": "2026-12-01T22:00:00+03:00",
-   "broadcasters": [
-    "TEFL Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe",
-   "away": "Kasımpaşa",
-   "turkish": true
-  },
-  {
-   "id": "se-499914",
-   "sport": "espor",
-   "competition": "TEFL Türkiye Espor Futbol Ligi",
-   "competitionId": "tefl-turkiye-espor-futbol-ligi",
-   "kickoff": "2026-12-01T22:00:00+03:00",
-   "broadcasters": [
-    "TEFL Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Galatasaray",
-   "away": "Beşiktaş",
-   "turkish": true,
-   "tags": [
-    "derbi"
-   ]
-  },
-  {
    "id": "se-499915",
    "sport": "espor",
    "competition": "TEFL Türkiye Espor Futbol Ligi",
@@ -384,6 +332,58 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-499914",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-01T22:00:00+03:00",
+   "broadcasters": [
+    "TEFL Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Beşiktaş",
+   "turkish": true,
+   "tags": [
+    "derbi"
+   ]
+  },
+  {
+   "id": "se-499913",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-01T22:00:00+03:00",
+   "broadcasters": [
+    "TEFL Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "Kasımpaşa",
+   "turkish": true
+  },
+  {
+   "id": "se-499896",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-01T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "1'inci Tur"
+  },
+  {
    "id": "se-498976",
    "sport": "futbol",
    "competition": "Almanya Kupasi DFB Pokal",
@@ -414,6 +414,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Coventry",
    "away": "Ipswich Town"
+  },
+  {
+   "id": "se-499952",
+   "sport": "futbol",
+   "competition": "İtalya Kupasi",
+   "competitionId": "italya-kupasi",
+   "kickoff": "2026-12-01T23:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Inter",
+   "away": "Genoa"
   }
  ]
 });
