@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T06:42:14+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:06:53+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-03",
- "generatedAt": "2026-11-30T06:42:14+03:00",
+ "generatedAt": "2026-11-30T18:06:53+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -217,6 +217,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-499899",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-03T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 2"
+  },
+  {
    "id": "se-499520",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -303,6 +318,36 @@ GM_REGISTER_DAY({
    "away": "Kizilyildiz"
   },
   {
+   "id": "se-499901",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-03T20:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler İniş Gün 1"
+  },
+  {
+   "id": "se-499902",
+   "sport": "golf",
+   "competition": "Golf World Challenge",
+   "competitionId": "golf-world-challenge",
+   "kickoff": "2026-12-03T21:30:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 1"
+  },
+  {
    "id": "se-497484",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -349,6 +394,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Paris Levallois",
    "away": "Fenerbahçe Medicana"
+  },
+  {
+   "id": "se-499900",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-03T22:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "2'nci Tur"
   },
   {
    "id": "se-497486",

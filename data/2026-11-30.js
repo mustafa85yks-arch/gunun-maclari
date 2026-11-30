@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T06:42:14+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:06:53+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T06:42:14+03:00",
+ "generatedAt": "2026-11-30T18:06:53+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,22 +18,6 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-494896",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-11-30T00:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "SA Spurs",
-   "away": "Boston Celtics"
-  },
-  {
    "id": "se-494895",
    "sport": "basketbol",
    "competition": "NBA",
@@ -48,6 +32,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Memphis Grizzlies",
    "away": "LA Lakers"
+  },
+  {
+   "id": "se-494896",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-11-30T00:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "SA Spurs",
+   "away": "Boston Celtics"
   },
   {
    "id": "se-498604",
@@ -269,6 +269,125 @@ GM_REGISTER_DAY({
    ]
   },
   {
+   "id": "se-499903",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "M.Hoylu",
+   "away": "S.Firat",
+   "turkish": true
+  },
+  {
+   "id": "se-499904",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "H.Özdemir",
+   "away": "M.Uçak",
+   "turkish": true
+  },
+  {
+   "id": "se-499905",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "G.Karakurt",
+   "away": "S.Uzunok",
+   "turkish": true
+  },
+  {
+   "id": "se-499906",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Çilekar",
+   "away": "B.Polat",
+   "turkish": true
+  },
+  {
+   "id": "se-499907",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "M.Keskin",
+   "away": "N.Kovan",
+   "turkish": true
+  },
+  {
+   "id": "se-499908",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "T.Kiratli",
+   "away": "Z.Okur",
+   "turkish": true
+  },
+  {
+   "id": "se-499909",
+   "sport": "bilardo",
+   "competition": "Türkiye 3 Bant Bilardo Şampiyonasi",
+   "competitionId": "turkiye-3-bant-bilardo-sampiyonasi",
+   "kickoff": "2026-11-30T09:30:00+03:00",
+   "broadcasters": [
+    "Bilardo.com.tr"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Z.Atar",
+   "away": "U.Dündar",
+   "turkish": true
+  },
+  {
    "id": "se-497409",
    "sport": "basketbol",
    "competition": "FIBA Asya Kupasi Ön Eleme",
@@ -283,6 +402,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Sri Lanka",
    "away": "Kuveyt"
+  },
+  {
+   "id": "se-499910",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-11-30T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Golgohar",
+   "away": "Fajr Sepasi"
   },
   {
    "id": "se-494652",
@@ -317,6 +452,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Fenerbahçe Medicana",
    "away": "Şanlıurfa BB"
+  },
+  {
+   "id": "se-499893",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-11-30T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 1"
   },
   {
    "id": "se-497410",
@@ -520,6 +670,21 @@ GM_REGISTER_DAY({
    "away": "Hollanda"
   },
   {
+   "id": "se-499894",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-11-30T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "1'inci Tur"
+  },
+  {
    "id": "se-498175",
    "sport": "basketbol",
    "competition": "FIBA Dünya Kupasi Elemeleri",
@@ -580,10 +745,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Benfica",
    "away": "Famalicao"

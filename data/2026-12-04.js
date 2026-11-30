@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T06:42:16+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:06:56+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-11-30T06:42:16+03:00",
+ "generatedAt": "2026-11-30T18:06:56+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -180,20 +180,20 @@ GM_REGISTER_DAY({
    "away": "R.Galos"
   },
   {
-   "id": "se-497260",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 1. Lig",
-   "competitionId": "tvf-erkekler-1-lig",
+   "id": "se-499622",
+   "sport": "futbol",
+   "competition": "Ukrayna Premier Ligi",
+   "competitionId": "ukrayna-premier-ligi",
    "kickoff": "2026-12-04T19:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "Tivibu Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Galatasaray",
-   "away": "Arkas"
+   "home": "Shakhtar Donetsk",
+   "away": "Kryvbas"
   },
   {
    "id": "se-497788",
@@ -212,20 +212,38 @@ GM_REGISTER_DAY({
    "away": "Nilüfer Bld."
   },
   {
-   "id": "se-499622",
-   "sport": "futbol",
-   "competition": "Ukrayna Premier Ligi",
-   "competitionId": "ukrayna-premier-ligi",
+   "id": "se-497260",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 1. Lig",
+   "competitionId": "tvf-erkekler-1-lig",
    "kickoff": "2026-12-04T19:00:00+03:00",
    "broadcasters": [
-    "Tivibu Spor"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Shakhtar Donetsk",
-   "away": "Kryvbas"
+   "home": "Galatasaray",
+   "away": "Arkas"
+  },
+  {
+   "id": "se-497156",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-04T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Galatasaray",
+   "away": "Ç.Rizespor",
+   "turkish": true
   },
   {
    "id": "se-497488",
@@ -260,24 +278,6 @@ GM_REGISTER_DAY({
    ],
    "home": "A.McKenna",
    "away": "J.Aleksejevs"
-  },
-  {
-   "id": "se-497156",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-04T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Galatasaray",
-   "away": "Ç.Rizespor",
-   "turkish": true
   },
   {
    "id": "se-498990",

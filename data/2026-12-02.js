@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T06:42:14+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:06:53+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-02",
- "generatedAt": "2026-11-30T06:42:14+03:00",
+ "generatedAt": "2026-11-30T18:06:53+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -20,7 +20,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494913",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  BasketbolOyna",
    "competitionId": "nba",
    "kickoff": "2026-12-02T03:00:00+03:00",
    "broadcasters": [
@@ -103,7 +103,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494917",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  BasketbolOyna",
    "competitionId": "nba",
    "kickoff": "2026-12-02T05:00:00+03:00",
    "broadcasters": [
@@ -200,6 +200,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-499897",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-02T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 2"
+  },
+  {
    "id": "se-499516",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -284,20 +299,106 @@ GM_REGISTER_DAY({
    "away": "Real Madrid"
   },
   {
-   "id": "se-499114",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-02T22:30:00+03:00",
+   "id": "se-499931",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-02T22:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "TEFL Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Hull City",
-   "away": "Nottingham Forest"
+   "home": "Sakaryaspor",
+   "away": "İstanbulspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499930",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-02T22:00:00+03:00",
+   "broadcasters": [
+    "TEFL Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Eyüpspor",
+   "away": "Trabzonspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499929",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-02T22:00:00+03:00",
+   "broadcasters": [
+    "TEFL Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Fenerbahçe",
+   "turkish": true,
+   "tags": [
+    "derbi"
+   ]
+  },
+  {
+   "id": "se-499928",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-02T22:00:00+03:00",
+   "broadcasters": [
+    "TEFL Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sivasspor",
+   "away": "Kayserispor",
+   "turkish": true
+  },
+  {
+   "id": "se-499927",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-02T22:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Manchester Basketball",
+   "away": "Bashkimi"
+  },
+  {
+   "id": "se-499898",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-02T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "2'nci Tur"
   },
   {
    "id": "se-499116",
@@ -330,6 +431,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Liverpool",
    "away": "Sunderland"
+  },
+  {
+   "id": "se-499114",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-02T22:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Hull City",
+   "away": "Nottingham Forest"
   },
   {
    "id": "se-499113",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T06:42:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-11-30T18:07:05+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-11-30T06:42:23+03:00",
+ "generatedAt": "2026-11-30T18:07:05+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -159,6 +159,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Anadolu Marmara",
    "away": "Fenerbahçe Medicana"
+  },
+  {
+   "id": "se-499985",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Avrupa Şampiyonasi",
+   "competitionId": "hentbol-kadinlar-avrupa-sampiyonasi",
+   "kickoff": "2026-12-07T18:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "İspanya"
   },
   {
    "id": "se-493826",
