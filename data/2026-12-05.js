@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T14:12:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T01:25:56+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-01T14:12:38+03:00",
+ "generatedAt": "2026-12-02T01:25:56+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -207,9 +207,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Konyaspor",
    "away": "Gaziantep FK",
@@ -372,9 +373,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Amedspor",
    "away": "Alanyaspor",
@@ -818,9 +820,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "İstanbul Başakşehir",
    "away": "Fenerbahçe",
@@ -1258,6 +1261,7 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-12-05T23:00:00+03:00",
    "broadcasters": [
+    "Medeniyet TV",
     "S Sport Plus",
     "S Sport"
    ],
