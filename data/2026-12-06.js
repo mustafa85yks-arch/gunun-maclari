@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T07:21:40+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T12:52:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-01T07:21:40+03:00",
+ "generatedAt": "2026-12-01T12:52:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -758,22 +758,6 @@ GM_REGISTER_DAY({
    "away": "Almeria"
   },
   {
-   "id": "se-497814",
-   "sport": "basketbol",
-   "competition": "Fransa Basketbol Ligi LNB",
-   "competitionId": "fransa-basketbol-ligi-lnb",
-   "kickoff": "2026-12-06T18:30:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Strasbourg",
-   "away": "Asvel Villeurbanne"
-  },
-  {
    "id": "se-497853",
    "sport": "buz hokeyi",
    "competition": "TBHF Kadinlar Süper Ligi",
@@ -788,6 +772,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Yükseliş SK",
    "away": "TED Kocaeli"
+  },
+  {
+   "id": "se-497814",
+   "sport": "basketbol",
+   "competition": "Fransa Basketbol Ligi LNB",
+   "competitionId": "fransa-basketbol-ligi-lnb",
+   "kickoff": "2026-12-06T18:30:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Strasbourg",
+   "away": "Asvel Villeurbanne"
   },
   {
    "id": "se-497163",
@@ -877,22 +877,6 @@ GM_REGISTER_DAY({
    "away": "Brest"
   },
   {
-   "id": "se-499018",
-   "sport": "futbol",
-   "competition": "Almanya Bundesliga",
-   "competitionId": "bundesliga",
-   "kickoff": "2026-12-06T19:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Elversberg",
-   "away": "Stuttgart"
-  },
-  {
    "id": "se-499131",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -907,6 +891,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Tottenham",
    "away": "Arsenal"
+  },
+  {
+   "id": "se-499018",
+   "sport": "futbol",
+   "competition": "Almanya Bundesliga",
+   "competitionId": "bundesliga",
+   "kickoff": "2026-12-06T19:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Elversberg",
+   "away": "Stuttgart"
   },
   {
    "id": "se-499088",

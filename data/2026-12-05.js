@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T07:21:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-01T12:52:54+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-01T07:21:36+03:00",
+ "generatedAt": "2026-12-01T12:52:54+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -80,22 +80,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Ankara Barosu",
    "away": "Maliye Voleybol"
-  },
-  {
-   "id": "se-497836",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
-   "kickoff": "2026-12-05T13:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "İstanbul Voleybol",
-   "away": "İstanbul BB"
   },
   {
    "id": "se-499532",
@@ -248,6 +232,22 @@ GM_REGISTER_DAY({
    "home": "İstanbul Gençlik",
    "away": "Sungurlu Bld.",
    "turkish": true
+  },
+  {
+   "id": "se-497836",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
+   "kickoff": "2026-12-05T14:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İstanbul Voleybol",
+   "away": "İstanbul BB"
   },
   {
    "id": "se-497787",
