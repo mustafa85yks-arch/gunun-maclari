@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T01:25:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:28+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-03",
- "generatedAt": "2026-12-02T01:25:50+03:00",
+ "generatedAt": "2026-12-02T09:25:28+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -202,8 +202,8 @@ GM_REGISTER_DAY({
   {
    "id": "se-499999",
    "sport": "futbol",
-   "competition": "Engelsiz Futbol Maçi",
-   "competitionId": "engelsiz-futbol-maci",
+   "competition": "Engelsiz Futbol Maçi  Futbolmaçları",
+   "competitionId": "engelsiz-futbol-maci-futbolmaclari",
    "kickoff": "2026-12-03T13:00:00+03:00",
    "broadcasters": [
     "TRT Spor"
