@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:40+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T15:07:07+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-02T09:25:40+03:00",
+ "generatedAt": "2026-12-02T15:07:07+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -24,6 +24,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Güneysuspor",
    "away": "Beşiktaş"
+  },
+  {
+   "id": "se-500329",
+   "sport": "futbol",
+   "competition": "UEFA Gençlik Ligi",
+   "competitionId": "uefa-genclik-ligi",
+   "kickoff": "2026-12-09T16:00:00+03:00",
+   "broadcasters": [
+    "UEFA.tv"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Arsenal",
+   "away": "Real Madrid"
+  },
+  {
+   "id": "se-500330",
+   "sport": "futbol",
+   "competition": "UEFA Gençlik Ligi",
+   "competitionId": "uefa-genclik-ligi",
+   "kickoff": "2026-12-09T18:00:00+03:00",
+   "broadcasters": [
+    "UEFA.tv"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "PSV",
+   "away": "Atletico Madrid"
   },
   {
    "id": "se-497874",

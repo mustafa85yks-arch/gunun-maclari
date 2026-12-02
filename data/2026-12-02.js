@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:27+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T15:06:54+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-02",
- "generatedAt": "2026-12-02T09:25:27+03:00",
+ "generatedAt": "2026-12-02T15:06:54+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -149,6 +149,54 @@ GM_REGISTER_DAY({
    "away": "Utah Jazz"
   },
   {
+   "id": "se-500361",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T11:30:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "H.Wajima",
+   "away": "M.Siasarani"
+  },
+  {
+   "id": "se-500362",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T12:00:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "T.Shiratori",
+   "away": "S.Tezuka"
+  },
+  {
+   "id": "se-500363",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T12:30:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Okuwaki",
+   "away": "T.Saenchai"
+  },
+  {
    "id": "se-499513",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -166,6 +214,38 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500364",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T13:00:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "H.Minowa",
+   "away": "F.Henrique"
+  },
+  {
+   "id": "se-500365",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T13:30:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ranma",
+   "away": "M.Okuyama"
+  },
+  {
    "id": "se-499514",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -181,6 +261,53 @@ GM_REGISTER_DAY({
    "home": "Eskişehir Anadolu Spor",
    "away": "Samsunspor",
    "turkish": true
+  },
+  {
+   "id": "se-500296",
+   "sport": "yüzme",
+   "competition": "FiNA Dünya Yüzme Şampiyonasi",
+   "competitionId": "fina-dunya-yuzme-sampiyonasi",
+   "kickoff": "2026-12-02T14:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Pekin"
+  },
+  {
+   "id": "se-500366",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T14:00:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Misaki",
+   "away": "D.Looksaikongdin"
+  },
+  {
+   "id": "se-500367",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-02T14:30:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "T.Orii",
+   "away": "R.Hirayama"
   },
   {
    "id": "se-499515",
@@ -213,6 +340,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Tur 2"
+  },
+  {
+   "id": "se-500309",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-02T16:00:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Foolad Khuzestan",
+   "away": "Sepahan Isfahan"
   },
   {
    "id": "se-499516",

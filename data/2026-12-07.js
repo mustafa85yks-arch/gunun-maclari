@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:40+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T15:07:07+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-02T09:25:40+03:00",
+ "generatedAt": "2026-12-02T15:07:07+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -142,8 +142,8 @@ GM_REGISTER_DAY({
    "competitionId": "1-lig",
    "kickoff": "2026-12-07T17:00:00+03:00",
    "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
+    "beIN CONNECT",
+    "TRT Kurdi"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -226,8 +226,8 @@ GM_REGISTER_DAY({
    "competitionId": "1-lig",
    "kickoff": "2026-12-07T20:00:00+03:00",
    "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
+    "beIN CONNECT",
+    "TRT Kurdi"
    ],
    "verification": "tek_kaynak",
    "sources": [

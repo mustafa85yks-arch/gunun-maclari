@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:40+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T15:07:07+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-02T09:25:40+03:00",
+ "generatedAt": "2026-12-02T15:07:07+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -25,6 +25,38 @@ GM_REGISTER_DAY({
    "home": "Fenerbahçe Medicana",
    "away": "Göztepe",
    "turkish": true
+  },
+  {
+   "id": "se-500327",
+   "sport": "futbol",
+   "competition": "UEFA Gençlik Ligi",
+   "competitionId": "uefa-genclik-ligi",
+   "kickoff": "2026-12-08T16:00:00+03:00",
+   "broadcasters": [
+    "UEFA.tv"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Napoli",
+   "away": "Club Brugge"
+  },
+  {
+   "id": "se-500328",
+   "sport": "futbol",
+   "competition": "UEFA Gençlik Ligi",
+   "competitionId": "uefa-genclik-ligi",
+   "kickoff": "2026-12-08T18:00:00+03:00",
+   "broadcasters": [
+    "UEFA.tv"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bayern Münih",
+   "away": "Slavia Prag"
   },
   {
    "id": "se-499648",
@@ -59,22 +91,6 @@ GM_REGISTER_DAY({
    "away": "Frankfurt"
   },
   {
-   "id": "se-497870",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-08T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Slavia Prag",
-   "away": "Bilbao Basket"
-  },
-  {
    "id": "se-499650",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -89,6 +105,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Neptunas",
    "away": "Chemnitz"
+  },
+  {
+   "id": "se-497870",
+   "sport": "basketbol",
+   "competition": "FIBA Şampiyonlar Ligi",
+   "competitionId": "fiba-sampiyonlar-ligi",
+   "kickoff": "2026-12-08T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA Şampiyonlar Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Slavia Prag",
+   "away": "Bilbao Basket"
   },
   {
    "id": "se-497871",

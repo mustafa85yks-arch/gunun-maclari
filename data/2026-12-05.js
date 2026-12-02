@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:35+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T15:07:02+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-02T09:25:35+03:00",
+ "generatedAt": "2026-12-02T15:07:02+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-500324",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Turu",
+   "competitionId": "isu-surat-pateni-dunya-turu",
+   "kickoff": "2026-12-05T04:00:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gün 2",
+   "away": "Repesaj Seansı"
+  },
   {
    "id": "se-498992",
    "sport": "dövüş sporları",
@@ -638,6 +654,7 @@ GM_REGISTER_DAY({
    "competitionId": "bundesliga",
    "kickoff": "2026-12-05T17:30:00+03:00",
    "broadcasters": [
+    "Idman TV Youtube",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1123,6 +1140,20 @@ GM_REGISTER_DAY({
    ],
    "home": "Mogi Basquete",
    "away": "Brasilia Basquete"
+  },
+  {
+   "id": "se-500307",
+   "sport": "basketbol",
+   "competition": "Uluslararası Iscar Turnuvasi",
+   "competitionId": "uluslararasi-iscar-turnuvasi",
+   "kickoff": "2026-12-05T22:15:00+03:00",
+   "broadcasters": [],
+   "verification": "yayin_yok",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "Castilla-Leon"
   },
   {
    "id": "se-499338",

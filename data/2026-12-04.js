@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T09:25:31+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T15:06:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-12-02T09:25:31+03:00",
+ "generatedAt": "2026-12-02T15:06:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -83,6 +83,22 @@ GM_REGISTER_DAY({
    ],
    "home": "SA Spurs",
    "away": "Toronto Raptors"
+  },
+  {
+   "id": "se-500325",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Turu",
+   "competitionId": "isu-surat-pateni-dunya-turu",
+   "kickoff": "2026-12-04T04:00:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gün 1",
+   "away": "Elemeler"
   },
   {
    "id": "se-494933",
@@ -178,6 +194,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Kerem Özmen",
    "away": "R.Galos"
+  },
+  {
+   "id": "se-500347",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-04T18:15:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Ahli",
+   "away": "Al Faysaly"
   },
   {
    "id": "se-497260",
@@ -286,6 +318,7 @@ GM_REGISTER_DAY({
    "competitionId": "suudi-arabistan-pro-lig",
    "kickoff": "2026-12-04T20:30:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
