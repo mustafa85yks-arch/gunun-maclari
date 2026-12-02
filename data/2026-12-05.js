@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T19:45:00+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-02T20:51:02+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-02T19:45:00+03:00",
+ "generatedAt": "2026-12-02T20:51:02+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -49,6 +49,21 @@ GM_REGISTER_DAY({
    "title": "One Fight Night 50"
   },
   {
+   "id": "se-500383",
+   "sport": "motor sporları",
+   "competition": "Gran Turismo World Series",
+   "competitionId": "gran-turismo-world-series",
+   "kickoff": "2026-12-05T11:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Manufacturers Cup"
+  },
+  {
    "id": "se-497834",
    "sport": "voleybol",
    "competition": "TVF Erkekler 2. Lig",
@@ -71,11 +86,13 @@ GM_REGISTER_DAY({
    "competitionId": "bsl",
    "kickoff": "2026-12-05T13:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Esenler Erokspor",
    "away": "Karşıyaka",
@@ -314,6 +331,21 @@ GM_REGISTER_DAY({
    "away": "Bochum"
   },
   {
+   "id": "se-500376",
+   "sport": "motor sporları",
+   "competition": "FIA Formula 2",
+   "competitionId": "fia-formula-2",
+   "kickoff": "2026-12-05T15:15:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Sprint Yarışı"
+  },
+  {
    "id": "se-493820",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -337,11 +369,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-05T15:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Chelsea",
    "away": "Liverpool"
@@ -456,7 +489,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-05T16:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS HABER"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -704,7 +737,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-05T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -720,11 +753,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-05T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bournemouth",
    "away": "Hull City"
@@ -752,11 +786,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-05T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Manchester Utd",
    "away": "Coventry"
@@ -829,6 +864,22 @@ GM_REGISTER_DAY({
    "away": "Buz Adamlar GSK"
   },
   {
+   "id": "se-500372",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-05T18:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nacional",
+   "away": "Benfica"
+  },
+  {
    "id": "se-497159",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -854,7 +905,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-05T19:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -887,7 +938,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2026-12-05T19:15:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -895,6 +946,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Lille",
    "away": "Auxerre"
+  },
+  {
+   "id": "se-500382",
+   "sport": "motor sporları",
+   "competition": "Ferrari Challenge",
+   "competitionId": "ferrari-challenge",
+   "kickoff": "2026-12-05T19:45:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yarış 2"
   },
   {
    "id": "se-499084",
@@ -954,11 +1020,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-05T20:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Nottingham Forest",
    "away": "Brighton"
@@ -1028,6 +1095,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Danimarka",
    "away": "Türkiye"
+  },
+  {
+   "id": "se-500373",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-05T21:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Santa Clara",
+   "away": "Porto"
   },
   {
    "id": "se-497811",
@@ -1126,6 +1210,22 @@ GM_REGISTER_DAY({
    "away": "M.Pinto"
   },
   {
+   "id": "se-500379",
+   "sport": "hentbol",
+   "competition": "Fransa Hentbol Ligi",
+   "competitionId": "fransa-hentbol-ligi",
+   "kickoff": "2026-12-05T22:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "St.Raphael",
+   "away": "Nimes"
+  },
+  {
    "id": "se-499226",
    "sport": "basketbol",
    "competition": "Güney Amerika Basketbol Ligi",
@@ -1194,11 +1294,12 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2026-12-05T22:45:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Monaco",
    "away": "Angers"
@@ -1210,7 +1311,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2026-12-05T22:45:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1254,17 +1355,34 @@ GM_REGISTER_DAY({
    "away": "Lecce"
   },
   {
-   "id": "se-499128",
+   "id": "se-500370",
    "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-05T23:00:00+03:00",
+   "competition": "Fransa Ligue 2",
+   "competitionId": "fransa-ligue-2",
+   "kickoff": "2026-12-05T22:45:00+03:00",
    "broadcasters": [
     "beIN CONNECT"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
+   ],
+   "home": "St. Etienne",
+   "away": "Nancy"
+  },
+  {
+   "id": "se-499128",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-05T23:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 3"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Brentford",
    "away": "Manchester City"
