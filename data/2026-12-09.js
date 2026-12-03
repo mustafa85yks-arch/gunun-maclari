@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T23:58:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T00:48:55+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-03T23:58:36+03:00",
+ "generatedAt": "2026-12-04T00:48:55+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,6 +9,23 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-500488",
+   "sport": "basketbol",
+   "competition": "NCAA",
+   "competitionId": "ncaa",
+   "kickoff": "2026-12-09T02:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Houston Cougars",
+   "away": "Alabama"
+  },
   {
    "id": "se-497786",
    "sport": "hentbol",
@@ -138,22 +155,6 @@ GM_REGISTER_DAY({
    "away": "Subotica"
   },
   {
-   "id": "se-499560",
-   "sport": "futbol",
-   "competition": "UEFA Şampiyonlar Ligi",
-   "competitionId": "ucl",
-   "kickoff": "2026-12-09T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Slovan Bratislava",
-   "away": "Shakhtar Donetsk"
-  },
-  {
    "id": "se-499559",
    "sport": "futbol",
    "competition": "UEFA Şampiyonlar Ligi",
@@ -168,6 +169,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Real Betis",
    "away": "Como"
+  },
+  {
+   "id": "se-499560",
+   "sport": "futbol",
+   "competition": "UEFA Şampiyonlar Ligi",
+   "competitionId": "ucl",
+   "kickoff": "2026-12-09T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Slovan Bratislava",
+   "away": "Shakhtar Donetsk"
   },
   {
    "id": "se-499657",
@@ -282,20 +299,21 @@ GM_REGISTER_DAY({
    "away": "Cluj Napoca"
   },
   {
-   "id": "se-499662",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-09T22:30:00+03:00",
+   "id": "se-500492",
+   "sport": "futbol",
+   "competition": "İspanya La Liga",
+   "competitionId": "la-liga",
+   "kickoff": "2026-12-09T22:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Maxima Roma",
-   "away": "Türk Telekom"
+   "home": "Rayo Vallecano",
+   "away": "Athletic Bilbao"
   },
   {
    "id": "se-499663",
@@ -312,6 +330,22 @@ GM_REGISTER_DAY({
    ],
    "home": "SP Burgos",
    "away": "Aris"
+  },
+  {
+   "id": "se-499662",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-09T22:30:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Maxima Roma",
+   "away": "Türk Telekom"
   },
   {
    "id": "se-499561",
@@ -424,6 +458,39 @@ GM_REGISTER_DAY({
    ],
    "home": "Stuttgart",
    "away": "Lille"
+  },
+  {
+   "id": "se-500493",
+   "sport": "futbol",
+   "competition": "İspanya La Liga 2",
+   "competitionId": "ispanya-la-liga-2",
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Castellon",
+   "away": "Eibar"
+  },
+  {
+   "id": "se-500495",
+   "sport": "futbol",
+   "competition": "İngiltere Championship",
+   "competitionId": "ingiltere-championship",
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Southampton",
+   "away": "Burnley"
   }
  ]
 });

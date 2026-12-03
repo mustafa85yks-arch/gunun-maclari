@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T23:58:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T00:48:48+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-03T23:58:30+03:00",
+ "generatedAt": "2026-12-04T00:48:48+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-500543",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Çeyrek Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-05T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Atlanta Hawks",
+   "away": "Philadelphia 76ers"
+  },
   {
    "id": "se-500324",
    "sport": "buz pateni",
@@ -34,6 +50,22 @@ GM_REGISTER_DAY({
    "away": "Repesaj Seansı"
   },
   {
+   "id": "se-500542",
+   "sport": "basketbol",
+   "competition": "NCAA Amerikan Futbolu",
+   "competitionId": "ncaa-amerikan-futbolu",
+   "kickoff": "2026-12-05T04:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Utah Utes",
+   "away": "Texas Tech"
+  },
+  {
    "id": "se-498992",
    "sport": "dövüş sporları",
    "competition": "One Championship Dövüş Serisi",
@@ -47,6 +79,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "One Fight Night 50"
+  },
+  {
+   "id": "se-500544",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Çeyrek Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-05T05:30:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dallas Mavericks",
+   "away": "SA Spurs"
   },
   {
    "id": "se-500383",
@@ -1200,7 +1248,7 @@ GM_REGISTER_DAY({
    "competitionId": "hentbol-kadinlar-avrupa-sampiyonasi",
    "kickoff": "2026-12-05T21:00:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [

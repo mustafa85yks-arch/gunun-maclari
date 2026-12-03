@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T23:58:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T00:48:55+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-03T23:58:36+03:00",
+ "generatedAt": "2026-12-04T00:48:55+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -50,6 +50,102 @@ GM_REGISTER_DAY({
    ],
    "home": "Missouri Tigers",
    "away": "Kansas Jayhawks"
+  },
+  {
+   "id": "se-500462",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T01:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Utah Jazz",
+   "away": "Milwaukee Bucks"
+  },
+  {
+   "id": "se-500463",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T02:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Cleveland Cavaliers",
+   "away": "Orlando Magic"
+  },
+  {
+   "id": "se-500464",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T02:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "New York Knicks",
+   "away": "Washington Wizards"
+  },
+  {
+   "id": "se-500465",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Minnesota TW",
+   "away": "LA Clippers"
+  },
+  {
+   "id": "se-500466",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "OKC Thunder",
+   "away": "LA Lakers"
+  },
+  {
+   "id": "se-500467",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T05:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Denver Nuggets",
+   "away": "Sacramento Kings"
   },
   {
    "id": "se-499549",
@@ -204,23 +300,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497164",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-07T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kasımpaşa",
-   "away": "Göztepe",
-   "turkish": true
-  },
-  {
    "id": "se-498630",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -237,6 +316,22 @@ GM_REGISTER_DAY({
    "home": "Fatih Karagümrük",
    "away": "Vanspor",
    "turkish": true
+  },
+  {
+   "id": "se-500434",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Czarni Slupsk",
+   "away": "GTK Gliwice"
   },
   {
    "id": "se-498631",
@@ -257,20 +352,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500434",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
+   "id": "se-497164",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
    "kickoff": "2026-12-07T20:00:00+03:00",
    "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
+    "beIN SPORTS 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Czarni Slupsk",
-   "away": "GTK Gliwice"
+   "home": "Kasımpaşa",
+   "away": "Göztepe",
+   "turkish": true
   },
   {
    "id": "se-499090",

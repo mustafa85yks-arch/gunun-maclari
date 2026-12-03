@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T23:58:20+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T00:48:38+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-12-03T23:58:20+03:00",
+ "generatedAt": "2026-12-04T00:48:38+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,22 +17,6 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
-  {
-   "id": "se-494929",
-   "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
-   "competitionId": "nba",
-   "kickoff": "2026-12-04T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Atlanta Hawks",
-   "away": "Indiana Pacers"
-  },
   {
    "id": "se-494930",
    "sport": "basketbol",
@@ -69,22 +53,6 @@ GM_REGISTER_DAY({
    "away": "Cleveland Cavaliers"
   },
   {
-   "id": "se-494932",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-04T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "SA Spurs",
-   "away": "Toronto Raptors"
-  },
-  {
    "id": "se-500325",
    "sport": "buz pateni",
    "competition": "ISU Sürat Pateni Dünya Turu",
@@ -103,7 +71,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494933",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-04T06:00:00+03:00",
    "broadcasters": [
@@ -242,6 +210,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-498989",
+   "sport": "boks",
+   "competition": "Zuffa Boxing",
+   "competitionId": "zuffa-boxing",
+   "kickoff": "2026-12-04T16:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.McKenna",
+   "away": "J.Aleksejevs"
+  },
+  {
    "id": "se-498986",
    "sport": "dövüş sporları",
    "competition": "IBA President's Cup",
@@ -373,22 +357,6 @@ GM_REGISTER_DAY({
    "away": "Panathinaikos"
   },
   {
-   "id": "se-498989",
-   "sport": "boks",
-   "competition": "Zuffa Boxing",
-   "competitionId": "zuffa-boxing",
-   "kickoff": "2026-12-04T20:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "A.McKenna",
-   "away": "J.Aleksejevs"
-  },
-  {
    "id": "se-500418",
    "sport": "basketbol",
    "competition": "Polonya Basketbol Ligi",
@@ -454,22 +422,6 @@ GM_REGISTER_DAY({
    "away": "Kocaeli Akincilar"
   },
   {
-   "id": "se-500378",
-   "sport": "hentbol",
-   "competition": "Fransa Hentbol Ligi",
-   "competitionId": "fransa-hentbol-ligi",
-   "kickoff": "2026-12-04T22:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 5"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Limoges",
-   "away": "Tremblay"
-  },
-  {
    "id": "se-500369",
    "sport": "futbol",
    "competition": "Fransa Ligue 2",
@@ -484,6 +436,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Montpellier",
    "away": "Nantes"
+  },
+  {
+   "id": "se-500378",
+   "sport": "hentbol",
+   "competition": "Fransa Hentbol Ligi",
+   "competitionId": "fransa-hentbol-ligi",
+   "kickoff": "2026-12-04T22:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Limoges",
+   "away": "Tremblay"
   },
   {
    "id": "se-497490",
@@ -526,10 +494,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Toulouse",
    "away": "PSG"

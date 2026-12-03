@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T23:58:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T00:48:55+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-03T23:58:36+03:00",
+ "generatedAt": "2026-12-04T00:48:55+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -34,6 +34,22 @@ GM_REGISTER_DAY({
    "away": "CD Nacional"
   },
   {
+   "id": "se-500545",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Çeyrek Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-06T03:30:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics"
+  },
+  {
    "id": "se-500323",
    "sport": "buz pateni",
    "competition": "ISU Sürat Pateni Dünya Turu",
@@ -48,6 +64,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Gün 3",
    "away": "Repesaj Seansı"
+  },
+  {
+   "id": "se-500546",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Çeyrek Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-06T06:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Portland TB",
+   "away": "Memphis Grizzlies"
   },
   {
    "id": "se-497812",
@@ -241,9 +273,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Erzurumspor",
    "away": "Kocaelispor",
@@ -274,7 +307,7 @@ GM_REGISTER_DAY({
    "competitionId": "1-lig",
    "kickoff": "2026-12-06T13:30:00+03:00",
    "broadcasters": [
-    "TRT Spor",
+    "TRT Kurdi",
     "beIN SPORTS MAX 2"
    ],
    "verification": "tek_kaynak",
@@ -508,9 +541,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Gençlerbirliği",
    "away": "Eyüpspor",
@@ -525,9 +559,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Beşiktaş",
    "away": "Samsunspor",
@@ -890,9 +925,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Trabzonspor",
    "away": "Çorum FK",
@@ -942,9 +978,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bursaspor",
    "away": "Boluspor",
@@ -1211,6 +1248,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Atletico Madrid",
    "away": "Real Betis"
+  },
+  {
+   "id": "se-500461",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-06T23:30:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Houston Rockets",
+   "away": "Phoenix Suns"
   }
  ]
 });
