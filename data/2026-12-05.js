@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T06:36:35+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T13:53:28+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-03T06:36:35+03:00",
+ "generatedAt": "2026-12-03T13:53:28+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -78,6 +78,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Yedidağ",
    "away": "Başkent Beşiktaşlılar"
+  },
+  {
+   "id": "se-500426",
+   "sport": "hentbol",
+   "competition": "Hentbol U16 Regional Challenge Cup",
+   "competitionId": "hentbol-u16-regional-challenge-cup",
+   "kickoff": "2026-12-05T12:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Yunanistan",
+   "away": "Kuzey Makedonya"
   },
   {
    "id": "se-493819",
@@ -331,6 +347,22 @@ GM_REGISTER_DAY({
    "away": "Bochum"
   },
   {
+   "id": "se-500420",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-05T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kağıtspor",
+   "away": "Petkimspor"
+  },
+  {
    "id": "se-500376",
    "sport": "motor sporları",
    "competition": "FIA Formula 2",
@@ -518,6 +550,22 @@ GM_REGISTER_DAY({
    "away": "Deportivo"
   },
   {
+   "id": "se-500421",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-05T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Watergarden HT",
+   "away": "Akhisar Bel"
+  },
+  {
    "id": "se-497368",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -615,6 +663,54 @@ GM_REGISTER_DAY({
    ],
    "home": "Monza",
    "away": "Como"
+  },
+  {
+   "id": "se-500422",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-05T17:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Manisa BB",
+   "away": "Teşvikiye"
+  },
+  {
+   "id": "se-500423",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-05T17:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Çorlu Bld.",
+   "away": "Kütahya Bld."
+  },
+  {
+   "id": "se-500425",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-05T17:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "King Szczecin",
+   "away": "Stal Ostrow Wielkopolski"
   },
   {
    "id": "se-499011",
@@ -980,6 +1076,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Frosinone",
    "away": "Inter"
+  },
+  {
+   "id": "se-500424",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-05T20:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Titan Akademi",
+   "away": "Türk Telekom Gelişim"
   },
   {
    "id": "se-493822",

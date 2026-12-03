@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T06:36:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T13:53:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-03T06:36:43+03:00",
+ "generatedAt": "2026-12-03T13:53:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -91,22 +91,6 @@ GM_REGISTER_DAY({
    "away": "Frankfurt"
   },
   {
-   "id": "se-499650",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-08T20:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Neptunas",
-   "away": "Chemnitz"
-  },
-  {
    "id": "se-497870",
    "sport": "basketbol",
    "competition": "FIBA Şampiyonlar Ligi",
@@ -121,6 +105,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Slavia Prag",
    "away": "Bilbao Basket"
+  },
+  {
+   "id": "se-499650",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-08T20:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Neptunas",
+   "away": "Chemnitz"
   },
   {
    "id": "se-497871",

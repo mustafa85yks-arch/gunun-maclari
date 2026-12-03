@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T06:36:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T13:53:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-03T06:36:43+03:00",
+ "generatedAt": "2026-12-03T13:53:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -257,6 +257,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500434",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Czarni Slupsk",
+   "away": "GTK Gliwice"
+  },
+  {
    "id": "se-499090",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -288,6 +304,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Delonghi Treviso",
    "away": "Virtus Bologna"
+  },
+  {
+   "id": "se-500435",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-07T22:15:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Anwil Wloclawek",
+   "away": "Dabrowa Gornicza"
   },
   {
    "id": "se-499091",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T06:36:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T13:53:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-03T06:36:43+03:00",
+ "generatedAt": "2026-12-03T13:53:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -215,6 +215,22 @@ GM_REGISTER_DAY({
    "home": "Gebzespor",
    "away": "Aliağa FK",
    "turkish": true
+  },
+  {
+   "id": "se-500431",
+   "sport": "hentbol",
+   "competition": "Hentbol U16 Regional Challenge Cup",
+   "competitionId": "hentbol-u16-regional-challenge-cup",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "Kuzey Makedonya"
   },
   {
    "id": "se-497160",
@@ -454,6 +470,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500427",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-06T15:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karatay Bld.",
+   "away": "Halkbank"
+  },
+  {
    "id": "se-493323",
    "sport": "motor sporları",
    "competition": "Formula 1",
@@ -604,6 +636,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Osasuna",
    "away": "Elche"
+  },
+  {
+   "id": "se-500428",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kerasusspor",
+   "away": "Güngören Doruk"
   },
   {
    "id": "se-497847",
@@ -946,6 +994,7 @@ GM_REGISTER_DAY({
    "competitionId": "bundesliga",
    "kickoff": "2026-12-06T19:30:00+03:00",
    "broadcasters": [
+    "Idman TV Youtube",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",

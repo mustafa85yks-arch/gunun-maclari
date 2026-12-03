@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T06:36:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T13:53:20+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-12-03T06:36:26+03:00",
+ "generatedAt": "2026-12-03T13:53:20+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -53,20 +53,20 @@ GM_REGISTER_DAY({
    "away": "Washington Wizards"
   },
   {
-   "id": "se-500325",
-   "sport": "buz pateni",
-   "competition": "ISU Sürat Pateni Dünya Turu",
-   "competitionId": "isu-surat-pateni-dunya-turu",
+   "id": "se-494931",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
    "kickoff": "2026-12-04T04:00:00+03:00",
    "broadcasters": [
-    "ISU Youtube"
+    "Prime Video"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Gün 1",
-   "away": "Elemeler"
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers"
   },
   {
    "id": "se-494932",
@@ -85,20 +85,20 @@ GM_REGISTER_DAY({
    "away": "Toronto Raptors"
   },
   {
-   "id": "se-494931",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
+   "id": "se-500325",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Turu",
+   "competitionId": "isu-surat-pateni-dunya-turu",
    "kickoff": "2026-12-04T04:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "ISU Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Chicago Bulls",
-   "away": "Cleveland Cavaliers"
+   "home": "Gün 1",
+   "away": "Elemeler"
   },
   {
    "id": "se-494933",
@@ -163,6 +163,22 @@ GM_REGISTER_DAY({
    "title": "Antrenman Turları-1"
   },
   {
+   "id": "se-500419",
+   "sport": "hentbol",
+   "competition": "Hentbol U16 Regional Challenge Cup",
+   "competitionId": "hentbol-u16-regional-challenge-cup",
+   "kickoff": "2026-12-04T13:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "Yunanistan"
+  },
+  {
    "id": "se-500375",
    "sport": "motor sporları",
    "competition": "FIA Formula 2",
@@ -176,6 +192,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Sıralama Turları"
+  },
+  {
+   "id": "se-500417",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-04T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Egospor",
+   "away": "Beylikdüzü"
   },
   {
    "id": "se-493320",
@@ -313,10 +345,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Galatasaray",
    "away": "Ç.Rizespor",
@@ -355,6 +386,22 @@ GM_REGISTER_DAY({
    ],
    "home": "A.McKenna",
    "away": "J.Aleksejevs"
+  },
+  {
+   "id": "se-500418",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-04T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gornik Walbrzych",
+   "away": "Twarde Pierniki Torun"
   },
   {
    "id": "se-498990",

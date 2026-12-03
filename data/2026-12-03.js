@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T06:36:19+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-03T13:53:16+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-03",
- "generatedAt": "2026-12-03T06:36:19+03:00",
+ "generatedAt": "2026-12-03T13:53:16+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -183,6 +183,22 @@ GM_REGISTER_DAY({
    "away": "Minnesota TW"
   },
   {
+   "id": "se-500415",
+   "sport": "boks",
+   "competition": "Dünya Boks Kupasi",
+   "competitionId": "dunya-boks-kupasi",
+   "kickoff": "2026-12-03T09:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Finalleri",
+   "away": "Final"
+  },
+  {
    "id": "se-499518",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -216,6 +232,21 @@ GM_REGISTER_DAY({
    "away": "Ünlüler Karmasi"
   },
   {
+   "id": "se-500400",
+   "sport": "yüzme",
+   "competition": "FiNA Dünya Yüzme Şampiyonasi",
+   "competitionId": "fina-dunya-yuzme-sampiyonasi",
+   "kickoff": "2026-12-03T14:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Pekin"
+  },
+  {
    "id": "se-499519",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -231,6 +262,22 @@ GM_REGISTER_DAY({
    "home": "Eyüpspor",
    "away": "Muşspor",
    "turkish": true
+  },
+  {
+   "id": "se-500454",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-03T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Zob Ahan Isfahan",
+   "away": "Esteghlal FC"
   },
   {
    "id": "se-499899",
@@ -412,22 +459,6 @@ GM_REGISTER_DAY({
    "away": "Olimpia Milano"
   },
   {
-   "id": "se-499474",
-   "sport": "voleybol",
-   "competition": "CEV Kadinlar Şampiyonlar Ligi",
-   "competitionId": "cev-kadinlar-sampiyonlar-ligi",
-   "kickoff": "2026-12-03T22:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor Yildiz"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Paris Levallois",
-   "away": "Fenerbahçe Medicana"
-  },
-  {
    "id": "se-497485",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -442,6 +473,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Bayern Münih",
    "away": "Paris"
+  },
+  {
+   "id": "se-499474",
+   "sport": "voleybol",
+   "competition": "CEV Kadinlar Şampiyonlar Ligi",
+   "competitionId": "cev-kadinlar-sampiyonlar-ligi",
+   "kickoff": "2026-12-03T22:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Paris Levallois",
+   "away": "Fenerbahçe Medicana"
   },
   {
    "id": "se-499900",
