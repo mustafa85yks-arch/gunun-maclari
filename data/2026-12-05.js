@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T20:36:45+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T00:46:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T20:36:45+03:00",
+ "generatedAt": "2026-12-05T00:46:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -52,8 +52,8 @@ GM_REGISTER_DAY({
   {
    "id": "se-500542",
    "sport": "basketbol",
-   "competition": "NCAA Amerikan Futbolu  Futbolmaçları",
-   "competitionId": "ncaa-amerikan-futbolu-futbolmaclari",
+   "competition": "NCAA Amerikan Futbolu",
+   "competitionId": "ncaa-amerikan-futbolu",
    "kickoff": "2026-12-05T04:00:00+03:00",
    "broadcasters": [
     "S Sport Plus"
@@ -142,6 +142,22 @@ GM_REGISTER_DAY({
    "title": "Kadınlar 5km Toplu Çıkış"
   },
   {
+   "id": "se-497834",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
+   "kickoff": "2026-12-05T12:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Yedidağ",
+   "away": "Başkent Beşiktaşlılar"
+  },
+  {
    "id": "se-500426",
    "sport": "hentbol",
    "competition": "Hentbol U16 Regional Challenge Cup",
@@ -190,6 +206,22 @@ GM_REGISTER_DAY({
    "home": "Esenler Erokspor",
    "away": "Karşıyaka",
    "turkish": true
+  },
+  {
+   "id": "se-497835",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
+   "kickoff": "2026-12-05T13:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ankara Barosu",
+   "away": "Maliye Voleybol"
   },
   {
    "id": "se-499532",
@@ -257,6 +289,23 @@ GM_REGISTER_DAY({
    ],
    "home": "İnegöl Kafkas",
    "away": "Elazığspor",
+   "turkish": true
+  },
+  {
+   "id": "se-499536",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-05T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 3"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Beyoğlu Yeni Çarşı",
+   "away": "Fethiyespor",
    "turkish": true
   },
   {
