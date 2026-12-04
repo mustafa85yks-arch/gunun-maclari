@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T14:16:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T20:36:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-10",
- "generatedAt": "2026-12-04T14:16:23+03:00",
+ "generatedAt": "2026-12-04T20:36:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,6 +9,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-500651",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-10T18:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gence",
+   "away": "Rilski Sportist"
+  },
   {
    "id": "se-499595",
    "sport": "futbol",

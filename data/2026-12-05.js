@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T14:16:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T20:36:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T14:16:15+03:00",
+ "generatedAt": "2026-12-04T20:36:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -52,8 +52,8 @@ GM_REGISTER_DAY({
   {
    "id": "se-500542",
    "sport": "basketbol",
-   "competition": "NCAA Amerikan Futbolu",
-   "competitionId": "ncaa-amerikan-futbolu",
+   "competition": "NCAA Amerikan Futbolu  Futbolmaçları",
+   "competitionId": "ncaa-amerikan-futbolu-futbolmaclari",
    "kickoff": "2026-12-05T04:00:00+03:00",
    "broadcasters": [
     "S Sport Plus"
@@ -97,6 +97,21 @@ GM_REGISTER_DAY({
    "away": "SA Spurs"
   },
   {
+   "id": "se-500625",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Turu",
+   "competitionId": "isu-surat-pateni-dunya-turu",
+   "kickoff": "2026-12-05T09:00:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 2"
+  },
+  {
    "id": "se-500383",
    "sport": "motor sporları",
    "competition": "Gran Turismo World Series",
@@ -125,22 +140,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar 5km Toplu Çıkış"
-  },
-  {
-   "id": "se-497834",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
-   "kickoff": "2026-12-05T12:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Yedidağ",
-   "away": "Başkent Beşiktaşlılar"
   },
   {
    "id": "se-500426",
@@ -191,22 +190,6 @@ GM_REGISTER_DAY({
    "home": "Esenler Erokspor",
    "away": "Karşıyaka",
    "turkish": true
-  },
-  {
-   "id": "se-497835",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
-   "kickoff": "2026-12-05T13:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Ankara Barosu",
-   "away": "Maliye Voleybol"
   },
   {
    "id": "se-499532",
@@ -274,23 +257,6 @@ GM_REGISTER_DAY({
    ],
    "home": "İnegöl Kafkas",
    "away": "Elazığspor",
-   "turkish": true
-  },
-  {
-   "id": "se-499536",
-   "sport": "futbol",
-   "competition": "TFF 2. Lig",
-   "competitionId": "tff-2-lig",
-   "kickoff": "2026-12-05T13:00:00+03:00",
-   "broadcasters": [
-    "Tivibu Spor 3"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Beyoğlu Yeni Çarşı",
-   "away": "Fethiyespor",
    "turkish": true
   },
   {
@@ -646,9 +612,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Manisa FK",
    "away": "Bandırmaspor",
@@ -687,6 +654,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Watergarden HT",
    "away": "Akhisar Bel"
+  },
+  {
+   "id": "se-500626",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Kupasi",
+   "competitionId": "isu-surat-pateni-dunya-kupasi",
+   "kickoff": "2026-12-05T16:10:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 2"
   },
   {
    "id": "se-500584",
@@ -1150,22 +1132,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-499328",
-   "sport": "dövüş sporları",
-   "competition": "MMA Kafes Dövüşü",
-   "competitionId": "mma-kafes-dovusu",
-   "kickoff": "2026-12-05T19:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kasim Aras",
-   "away": "T.Flores"
-  },
-  {
    "id": "se-499065",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -1181,21 +1147,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Lille",
    "away": "Auxerre"
-  },
-  {
-   "id": "se-500382",
-   "sport": "motor sporları",
-   "competition": "Ferrari Challenge",
-   "competitionId": "ferrari-challenge",
-   "kickoff": "2026-12-05T19:45:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Yarış 2"
   },
   {
    "id": "se-499084",
@@ -1214,6 +1165,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Frosinone",
    "away": "Inter"
+  },
+  {
+   "id": "se-499328",
+   "sport": "dövüş sporları",
+   "competition": "MMA Kafes Dövüşü",
+   "competitionId": "mma-kafes-dovusu",
+   "kickoff": "2026-12-05T20:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kasim Aras",
+   "away": "T.Flores"
   },
   {
    "id": "se-500424",

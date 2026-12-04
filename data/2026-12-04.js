@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T14:16:07+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T20:36:37+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T14:16:07+03:00",
+ "generatedAt": "2026-12-04T20:36:37+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -253,6 +253,22 @@ GM_REGISTER_DAY({
    "away": "Beylikdüzü"
   },
   {
+   "id": "se-500618",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-04T15:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nassaji Mazandaran FC",
+   "away": "Chadormalu"
+  },
+  {
    "id": "se-500596",
    "sport": "kayaklı koşu",
    "competition": "Kuzey Kombine Dünya Kupasi",
@@ -266,6 +282,38 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar 5km Gundersen"
+  },
+  {
+   "id": "se-500619",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-04T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Mes Shahr Babak",
+   "away": "Golgohar"
+  },
+  {
+   "id": "se-500620",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-04T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Persepolis",
+   "away": "Sepahan Isfahan"
   },
   {
    "id": "se-493320",
@@ -296,6 +344,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Çeyrek Final Seans 1"
+  },
+  {
+   "id": "se-500621",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-04T16:00:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Aluminium Arak",
+   "away": "Paykan"
   },
   {
    "id": "se-500597",
@@ -441,21 +505,6 @@ GM_REGISTER_DAY({
    "away": "Kryvbas"
   },
   {
-   "id": "se-500381",
-   "sport": "motor sporları",
-   "competition": "Ferrari Challenge",
-   "competitionId": "ferrari-challenge",
-   "kickoff": "2026-12-04T19:35:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Yarış 1"
-  },
-  {
    "id": "se-500576",
    "sport": "kayakla atlama",
    "competition": "Kayakla Atlama Dünya Kupasi",
@@ -538,6 +587,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Al Nassr",
    "away": "Al Qadsiah"
+  },
+  {
+   "id": "se-500627",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Kupasi",
+   "competitionId": "isu-surat-pateni-dunya-kupasi",
+   "kickoff": "2026-12-04T20:55:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 1"
   },
   {
    "id": "se-497489",
@@ -758,10 +822,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Sporting Lisbon",
    "away": "Maritimo"
