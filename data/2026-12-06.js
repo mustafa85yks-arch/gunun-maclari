@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T08:04:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T13:37:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-04T08:04:50+03:00",
+ "generatedAt": "2026-12-04T13:37:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -113,6 +113,21 @@ GM_REGISTER_DAY({
    "title": "Nations Cup"
   },
   {
+   "id": "se-500587",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-06T11:20:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 138"
+  },
+  {
    "id": "se-500377",
    "sport": "motor sporları",
    "competition": "FIA Formula 2",
@@ -126,6 +141,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yarış"
+  },
+  {
+   "id": "se-500588",
+   "sport": "kayaklı koşu",
+   "competition": "Kayakli Koşu Dünya Kupasi",
+   "competitionId": "kayakli-kosu-dunya-kupasi",
+   "kickoff": "2026-12-06T12:20:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Skiatlon"
   },
   {
    "id": "se-493823",
@@ -319,6 +349,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500589",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-06T13:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Bayrak"
+  },
+  {
    "id": "se-499086",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -351,6 +396,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Liaoning",
    "away": "Guangdong"
+  },
+  {
+   "id": "se-500590",
+   "sport": "kayaklı koşu",
+   "competition": "Kayakli Koşu Dünya Kupasi",
+   "competitionId": "kayakli-kosu-dunya-kupasi",
+   "kickoff": "2026-12-06T14:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Skiatlon"
   },
   {
    "id": "se-497790",
@@ -684,6 +744,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Kerasusspor",
    "away": "Güngören Doruk"
+  },
+  {
+   "id": "se-500591",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Seans 1"
   },
   {
    "id": "se-497847",
@@ -1054,6 +1129,21 @@ GM_REGISTER_DAY({
    "away": "Arsenal"
   },
   {
+   "id": "se-500592",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-06T19:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Dev Slalom Ayak 1"
+  },
+  {
    "id": "se-499088",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -1197,6 +1287,21 @@ GM_REGISTER_DAY({
    "away": "Buz Adamlar GSK"
   },
   {
+   "id": "se-500593",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-06T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Seans 2"
+  },
+  {
    "id": "se-499072",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -1230,6 +1335,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Milan",
    "away": "Parma"
+  },
+  {
+   "id": "se-500594",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-06T22:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Dev Slalom Ayak 2"
   },
   {
    "id": "se-499757",

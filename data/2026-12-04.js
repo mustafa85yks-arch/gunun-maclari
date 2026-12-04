@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T08:04:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T13:37:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T08:04:37+03:00",
+ "generatedAt": "2026-12-04T13:37:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -116,6 +116,21 @@ GM_REGISTER_DAY({
    "title": "Antrenman Seansı"
   },
   {
+   "id": "se-500572",
+   "sport": "kayaklı koşu",
+   "competition": "Kayakli Koşu Dünya Kupasi",
+   "competitionId": "kayakli-kosu-dunya-kupasi",
+   "kickoff": "2026-12-04T11:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar 10km Klasik Stil"
+  },
+  {
    "id": "se-493319",
    "sport": "motor sporları",
    "competition": "Formula 1 Abu Dabi GP",
@@ -129,6 +144,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Antrenman Turları-1"
+  },
+  {
+   "id": "se-500573",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-04T12:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 102"
   },
   {
    "id": "se-500419",
@@ -147,6 +177,21 @@ GM_REGISTER_DAY({
    "away": "Yunanistan"
   },
   {
+   "id": "se-500574",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-04T13:25:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Sprint"
+  },
+  {
    "id": "se-500375",
    "sport": "motor sporları",
    "competition": "FIA Formula 2",
@@ -160,6 +205,36 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Sıralama Turları"
+  },
+  {
+   "id": "se-500557",
+   "sport": "yüzme",
+   "competition": "FiNA Dünya Yüzme Şampiyonasi",
+   "competitionId": "fina-dunya-yuzme-sampiyonasi",
+   "kickoff": "2026-12-04T14:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Pekin"
+  },
+  {
+   "id": "se-500595",
+   "sport": "kayaklı koşu",
+   "competition": "Kayakli Koşu Dünya Kupasi",
+   "competitionId": "kayakli-kosu-dunya-kupasi",
+   "kickoff": "2026-12-04T14:00:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler 10km Klasik Stil"
   },
   {
    "id": "se-500417",
@@ -178,6 +253,21 @@ GM_REGISTER_DAY({
    "away": "Beylikdüzü"
   },
   {
+   "id": "se-500596",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-04T15:40:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar 5km Gundersen"
+  },
+  {
    "id": "se-493320",
    "sport": "motor sporları",
    "competition": "Formula 1 Abu Dabi GP",
@@ -191,6 +281,36 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Antrenman Turları-2"
+  },
+  {
+   "id": "se-500575",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-04T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çeyrek Final Seans 1"
+  },
+  {
+   "id": "se-500597",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-04T16:10:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Sprint"
   },
   {
    "id": "se-497367",
@@ -240,6 +360,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Kerem Özmen",
    "away": "R.Galos"
+  },
+  {
+   "id": "se-500598",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-04T17:35:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 134 Gün 1"
   },
   {
    "id": "se-500347",
@@ -319,6 +454,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yarış 1"
+  },
+  {
+   "id": "se-500576",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-04T19:55:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 134 Elemeler"
   },
   {
    "id": "se-497156",
@@ -422,6 +572,36 @@ GM_REGISTER_DAY({
    "away": "Kocaeli Akincilar"
   },
   {
+   "id": "se-500577",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-04T21:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler İniş Gün 2"
+  },
+  {
+   "id": "se-500599",
+   "sport": "golf",
+   "competition": "Golf World Challenge",
+   "competitionId": "golf-world-challenge",
+   "kickoff": "2026-12-04T21:30:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 2"
+  },
+  {
    "id": "se-500369",
    "sport": "futbol",
    "competition": "Fransa Ligue 2",
@@ -484,6 +664,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Bayern Münih",
    "away": "Paderborn"
+  },
+  {
+   "id": "se-500578",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-04T22:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çeyrek Final Seans 2"
   },
   {
    "id": "se-499064",

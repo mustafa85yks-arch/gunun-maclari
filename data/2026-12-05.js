@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T08:04:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-04T13:37:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-04T08:04:44+03:00",
+ "generatedAt": "2026-12-04T13:37:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -112,6 +112,21 @@ GM_REGISTER_DAY({
    "title": "Manufacturers Cup"
   },
   {
+   "id": "se-500579",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-05T11:25:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar 5km Toplu Çıkış"
+  },
+  {
    "id": "se-497834",
    "sport": "voleybol",
    "competition": "TVF Erkekler 2. Lig",
@@ -142,6 +157,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Yunanistan",
    "away": "Kuzey Makedonya"
+  },
+  {
+   "id": "se-500580",
+   "sport": "kayaklı koşu",
+   "competition": "Kayakli Koşu Dünya Kupasi",
+   "competitionId": "kayakli-kosu-dunya-kupasi",
+   "kickoff": "2026-12-05T12:10:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Serbest Stil Sprint Elemeleri"
   },
   {
    "id": "se-493819",
@@ -314,6 +344,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500581",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-05T13:35:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler 10km Toplu Çıkış"
+  },
+  {
    "id": "se-497369",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -345,6 +390,21 @@ GM_REGISTER_DAY({
    ],
    "home": "İstanbul Voleybol",
    "away": "İstanbul BB"
+  },
+  {
+   "id": "se-500582",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-05T14:10:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Takip"
   },
   {
    "id": "se-497787",
@@ -409,6 +469,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Kağıtspor",
    "away": "Petkimspor"
+  },
+  {
+   "id": "se-500583",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-05T15:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 134"
   },
   {
    "id": "se-500376",
@@ -612,6 +687,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Watergarden HT",
    "away": "Akhisar Bel"
+  },
+  {
+   "id": "se-500584",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-05T16:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yarı Final Seans 1"
   },
   {
    "id": "se-497368",
@@ -1142,6 +1232,21 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom Gelişim"
   },
   {
+   "id": "se-500585",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-05T20:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Super G"
+  },
+  {
    "id": "se-493822",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -1385,6 +1490,21 @@ GM_REGISTER_DAY({
    ],
    "home": "St.Raphael",
    "away": "Nimes"
+  },
+  {
+   "id": "se-500586",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-05T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yarı Final Seans 2"
   },
   {
    "id": "se-499226",
