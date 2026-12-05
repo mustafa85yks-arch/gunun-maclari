@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T00:46:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T05:52:07+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T00:46:06+03:00",
+ "generatedAt": "2026-12-05T05:52:07+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -405,6 +405,21 @@ GM_REGISTER_DAY({
    ],
    "home": "İstanbul Voleybol",
    "away": "İstanbul BB"
+  },
+  {
+   "id": "se-500734",
+   "sport": "yüzme",
+   "competition": "FiNA Dünya Yüzme Şampiyonasi",
+   "competitionId": "fina-dunya-yuzme-sampiyonasi",
+   "kickoff": "2026-12-05T14:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Pekin"
   },
   {
    "id": "se-500582",
@@ -1020,10 +1035,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Bournemouth",
    "away": "Hull City"
@@ -1248,6 +1262,23 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom Gelişim"
   },
   {
+   "id": "se-500730",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-05T20:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Lleida",
+   "away": "Iberostar Tenerife"
+  },
+  {
    "id": "se-500585",
    "sport": "alp disiplini",
    "competition": "Alp Disiplini Dünya Kupasi",
@@ -1387,10 +1418,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Santa Clara",
    "away": "Porto"
@@ -1718,6 +1748,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Barcelona",
    "away": "Celta Vigo"
+  },
+  {
+   "id": "se-500731",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-05T23:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Zaragoza",
+   "away": "Breogan"
   },
   {
    "id": "se-499340",

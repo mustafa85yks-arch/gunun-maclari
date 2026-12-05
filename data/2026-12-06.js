@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T00:46:14+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T05:52:13+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T00:46:14+03:00",
+ "generatedAt": "2026-12-05T05:52:13+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -318,10 +318,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Erzurumspor",
    "away": "Kocaelispor",
@@ -616,10 +615,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Gençlerbirliği",
    "away": "Eyüpspor",
@@ -1068,10 +1066,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Bursaspor",
    "away": "Boluspor",
@@ -1399,6 +1396,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Houston Rockets",
    "away": "Phoenix Suns"
+  },
+  {
+   "id": "se-500729",
+   "sport": "amerikan futbolu",
+   "competition": "NCAA Amerikan Futbolu",
+   "competitionId": "ncaa-amerikan-futbolu",
+   "kickoff": "2026-12-06T23:59:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Georgia Bulldogs",
+   "away": "Texas Longhorns"
   }
  ]
 });
