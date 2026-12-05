@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T05:52:13+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T06:49:56+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T05:52:13+03:00",
+ "generatedAt": "2026-12-05T06:49:56+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -173,26 +173,6 @@ GM_REGISTER_DAY({
    "title": "Erkekler Skiatlon"
   },
   {
-   "id": "se-493823",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
-   "kickoff": "2026-12-06T13:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 5"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Trabzonspor",
-   "turkish": true,
-   "tags": [
-    "derbi"
-   ]
-  },
-  {
    "id": "se-497261",
    "sport": "voleybol",
    "competition": "TVF Erkekler 1. Lig",
@@ -223,23 +203,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Muşspor",
    "away": "Isparta 32 Spor",
-   "turkish": true
-  },
-  {
-   "id": "se-499542",
-   "sport": "futbol",
-   "competition": "TFF 2. Lig",
-   "competitionId": "tff-2-lig",
-   "kickoff": "2026-12-06T13:00:00+03:00",
-   "broadcasters": [
-    "Tivibu Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "24 Erzincanspor",
-   "away": "Ankaragücü",
    "turkish": true
   },
   {
@@ -318,9 +281,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Erzurumspor",
    "away": "Kocaelispor",
@@ -615,9 +579,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Gençlerbirliği",
    "away": "Eyüpspor",
@@ -1066,9 +1031,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bursaspor",
    "away": "Boluspor",
