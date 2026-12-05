@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T16:09:54+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T20:39:10+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T16:09:54+03:00",
+ "generatedAt": "2026-12-05T20:39:10+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -206,7 +206,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "TVF Spor Lisesi",
-   "away": "Niksar Bld. Canlıspor yayınları"
+   "away": "Niksar Bld."
   },
   {
    "id": "se-499540",
@@ -318,10 +318,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Erzurumspor",
    "away": "Kocaelispor",
@@ -616,10 +615,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Gençlerbirliği",
    "away": "Eyüpspor",
@@ -1068,10 +1066,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Bursaspor",
    "away": "Boluspor",
