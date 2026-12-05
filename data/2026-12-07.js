@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T20:39:10+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T00:40:31+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-05T20:39:10+03:00",
+ "generatedAt": "2026-12-06T00:40:31+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -50,6 +50,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Missouri Tigers",
    "away": "Kansas Jayhawks"
+  },
+  {
+   "id": "se-500810",
+   "sport": "futbol",
+   "competition": "Arjantin Primera Division",
+   "competitionId": "arjantin-primera-division",
+   "kickoff": "2026-12-07T01:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "River Plate",
+   "away": "CA Independiente"
   },
   {
    "id": "se-500462",
@@ -130,6 +147,23 @@ GM_REGISTER_DAY({
    ],
    "home": "OKC Thunder",
    "away": "LA Lakers"
+  },
+  {
+   "id": "se-500811",
+   "sport": "futbol",
+   "competition": "Arjantin Primera Division",
+   "competitionId": "arjantin-primera-division",
+   "kickoff": "2026-12-07T04:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rosario Central",
+   "away": "Boca Juniors"
   },
   {
    "id": "se-500467",
@@ -272,7 +306,7 @@ GM_REGISTER_DAY({
    "competitionId": "hentbol-kadinlar-avrupa-sampiyonasi",
    "kickoff": "2026-12-07T18:30:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -300,6 +334,23 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-497164",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kasımpaşa",
+   "away": "Göztepe",
+   "turkish": true
+  },
+  {
    "id": "se-498630",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -316,22 +367,6 @@ GM_REGISTER_DAY({
    "home": "Fatih Karagümrük",
    "away": "Vanspor",
    "turkish": true
-  },
-  {
-   "id": "se-500434",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-07T20:00:00+03:00",
-   "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Czarni Slupsk",
-   "away": "GTK Gliwice"
   },
   {
    "id": "se-498631",
@@ -352,21 +387,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497164",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
+   "id": "se-500434",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
    "kickoff": "2026-12-07T20:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 1"
+    "Polonya Basketbol Ligi Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Kasımpaşa",
-   "away": "Göztepe",
-   "turkish": true
+   "home": "Czarni Slupsk",
+   "away": "GTK Gliwice"
   },
   {
    "id": "se-499090",
@@ -392,6 +426,7 @@ GM_REGISTER_DAY({
    "competitionId": "italya-basketbol-ligi",
    "kickoff": "2026-12-07T22:00:00+03:00",
    "broadcasters": [
+    "İtalya Basketbol Ligi Youtube",
     "Euroleague TV"
    ],
    "verification": "tek_kaynak",

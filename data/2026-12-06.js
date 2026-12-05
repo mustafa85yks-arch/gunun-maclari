@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T20:39:10+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T00:40:31+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-05T20:39:10+03:00",
+ "generatedAt": "2026-12-06T00:40:31+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -318,9 +318,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Erzurumspor",
    "away": "Kocaelispor",
@@ -394,6 +395,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Genoa",
    "away": "Torino"
+  },
+  {
+   "id": "se-500812",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-06T14:30:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Real Madrid",
+   "away": "MoraBanc Andorra"
   },
   {
    "id": "se-497813",
@@ -615,9 +633,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Gençlerbirliği",
    "away": "Eyüpspor",
@@ -939,6 +958,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500767",
+   "sport": "basketbol",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
+   "kickoff": "2026-12-06T18:00:00+03:00",
+   "broadcasters": [
+    "İtalya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bernardo Cantu",
+   "away": "Varese"
+  },
+  {
    "id": "se-499755",
    "sport": "futbol",
    "competition": "İspanya La Liga",
@@ -1066,9 +1101,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bursaspor",
    "away": "Boluspor",
@@ -1283,6 +1319,23 @@ GM_REGISTER_DAY({
    "away": "JV Jaguars"
   },
   {
+   "id": "se-500813",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-06T21:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Unicaja Malaga",
+   "away": "Valencia Basket"
+  },
+  {
    "id": "se-497854",
    "sport": "buz hokeyi",
    "competition": "TBHF Kadinlar Süper Ligi",
@@ -1337,13 +1390,11 @@ GM_REGISTER_DAY({
    "competitionId": "serie-a",
    "kickoff": "2026-12-06T22:45:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
+    "S Sport Plus"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "ssport.tv"
+    "sporekrani.com"
    ],
    "home": "Milan",
    "away": "Parma"
@@ -1388,7 +1439,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-06T23:30:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1396,22 +1449,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Houston Rockets",
    "away": "Phoenix Suns"
-  },
-  {
-   "id": "se-500729",
-   "sport": "amerikan futbolu",
-   "competition": "NCAA Amerikan Futbolu",
-   "competitionId": "ncaa-amerikan-futbolu",
-   "kickoff": "2026-12-06T23:59:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Georgia Bulldogs",
-   "away": "Texas Longhorns"
   }
  ]
 });
