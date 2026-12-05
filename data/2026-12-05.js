@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T06:49:49+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-05T16:09:49+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-05",
- "generatedAt": "2026-12-05T06:49:49+03:00",
+ "generatedAt": "2026-12-05T16:09:49+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -142,6 +142,22 @@ GM_REGISTER_DAY({
    "title": "Kadınlar 5km Toplu Çıkış"
   },
   {
+   "id": "se-500764",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-05T11:45:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "WS Wanderers",
+   "away": "Perth Glory"
+  },
+  {
    "id": "se-497834",
    "sport": "voleybol",
    "competition": "TVF Erkekler 2. Lig",
@@ -172,6 +188,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Yunanistan",
    "away": "Kuzey Makedonya"
+  },
+  {
+   "id": "se-500763",
+   "sport": "golf",
+   "competition": "DP World Tour Golf",
+   "competitionId": "dp-world-tour-golf",
+   "kickoff": "2026-12-05T12:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Güney Afrika"
   },
   {
    "id": "se-500580",
@@ -599,6 +631,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500765",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-05T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Malavan",
+   "away": "Shams Azar"
+  },
+  {
    "id": "se-497158",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -718,6 +766,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Watergarden HT",
    "away": "Akhisar Bel"
+  },
+  {
+   "id": "se-500766",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-05T16:00:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sanat Naft",
+   "away": "Khaybar"
   },
   {
    "id": "se-500626",
