@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T00:40:31+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T05:16:17+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T00:40:31+03:00",
+ "generatedAt": "2026-12-06T05:16:17+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -128,6 +128,21 @@ GM_REGISTER_DAY({
    "title": "Nations Cup"
   },
   {
+   "id": "se-500816",
+   "sport": "atletizm",
+   "competition": "Şehir Maratonu",
+   "competitionId": "sehir-maratonu",
+   "kickoff": "2026-12-06T10:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Uluslararası Göbeklitepe Yarı Maratonu"
+  },
+  {
    "id": "se-500587",
    "sport": "kayaklı koşu",
    "competition": "Kuzey Kombine Dünya Kupasi",
@@ -171,6 +186,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkekler Skiatlon"
+  },
+  {
+   "id": "se-500818",
+   "sport": "yüzme",
+   "competition": "FiNA Dünya Yüzme Şampiyonasi",
+   "competitionId": "fina-dunya-yuzme-sampiyonasi",
+   "kickoff": "2026-12-06T12:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Pekin"
   },
   {
    "id": "se-493823",
@@ -308,6 +338,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Türkiye",
    "away": "Kuzey Makedonya"
+  },
+  {
+   "id": "se-500814",
+   "sport": "futbol",
+   "competition": "TFF Elit U17 Ligi",
+   "competitionId": "tff-elit-u17-ligi",
+   "kickoff": "2026-12-06T13:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "İstanbul Başakşehir",
+   "turkish": true
   },
   {
    "id": "se-497160",
