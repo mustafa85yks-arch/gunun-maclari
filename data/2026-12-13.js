@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T06:29:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T16:07:59+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-13",
- "generatedAt": "2026-12-06T06:29:37+03:00",
+ "generatedAt": "2026-12-06T16:07:59+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -420,19 +420,21 @@ GM_REGISTER_DAY({
    "away": "Beşiktaş"
   },
   {
-   "id": "se-500514",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "id": "se-493833",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
    "kickoff": "2026-12-13T15:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "beIN SPORTS 5"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Londra Yayın 4"
+   "home": "Bursaspor",
+   "away": "Esenler Erokspor",
+   "turkish": true
   },
   {
    "id": "se-499053",
@@ -451,21 +453,19 @@ GM_REGISTER_DAY({
    "away": "Wolfsburg"
   },
   {
-   "id": "se-493833",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "id": "se-500514",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
    "kickoff": "2026-12-13T15:30:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Bursaspor",
-   "away": "Esenler Erokspor",
-   "turkish": true
+   "title": "Londra Yayın 4"
   },
   {
    "id": "se-497170",
@@ -482,91 +482,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Ç.Rizespor",
    "away": "İstanbul Başakşehir",
-   "turkish": true
-  },
-  {
-   "id": "se-497171",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-13T16:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Göztepe",
-   "away": "Konyaspor",
-   "turkish": true
-  },
-  {
-   "id": "se-498639",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-13T16:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Ümraniyespor",
-   "away": "Batman Petrol",
-   "turkish": true
-  },
-  {
-   "id": "se-498735",
-   "sport": "hentbol",
-   "competition": "Hentbol Erkekler Süper Ligi",
-   "competitionId": "hentbol-erkekler-super-ligi",
-   "kickoff": "2026-12-13T16:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Spor Toto SK",
-   "away": "Göztepe"
-  },
-  {
-   "id": "se-498739",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
-   "kickoff": "2026-12-13T16:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Zeren Spor",
-   "away": "Nilüfer Bld.",
-   "turkish": true
-  },
-  {
-   "id": "se-498740",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
-   "kickoff": "2026-12-13T16:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Beşiktaş",
-   "away": "İlbank",
    "turkish": true
   },
   {
@@ -587,6 +502,91 @@ GM_REGISTER_DAY({
    "away": "Valencia"
   },
   {
+   "id": "se-498740",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
+   "kickoff": "2026-12-13T16:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Beşiktaş",
+   "away": "İlbank",
+   "turkish": true
+  },
+  {
+   "id": "se-498739",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
+   "kickoff": "2026-12-13T16:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Zeren Spor",
+   "away": "Nilüfer Bld.",
+   "turkish": true
+  },
+  {
+   "id": "se-498735",
+   "sport": "hentbol",
+   "competition": "Hentbol Erkekler Süper Ligi",
+   "competitionId": "hentbol-erkekler-super-ligi",
+   "kickoff": "2026-12-13T16:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Spor Toto SK",
+   "away": "Göztepe"
+  },
+  {
+   "id": "se-498639",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-13T16:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ümraniyespor",
+   "away": "Batman Petrol",
+   "turkish": true
+  },
+  {
+   "id": "se-497171",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-13T16:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "Konyaspor",
+   "turkish": true
+  },
+  {
    "id": "se-498729",
    "sport": "basketbol",
    "competition": "Basketbol 1. Ligi",
@@ -601,22 +601,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Fenerbahçe Gelişim",
    "away": "Darüşşafaka"
-  },
-  {
-   "id": "se-499079",
-   "sport": "futbol",
-   "competition": "Fransa Ligue 1",
-   "competitionId": "ligue-1",
-   "kickoff": "2026-12-13T17:00:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Lorient",
-   "away": "Lille"
   },
   {
    "id": "se-498736",
@@ -667,6 +651,23 @@ GM_REGISTER_DAY({
    "away": "Everton"
   },
   {
+   "id": "se-499097",
+   "sport": "futbol",
+   "competition": "İtalya Serie A",
+   "competitionId": "serie-a",
+   "kickoff": "2026-12-13T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Inter",
+   "away": "Torino"
+  },
+  {
    "id": "se-499136",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -683,21 +684,20 @@ GM_REGISTER_DAY({
    "away": "Bournemouth"
   },
   {
-   "id": "se-499097",
+   "id": "se-499079",
    "sport": "futbol",
-   "competition": "İtalya Serie A",
-   "competitionId": "serie-a",
+   "competition": "Fransa Ligue 1",
+   "competitionId": "ligue-1",
    "kickoff": "2026-12-13T17:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
+    "beIN CONNECT"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Inter",
-   "away": "Torino"
+   "home": "Lorient",
+   "away": "Lille"
   },
   {
    "id": "se-498741",
@@ -802,26 +802,6 @@ GM_REGISTER_DAY({
    "away": "Buz Adamlar GSK"
   },
   {
-   "id": "se-497172",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-13T19:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe",
-   "away": "Trabzonspor",
-   "turkish": true,
-   "tags": [
-    "derbi"
-   ]
-  },
-  {
    "id": "se-497374",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -857,6 +837,26 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-497172",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-13T19:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "Trabzonspor",
+   "turkish": true,
+   "tags": [
+    "derbi"
+   ]
+  },
+  {
    "id": "se-499080",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -873,22 +873,6 @@ GM_REGISTER_DAY({
    "away": "Monaco"
   },
   {
-   "id": "se-499139",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-13T19:30:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Coventry",
-   "away": "Aston Villa"
-  },
-  {
    "id": "se-499026",
    "sport": "futbol",
    "competition": "Almanya Bundesliga",
@@ -903,6 +887,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Hoffenheim",
    "away": "Bayern Münih"
+  },
+  {
+   "id": "se-499139",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-13T19:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Coventry",
+   "away": "Aston Villa"
   },
   {
    "id": "se-499098",
@@ -1018,21 +1018,6 @@ GM_REGISTER_DAY({
    "away": "Bayer Leverkusen"
   },
   {
-   "id": "se-500517",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
-   "kickoff": "2026-12-13T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Londra Yayın 5"
-  },
-  {
    "id": "se-500518",
    "sport": "futbol",
    "competition": "Hollanda Eredivisie",
@@ -1047,6 +1032,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Ajax",
    "away": "Cambuur"
+  },
+  {
+   "id": "se-500517",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-13T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Londra Yayın 5"
   },
   {
    "id": "se-499140",

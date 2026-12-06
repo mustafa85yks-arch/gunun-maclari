@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T06:29:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T16:07:59+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-06T06:29:37+03:00",
+ "generatedAt": "2026-12-06T16:07:59+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -44,22 +44,6 @@ GM_REGISTER_DAY({
    "away": "Charlotte Hornets"
   },
   {
-   "id": "se-500470",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-08T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Chicago Bulls",
-   "away": "Brooklyn Nets"
-  },
-  {
    "id": "se-500471",
    "sport": "basketbol",
    "competition": "NBA",
@@ -74,6 +58,22 @@ GM_REGISTER_DAY({
    ],
    "home": "NO Pelicans",
    "away": "GS Warriors"
+  },
+  {
+   "id": "se-500470",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-08T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Chicago Bulls",
+   "away": "Brooklyn Nets"
   },
   {
    "id": "se-500483",
@@ -189,22 +189,6 @@ GM_REGISTER_DAY({
    "away": "Bilbao Basket"
   },
   {
-   "id": "se-500628",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-08T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Dinamo Bükreş",
-   "away": "Oostende"
-  },
-  {
    "id": "se-499650",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -219,6 +203,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Neptunas",
    "away": "Chemnitz"
+  },
+  {
+   "id": "se-500628",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-08T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dinamo Bükreş",
+   "away": "Oostende"
   },
   {
    "id": "se-497871",
@@ -333,22 +333,6 @@ GM_REGISTER_DAY({
    "away": "Parnu"
   },
   {
-   "id": "se-497873",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-08T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "BC Igokea",
-   "away": "Alba Berlin"
-  },
-  {
    "id": "se-499652",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -363,6 +347,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Le Mans Basket",
    "away": "Tortona"
+  },
+  {
+   "id": "se-497873",
+   "sport": "basketbol",
+   "competition": "FIBA Şampiyonlar Ligi",
+   "competitionId": "fiba-sampiyonlar-ligi",
+   "kickoff": "2026-12-08T22:00:00+03:00",
+   "broadcasters": [
+    "FIBA Şampiyonlar Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "BC Igokea",
+   "away": "Alba Berlin"
   },
   {
    "id": "se-499552",

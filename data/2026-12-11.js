@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T06:29:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T16:07:59+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-06T06:29:37+03:00",
+ "generatedAt": "2026-12-06T16:07:59+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -10,7 +10,7 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-500472",
+   "id": "se-500473",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -22,8 +22,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Charlotte Hornets",
-   "away": "New York Knicks"
+   "home": "Orlando Magic",
+   "away": "Chicago Bulls"
   },
   {
    "id": "se-500474",
@@ -42,7 +42,7 @@ GM_REGISTER_DAY({
    "away": "Indiana Pacers"
   },
   {
-   "id": "se-500473",
+   "id": "se-500472",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -54,8 +54,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Orlando Magic",
-   "away": "Chicago Bulls"
+   "home": "Charlotte Hornets",
+   "away": "New York Knicks"
   },
   {
    "id": "se-500475",

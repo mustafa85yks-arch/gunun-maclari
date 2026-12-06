@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T06:29:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T16:07:59+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-06",
- "generatedAt": "2026-12-06T06:29:37+03:00",
+ "generatedAt": "2026-12-06T16:07:59+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -256,23 +256,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-499542",
-   "sport": "futbol",
-   "competition": "TFF 2. Lig",
-   "competitionId": "tff-2-lig",
-   "kickoff": "2026-12-06T13:00:00+03:00",
-   "broadcasters": [
-    "Tivibu Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "24 Erzincanspor",
-   "away": "Ankaragücü",
-   "turkish": true
-  },
-  {
    "id": "se-499543",
    "sport": "futbol",
    "competition": "TFF 2. Lig",
@@ -424,6 +407,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar Bayrak"
+  },
+  {
+   "id": "se-500834",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-06T14:00:00+03:00",
+   "broadcasters": [
+    "D Smart Kanal 81"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Basquet Girona",
+   "away": "Barcelona"
   },
   {
    "id": "se-499086",
@@ -604,6 +603,23 @@ GM_REGISTER_DAY({
    ],
    "home": "52 Orduspor",
    "away": "Karacabey Bld.",
+   "turkish": true
+  },
+  {
+   "id": "se-499542",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-06T15:30:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "24 Erzincanspor",
+   "away": "Ankaragücü",
    "turkish": true
   },
   {
@@ -838,6 +854,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Final Seans 1"
+  },
+  {
+   "id": "se-500896",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-06T16:00:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fajr Sepasi",
+   "away": "Esteghlal Khuzestan"
   },
   {
    "id": "se-497847",

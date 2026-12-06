@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T06:29:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T16:07:59+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-06T06:29:37+03:00",
+ "generatedAt": "2026-12-06T16:07:59+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -351,22 +351,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-498630",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
+   "id": "se-500434",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
    "kickoff": "2026-12-07T20:00:00+03:00",
    "broadcasters": [
-    "TRT Kurdi",
-    "beIN SPORTS MAX 1"
+    "Polonya Basketbol Ligi Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Fatih Karagümrük",
-   "away": "Vanspor",
-   "turkish": true
+   "home": "Czarni Slupsk",
+   "away": "GTK Gliwice"
   },
   {
    "id": "se-498631",
@@ -387,20 +385,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500434",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
+   "id": "se-498630",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
    "kickoff": "2026-12-07T20:00:00+03:00",
    "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
+    "TRT Kurdi",
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Czarni Slupsk",
-   "away": "GTK Gliwice"
+   "home": "Fatih Karagümrük",
+   "away": "Vanspor",
+   "turkish": true
   },
   {
    "id": "se-499090",
