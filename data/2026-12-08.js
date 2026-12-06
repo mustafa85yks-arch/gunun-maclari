@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T05:16:17+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T06:29:37+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-06T05:16:17+03:00",
+ "generatedAt": "2026-12-06T06:29:37+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -12,7 +12,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-500468",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-08T03:00:00+03:00",
    "broadcasters": [
@@ -186,7 +186,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Slavia Prag",
-   "away": "Bilbao Basket Basketbolmaçları"
+   "away": "Bilbao Basket"
   },
   {
    "id": "se-500628",
@@ -282,7 +282,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Rasta Vechta",
-   "away": "Cholet Basket Basketbolmaçları"
+   "away": "Cholet Basket"
   },
   {
    "id": "se-499651",
