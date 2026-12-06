@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T20:36:10+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T00:35:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-06T20:36:10+03:00",
+ "generatedAt": "2026-12-07T00:35:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -25,6 +25,44 @@ GM_REGISTER_DAY({
    ],
    "home": "Houston Cougars",
    "away": "Alabama"
+  },
+  {
+   "id": "se-500939",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Yarı Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-09T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Atlanta Hawks",
+   "away": "Boston Celtics",
+   "tags": [
+    "yari-final"
+   ]
+  },
+  {
+   "id": "se-500940",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Yarı Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-09T05:30:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Memphis Grizzlies",
+   "away": "SA Spurs",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-497786",
@@ -139,7 +177,7 @@ GM_REGISTER_DAY({
    "away": "Fribourg Olympic"
   },
   {
-   "id": "se-500638",
+   "id": "se-500643",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -151,40 +189,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Opava",
-   "away": "BC Trepca"
-  },
-  {
-   "id": "se-500639",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-09T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "SCMU Craiova",
-   "away": "Esenler Erokspor"
-  },
-  {
-   "id": "se-500641",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-09T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Tartu Ulikool",
-   "away": "Petrolina AEK"
+   "home": "VEF Riga",
+   "away": "CSM Oradea"
   },
   {
    "id": "se-500642",
@@ -203,7 +209,7 @@ GM_REGISTER_DAY({
    "away": "Elan Chalon"
   },
   {
-   "id": "se-500643",
+   "id": "se-500641",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -215,8 +221,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "VEF Riga",
-   "away": "CSM Oradea"
+   "home": "Tartu Ulikool",
+   "away": "Petrolina AEK"
   },
   {
    "id": "se-500640",
@@ -233,6 +239,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Szolnoki Olaj",
    "away": "Patrioti Levice"
+  },
+  {
+   "id": "se-500639",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-09T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "SCMU Craiova",
+   "away": "Esenler Erokspor"
+  },
+  {
+   "id": "se-500638",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-09T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Opava",
+   "away": "BC Trepca"
   },
   {
    "id": "se-500636",

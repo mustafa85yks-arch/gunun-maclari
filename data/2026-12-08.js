@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T20:36:10+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T00:35:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-06T20:36:10+03:00",
+ "generatedAt": "2026-12-07T00:35:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -44,22 +44,6 @@ GM_REGISTER_DAY({
    "away": "Charlotte Hornets"
   },
   {
-   "id": "se-500471",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-08T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "NO Pelicans",
-   "away": "GS Warriors"
-  },
-  {
    "id": "se-500470",
    "sport": "basketbol",
    "competition": "NBA",
@@ -74,6 +58,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Chicago Bulls",
    "away": "Brooklyn Nets"
+  },
+  {
+   "id": "se-500471",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-08T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "NO Pelicans",
+   "away": "GS Warriors"
   },
   {
    "id": "se-500483",

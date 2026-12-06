@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-06T20:36:10+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T00:35:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-06T20:36:10+03:00",
+ "generatedAt": "2026-12-07T00:35:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -41,7 +41,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-07T01:00:00+03:00",
    "broadcasters": [
     "S Sport Plus",
-    "S Sport 2"
+    "S Sport"
    ],
    "verification": "dogrulandi",
    "sources": [
@@ -248,24 +248,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-498628",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-07T17:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN SPORTS 2"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Iğdir FK",
-   "away": "Sivasspor",
-   "turkish": true
-  },
-  {
    "id": "se-498629",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -281,6 +263,24 @@ GM_REGISTER_DAY({
    ],
    "home": "Mardin 1969",
    "away": "Sarıyer",
+   "turkish": true
+  },
+  {
+   "id": "se-498628",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-07T17:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN SPORTS 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Iğdir FK",
+   "away": "Sivasspor",
    "turkish": true
   },
   {
@@ -334,23 +334,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497164",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-07T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kasımpaşa",
-   "away": "Göztepe",
-   "turkish": true
-  },
-  {
    "id": "se-500434",
    "sport": "basketbol",
    "competition": "Polonya Basketbol Ligi",
@@ -365,24 +348,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Czarni Slupsk",
    "away": "GTK Gliwice"
-  },
-  {
-   "id": "se-498631",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-07T20:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN SPORTS 2"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Esenler Erokspor",
-   "away": "Pendikspor",
-   "turkish": true
   },
   {
    "id": "se-498630",
@@ -403,6 +368,41 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-497164",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kasımpaşa",
+   "away": "Göztepe",
+   "turkish": true
+  },
+  {
+   "id": "se-498631",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN SPORTS 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Esenler Erokspor",
+   "away": "Pendikspor",
+   "turkish": true
+  },
+  {
    "id": "se-499090",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -418,6 +418,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Venezia",
    "away": "Sassuolo"
+  },
+  {
+   "id": "se-500938",
+   "sport": "futbol",
+   "competition": "İspanya La Liga 2",
+   "competitionId": "ispanya-la-liga-2",
+   "kickoff": "2026-12-07T20:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Cordoba",
+   "away": "Las Palmas"
   },
   {
    "id": "se-499625",
