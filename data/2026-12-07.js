@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T00:35:34+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T05:27:10+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T00:35:34+03:00",
+ "generatedAt": "2026-12-07T05:27:10+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -275,9 +275,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Iğdir FK",
    "away": "Sivasspor",
@@ -325,9 +326,10 @@ GM_REGISTER_DAY({
     "beIN SPORTS 5",
     "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bandırma Bordo",
    "away": "Beşiktaş Fuzul",
@@ -376,9 +378,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Kasımpaşa",
    "away": "Göztepe",
@@ -394,9 +397,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Esenler Erokspor",
    "away": "Pendikspor",
