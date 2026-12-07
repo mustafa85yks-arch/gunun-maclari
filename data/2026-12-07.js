@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T06:48:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T17:58:05+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-07",
- "generatedAt": "2026-12-07T06:48:06+03:00",
+ "generatedAt": "2026-12-07T17:58:05+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,21 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-500948",
+   "sport": "snooker",
+   "competition": "Snooker Birleşik Krallik Şampiyonasi",
+   "competitionId": "snooker-birlesik-krallik-sampiyonasi",
+   "kickoff": "2026-12-07T00:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Seans 2"
+  },
   {
    "id": "se-498972",
    "sport": "amerikan futbolu",
@@ -52,6 +67,22 @@ GM_REGISTER_DAY({
    "away": "Kansas Jayhawks"
   },
   {
+   "id": "se-500462",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-07T01:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Utah Jazz",
+   "away": "Milwaukee Bucks"
+  },
+  {
    "id": "se-500810",
    "sport": "futbol",
    "competition": "Arjantin Primera Division",
@@ -67,22 +98,6 @@ GM_REGISTER_DAY({
    ],
    "home": "River Plate",
    "away": "CA Independiente"
-  },
-  {
-   "id": "se-500462",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-07T01:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Utah Jazz",
-   "away": "Milwaukee Bucks"
   },
   {
    "id": "se-500463",
@@ -248,22 +263,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-498629",
+   "id": "se-501123",
    "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-07T17:00:00+03:00",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-07T16:45:00+03:00",
    "broadcasters": [
-    "TRT Kurdi",
-    "beIN SPORTS MAX 1"
+    "Spor Smart",
+    "Smart Spor HD"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Mardin 1969",
-   "away": "Sarıyer",
-   "turkish": true
+   "home": "Pakhtakor",
+   "away": "Tractor Sazi"
   },
   {
    "id": "se-498628",
@@ -282,6 +296,24 @@ GM_REGISTER_DAY({
    ],
    "home": "Iğdir FK",
    "away": "Sivasspor",
+   "turkish": true
+  },
+  {
+   "id": "se-498629",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-07T17:00:00+03:00",
+   "broadcasters": [
+    "TRT Kurdi",
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Mardin 1969",
+   "away": "Sarıyer",
    "turkish": true
   },
   {
@@ -336,38 +368,37 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500434",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-07T20:00:00+03:00",
+   "id": "se-501124",
+   "sport": "futbol",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-07T19:00:00+03:00",
    "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
+    "Smart Spor 2",
+    "Spor Smart 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Czarni Slupsk",
-   "away": "GTK Gliwice"
+   "home": "Al Qadsiah",
+   "away": "Al Shamal"
   },
   {
-   "id": "se-498630",
+   "id": "se-501125",
    "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-07T20:00:00+03:00",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-07T19:00:00+03:00",
    "broadcasters": [
-    "TRT Kurdi",
-    "beIN SPORTS MAX 1"
+    "D Smart Kanal 81"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Fatih Karagümrük",
-   "away": "Vanspor",
-   "turkish": true
+   "home": "Al Wasl",
+   "away": "Al Ittihad"
   },
   {
    "id": "se-497164",
@@ -385,6 +416,24 @@ GM_REGISTER_DAY({
    ],
    "home": "Kasımpaşa",
    "away": "Göztepe",
+   "turkish": true
+  },
+  {
+   "id": "se-498630",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "TRT Kurdi",
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fatih Karagümrük",
+   "away": "Vanspor",
    "turkish": true
   },
   {
@@ -407,6 +456,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500434",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-07T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Czarni Slupsk",
+   "away": "GTK Gliwice"
+  },
+  {
    "id": "se-499090",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -416,9 +481,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Venezia",
    "away": "Sassuolo"
@@ -438,6 +504,55 @@ GM_REGISTER_DAY({
    ],
    "home": "Cordoba",
    "away": "Las Palmas"
+  },
+  {
+   "id": "se-501126",
+   "sport": "futbol",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-07T21:15:00+03:00",
+   "broadcasters": [
+    "Smart Spor 2",
+    "Spor Smart 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Hilal",
+   "away": "Al Ain"
+  },
+  {
+   "id": "se-501127",
+   "sport": "futbol",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-07T21:15:00+03:00",
+   "broadcasters": [
+    "D Smart Kanal 82"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Sadd",
+   "away": "Al Quwa Al Jawiya"
+  },
+  {
+   "id": "se-501128",
+   "sport": "futbol",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-07T21:15:00+03:00",
+   "broadcasters": [
+    "D Smart Kanal 81"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Esteghlal FC",
+   "away": "Neftchi Fargona"
   },
   {
    "id": "se-499625",
@@ -482,9 +597,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Fiorentina",
    "away": "Cagliari"
@@ -515,9 +631,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Sevilla",
    "away": "Malaga"

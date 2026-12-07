@@ -1,14 +1,82 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T06:48:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T17:58:05+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-10",
- "generatedAt": "2026-12-07T06:48:06+03:00",
+ "generatedAt": "2026-12-07T17:58:05+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-12-10"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
+  {
+   "id": "se-500955",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-10T12:50:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Kısa Program"
+  },
+  {
+   "id": "se-500951",
+   "sport": "alp disiplini",
+   "competition": "Serbest Stil Kayak Dünya Kupasi",
+   "competitionId": "serbest-stil-kayak-dunya-kupasi",
+   "kickoff": "2026-12-10T14:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Ski Cross Gün 1"
+  },
+  {
+   "id": "se-500952",
+   "sport": "snooker",
+   "competition": "Snooker Shoot Out",
+   "competitionId": "snooker-shoot-out",
+   "kickoff": "2026-12-10T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 1"
+  },
+  {
+   "id": "se-500956",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-10T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Sprint"
+  },
   {
    "id": "se-500651",
    "sport": "basketbol",
@@ -42,86 +110,6 @@ GM_REGISTER_DAY({
    "away": "Jablonec"
   },
   {
-   "id": "se-499575",
-   "sport": "futbol",
-   "competition": "UEFA Avrupa Ligi",
-   "competitionId": "uel",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Omonia",
-   "away": "Celtic"
-  },
-  {
-   "id": "se-499574",
-   "sport": "futbol",
-   "competition": "UEFA Avrupa Ligi",
-   "competitionId": "uel",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Marsilya",
-   "away": "Celta Vigo"
-  },
-  {
-   "id": "se-499573",
-   "sport": "futbol",
-   "competition": "UEFA Avrupa Ligi",
-   "competitionId": "uel",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Jagiellonia",
-   "away": "Crystal Palace"
-  },
-  {
-   "id": "se-499572",
-   "sport": "futbol",
-   "competition": "UEFA Avrupa Ligi",
-   "competitionId": "uel",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Hapoel Beer Sheva",
-   "away": "Juventus"
-  },
-  {
-   "id": "se-499571",
-   "sport": "futbol",
-   "competition": "UEFA Avrupa Ligi",
-   "competitionId": "uel",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "NK Celje",
-   "away": "Olympiakos"
-  },
-  {
    "id": "se-499570",
    "sport": "futbol",
    "competition": "UEFA Avrupa Ligi",
@@ -138,7 +126,7 @@ GM_REGISTER_DAY({
    "away": "NEC Nijmegen"
   },
   {
-   "id": "se-499569",
+   "id": "se-499575",
    "sport": "futbol",
    "competition": "UEFA Avrupa Ligi",
    "competitionId": "uel",
@@ -150,8 +138,42 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Anderlecht",
-   "away": "Hoffenheim"
+   "home": "Omonia",
+   "away": "Celtic"
+  },
+  {
+   "id": "se-499576",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Ligi",
+   "competitionId": "uel",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rennes",
+   "away": "Dinamo Zagreb"
+  },
+  {
+   "id": "se-497492",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "Fenerbahçe Tarfin",
+   "away": "Anadolu Efes"
   },
   {
    "id": "se-499568",
@@ -170,24 +192,7 @@ GM_REGISTER_DAY({
    "away": "Sturm Graz"
   },
   {
-   "id": "se-497492",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Anadolu Efes"
-  },
-  {
-   "id": "se-499576",
+   "id": "se-499569",
    "sport": "futbol",
    "competition": "UEFA Avrupa Ligi",
    "competitionId": "uel",
@@ -199,8 +204,72 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Rennes",
-   "away": "Dinamo Zagreb"
+   "home": "Anderlecht",
+   "away": "Hoffenheim"
+  },
+  {
+   "id": "se-499571",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Ligi",
+   "competitionId": "uel",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "NK Celje",
+   "away": "Olympiakos"
+  },
+  {
+   "id": "se-499572",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Ligi",
+   "competitionId": "uel",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Hapoel Beer Sheva",
+   "away": "Juventus"
+  },
+  {
+   "id": "se-499573",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Ligi",
+   "competitionId": "uel",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Jagiellonia",
+   "away": "Crystal Palace"
+  },
+  {
+   "id": "se-499574",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Ligi",
+   "competitionId": "uel",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Marsilya",
+   "away": "Celta Vigo"
   },
   {
    "id": "se-497493",
@@ -233,6 +302,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Hapoel Tel Aviv",
    "away": "Asvel Villeurbanne"
+  },
+  {
+   "id": "se-500953",
+   "sport": "snooker",
+   "competition": "Snooker Shoot Out",
+   "competitionId": "snooker-shoot-out",
+   "kickoff": "2026-12-10T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "1'inci Tur"
   },
   {
    "id": "se-497495",
@@ -276,9 +360,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Paris",
    "away": "Real Madrid"

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T06:48:12+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T17:58:12+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-07T06:48:12+03:00",
+ "generatedAt": "2026-12-07T17:58:12+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -74,6 +74,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Sacramento Kings",
    "away": "NO Pelicans"
+  },
+  {
+   "id": "se-501103",
+   "sport": "futbol",
+   "competition": "TFF Elit U19 Ligi",
+   "competitionId": "tff-elit-u19-ligi",
+   "kickoff": "2026-12-14T13:00:00+03:00",
+   "broadcasters": [],
+   "verification": "yayin_yok",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gaziantep FK",
+   "away": "Beşiktaş",
+   "turkish": true
   },
   {
    "id": "se-499632",

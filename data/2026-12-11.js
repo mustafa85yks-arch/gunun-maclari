@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T06:48:07+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T17:58:07+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-07T06:48:07+03:00",
+ "generatedAt": "2026-12-07T17:58:07+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -92,9 +92,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Miami Heat",
    "away": "Cleveland Cavaliers"
@@ -132,7 +133,7 @@ GM_REGISTER_DAY({
    "away": "OKC Thunder"
   },
   {
-   "id": "se-500479",
+   "id": "se-500481",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -144,8 +145,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "GS Warriors",
-   "away": "Denver Nuggets"
+   "home": "Sacramento Kings",
+   "away": "Minnesota TW"
   },
   {
    "id": "se-500480",
@@ -164,7 +165,7 @@ GM_REGISTER_DAY({
    "away": "Utah Jazz"
   },
   {
-   "id": "se-500481",
+   "id": "se-500479",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -176,8 +177,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Sacramento Kings",
-   "away": "Minnesota TW"
+   "home": "GS Warriors",
+   "away": "Denver Nuggets"
   },
   {
    "id": "se-500482",
@@ -259,21 +260,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497498",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-498733",
+   "sport": "hentbol",
+   "competition": "Hentbol Erkekler Süper Ligi",
+   "competitionId": "hentbol-erkekler-super-ligi",
    "kickoff": "2026-12-11T19:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Dubai Basket",
-   "away": "Beşiktaş"
+   "home": "Eskişehir Mihalıççık",
+   "away": "Giresunspor"
   },
   {
    "id": "se-498327",
@@ -292,20 +292,38 @@ GM_REGISTER_DAY({
    "away": "Karşıyaka"
   },
   {
-   "id": "se-498733",
-   "sport": "hentbol",
-   "competition": "Hentbol Erkekler Süper Ligi",
-   "competitionId": "hentbol-erkekler-super-ligi",
+   "id": "se-497498",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
    "kickoff": "2026-12-11T19:00:00+03:00",
    "broadcasters": [
-    "TRT Spor Yildiz"
+    "S Sport Plus",
+    "S Sport"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "Dubai Basket",
+   "away": "Beşiktaş"
+  },
+  {
+   "id": "se-499394",
+   "sport": "buz hokeyi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi",
+   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "kickoff": "2026-12-11T20:00:00+03:00",
+   "broadcasters": [
+    "Buz Hokeyi TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Eskişehir Mihalıççık",
-   "away": "Giresunspor"
+   "home": "İstanbul BB",
+   "away": "Zeytinburnu Bld."
   },
   {
    "id": "se-497165",
@@ -333,31 +351,32 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-11T20:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Antalyaspor",
    "away": "Manisa FK",
    "turkish": true
   },
   {
-   "id": "se-499394",
-   "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
-   "kickoff": "2026-12-11T20:00:00+03:00",
+   "id": "se-499047",
+   "sport": "futbol",
+   "competition": "Almanya Bundesliga 2",
+   "competitionId": "almanya-bundesliga-2",
+   "kickoff": "2026-12-11T20:30:00+03:00",
    "broadcasters": [
-    "Buz Hokeyi TV"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "İstanbul BB",
-   "away": "Zeytinburnu Bld."
+   "home": "Magdeburg",
+   "away": "Nürnberg"
   },
   {
    "id": "se-500503",
@@ -376,20 +395,20 @@ GM_REGISTER_DAY({
    "away": "Al Ahli"
   },
   {
-   "id": "se-499047",
+   "id": "se-501036",
    "sport": "futbol",
-   "competition": "Almanya Bundesliga 2",
-   "competitionId": "almanya-bundesliga-2",
-   "kickoff": "2026-12-11T20:30:00+03:00",
+   "competition": "Avusturya Bundesliga",
+   "competitionId": "avusturya-bundesliga",
+   "kickoff": "2026-12-11T21:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "Tivibu Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Magdeburg",
-   "away": "Nürnberg"
+   "home": "Aus Lustenau",
+   "away": "Hartberg"
   },
   {
    "id": "se-500504",
@@ -416,9 +435,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Panathinaikos",
    "away": "Olympiakos"
@@ -465,9 +485,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Partizan",
    "away": "Barcelona"
