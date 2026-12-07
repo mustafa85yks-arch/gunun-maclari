@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T17:58:05+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T01:21:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-07T17:58:05+03:00",
+ "generatedAt": "2026-12-08T01:21:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -549,7 +549,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T20:45:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -901,7 +901,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -933,7 +933,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 5"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -949,7 +949,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -965,7 +965,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -981,7 +981,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 4"
    ],
    "verification": "tek_kaynak",
    "sources": [

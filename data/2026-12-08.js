@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-07T17:58:05+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T01:21:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-07T17:58:05+03:00",
+ "generatedAt": "2026-12-08T01:21:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -53,22 +53,6 @@ GM_REGISTER_DAY({
    "away": "Charlotte Hornets"
   },
   {
-   "id": "se-500471",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-08T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "NO Pelicans",
-   "away": "GS Warriors"
-  },
-  {
    "id": "se-500470",
    "sport": "basketbol",
    "competition": "NBA",
@@ -83,6 +67,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Chicago Bulls",
    "away": "Brooklyn Nets"
+  },
+  {
+   "id": "se-500471",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-08T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "NO Pelicans",
+   "away": "GS Warriors"
   },
   {
    "id": "se-500483",
@@ -116,6 +116,23 @@ GM_REGISTER_DAY({
    "home": "Fenerbahçe Medicana",
    "away": "Göztepe",
    "turkish": true
+  },
+  {
+   "id": "se-501140",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-08T14:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Barcelona",
+   "away": "Lleida"
   },
   {
    "id": "se-500327",
@@ -217,6 +234,23 @@ GM_REGISTER_DAY({
    "away": "East Bengal"
   },
   {
+   "id": "se-501141",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-08T19:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Leyma Coruna",
+   "away": "Real Madrid"
+  },
+  {
    "id": "se-499649",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -231,6 +265,22 @@ GM_REGISTER_DAY({
    ],
    "home": "BC Siauliai",
    "away": "Frankfurt"
+  },
+  {
+   "id": "se-497870",
+   "sport": "basketbol",
+   "competition": "FIBA Şampiyonlar Ligi",
+   "competitionId": "fiba-sampiyonlar-ligi",
+   "kickoff": "2026-12-08T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA Şampiyonlar Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Slavia Prag",
+   "away": "Bilbao Basket"
   },
   {
    "id": "se-499650",
@@ -265,22 +315,6 @@ GM_REGISTER_DAY({
    "away": "Oostende"
   },
   {
-   "id": "se-497870",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-08T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Slavia Prag",
-   "away": "Bilbao Basket"
-  },
-  {
    "id": "se-497871",
    "sport": "basketbol",
    "competition": "FIBA Şampiyonlar Ligi",
@@ -303,7 +337,7 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-08T20:45:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -329,20 +363,20 @@ GM_REGISTER_DAY({
    "away": "Sabah Bakü"
   },
   {
-   "id": "se-500630",
+   "id": "se-497872",
    "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
+   "competition": "FIBA Şampiyonlar Ligi",
+   "competitionId": "fiba-sampiyonlar-ligi",
    "kickoff": "2026-12-08T21:00:00+03:00",
    "broadcasters": [
-    "FIBA TV"
+    "FIBA Şampiyonlar Ligi Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Vienna",
-   "away": "Parnu"
+   "home": "Rasta Vechta",
+   "away": "Cholet Basket"
   },
   {
    "id": "se-499651",
@@ -361,22 +395,6 @@ GM_REGISTER_DAY({
    "away": "KK Bosna"
   },
   {
-   "id": "se-497872",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-08T21:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Rasta Vechta",
-   "away": "Cholet Basket"
-  },
-  {
    "id": "se-500629",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -391,6 +409,22 @@ GM_REGISTER_DAY({
    ],
    "home": "BC Prievidza",
    "away": "Benfica"
+  },
+  {
+   "id": "se-500630",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-08T21:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Vienna",
+   "away": "Parnu"
   },
   {
    "id": "se-501130",
@@ -442,13 +476,45 @@ GM_REGISTER_DAY({
    "away": "Tortona"
   },
   {
+   "id": "se-499552",
+   "sport": "futbol",
+   "competition": "UEFA Şampiyonlar Ligi",
+   "competitionId": "ucl",
+   "kickoff": "2026-12-08T23:00:00+03:00",
+   "broadcasters": [
+    "TRT 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "AEK",
+   "away": "Galatasaray"
+  },
+  {
+   "id": "se-499553",
+   "sport": "futbol",
+   "competition": "UEFA Şampiyonlar Ligi",
+   "competitionId": "ucl",
+   "kickoff": "2026-12-08T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 3"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Roma",
+   "away": "Sporting Lisbon"
+  },
+  {
    "id": "se-499554",
    "sport": "futbol",
    "competition": "UEFA Şampiyonlar Ligi",
    "competitionId": "ucl",
    "kickoff": "2026-12-08T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -456,86 +522,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Aston Villa",
    "away": "PSG"
-  },
-  {
-   "id": "se-500487",
-   "sport": "futbol",
-   "competition": "İngiltere Championship",
-   "competitionId": "ingiltere-championship",
-   "kickoff": "2026-12-08T23:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "West Ham",
-   "away": "Middlesbrough"
-  },
-  {
-   "id": "se-499653",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-08T23:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Iberostar Tenerife",
-   "away": "London Lions"
-  },
-  {
-   "id": "se-499558",
-   "sport": "futbol",
-   "competition": "UEFA Şampiyonlar Ligi",
-   "competitionId": "ucl",
-   "kickoff": "2026-12-08T23:00:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Napoli",
-   "away": "Club Brugge"
-  },
-  {
-   "id": "se-499557",
-   "sport": "futbol",
-   "competition": "UEFA Şampiyonlar Ligi",
-   "competitionId": "ucl",
-   "kickoff": "2026-12-08T23:00:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Manchester Utd",
-   "away": "Leipzig"
-  },
-  {
-   "id": "se-499556",
-   "sport": "futbol",
-   "competition": "UEFA Şampiyonlar Ligi",
-   "competitionId": "ucl",
-   "kickoff": "2026-12-08T23:00:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Bayern Münih",
-   "away": "Slavia Prag"
   },
   {
    "id": "se-499555",
@@ -554,36 +540,84 @@ GM_REGISTER_DAY({
    "away": "Manchester City"
   },
   {
-   "id": "se-499553",
+   "id": "se-499556",
    "sport": "futbol",
    "competition": "UEFA Şampiyonlar Ligi",
    "competitionId": "ucl",
    "kickoff": "2026-12-08T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Roma",
-   "away": "Sporting Lisbon"
+   "home": "Bayern Münih",
+   "away": "Slavia Prag"
   },
   {
-   "id": "se-499552",
+   "id": "se-499557",
    "sport": "futbol",
    "competition": "UEFA Şampiyonlar Ligi",
    "competitionId": "ucl",
    "kickoff": "2026-12-08T23:00:00+03:00",
    "broadcasters": [
-    "TRT 1"
+    "tabii Spor 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "AEK",
-   "away": "Galatasaray"
+   "home": "Manchester Utd",
+   "away": "Leipzig"
+  },
+  {
+   "id": "se-499558",
+   "sport": "futbol",
+   "competition": "UEFA Şampiyonlar Ligi",
+   "competitionId": "ucl",
+   "kickoff": "2026-12-08T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Napoli",
+   "away": "Club Brugge"
+  },
+  {
+   "id": "se-499653",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-08T23:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Iberostar Tenerife",
+   "away": "London Lions"
+  },
+  {
+   "id": "se-500487",
+   "sport": "futbol",
+   "competition": "İngiltere Championship",
+   "competitionId": "ingiltere-championship",
+   "kickoff": "2026-12-08T23:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "West Ham",
+   "away": "Middlesbrough"
   }
  ]
 });
