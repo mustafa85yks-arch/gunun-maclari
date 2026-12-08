@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T10:03:56+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T10:52:44+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-08T10:03:56+03:00",
+ "generatedAt": "2026-12-08T10:52:44+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -38,7 +38,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-500939",
    "sport": "basketbol",
-   "competition": "NBA Kupasi Yarı Final NBAmaçları",
+   "competition": "NBA Kupasi Yarı Final",
    "competitionId": "nba",
    "kickoff": "2026-12-09T03:00:00+03:00",
    "broadcasters": [
@@ -49,7 +49,10 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Atlanta Hawks",
-   "away": "Boston Celtics"
+   "away": "Boston Celtics",
+   "tags": [
+    "yari-final"
+   ]
   },
   {
    "id": "se-500940",
@@ -69,6 +72,22 @@ GM_REGISTER_DAY({
    "tags": [
     "yari-final"
    ]
+  },
+  {
+   "id": "se-497786",
+   "sport": "hentbol",
+   "competition": "Hentbol Erkekler Süper Ligi",
+   "competitionId": "hentbol-erkekler-super-ligi",
+   "kickoff": "2026-12-09T15:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Güneysuspor",
+   "away": "Beşiktaş"
   },
   {
    "id": "se-500329",
