@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T18:20:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T00:03:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-08T18:20:37+03:00",
+ "generatedAt": "2026-12-09T00:03:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -188,7 +188,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-14T20:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -248,13 +248,29 @@ GM_REGISTER_DAY({
    "away": "Monza"
   },
   {
+   "id": "se-501212",
+   "sport": "futbol",
+   "competition": "Fransa Ligue 2",
+   "competitionId": "fransa-ligue-2",
+   "kickoff": "2026-12-14T22:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sochaux",
+   "away": "Montpellier"
+  },
+  {
    "id": "se-499141",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
    "competitionId": "premier-league",
    "kickoff": "2026-12-14T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -279,6 +295,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Espanyol",
    "away": "Celta Vigo"
+  },
+  {
+   "id": "se-501215",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-14T23:15:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Benfica",
+   "away": "Braga"
   }
  ]
 });

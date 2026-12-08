@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T18:20:37+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T00:03:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-15",
- "generatedAt": "2026-12-08T18:20:37+03:00",
+ "generatedAt": "2026-12-09T00:03:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -202,22 +202,6 @@ GM_REGISTER_DAY({
    "away": "Voluntari"
   },
   {
-   "id": "se-501164",
-   "sport": "voleybol",
-   "competition": "CEV Kadinlar Şampiyonlar Ligi",
-   "competitionId": "cev-kadinlar-sampiyonlar-ligi",
-   "kickoff": "2026-12-15T19:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor Yildiz"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Galatasaray Daikin",
-   "away": "Voluntari"
-  },
-  {
    "id": "se-500653",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -281,22 +265,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Anadolu Efes",
    "away": "Partizan"
-  },
-  {
-   "id": "se-497878",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-15T20:30:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Salon Vilpas",
-   "away": "AEK"
   },
   {
    "id": "se-500654",
@@ -449,47 +417,13 @@ GM_REGISTER_DAY({
    "competition": "FIBA Şampiyonlar Ligi",
    "competitionId": "fiba-sampiyonlar-ligi",
    "kickoff": "2026-12-15T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
+   "broadcasters": [],
+   "verification": "yayin_yok",
    "sources": [
     "sporekrani.com"
    ],
    "home": "Strasbourg",
    "away": "Galatasaray MCT Technic"
-  },
-  {
-   "id": "se-497880",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-15T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Reggiana",
-   "away": "Unicaja Malaga"
-  },
-  {
-   "id": "se-497879",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-15T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Legia Varşova",
-   "away": "BC Cibona"
   },
   {
    "id": "se-497504",

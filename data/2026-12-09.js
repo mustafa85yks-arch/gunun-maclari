@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T18:20:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T00:03:19+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-08T18:20:26+03:00",
+ "generatedAt": "2026-12-09T00:03:19+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -160,8 +160,8 @@ GM_REGISTER_DAY({
    "competitionId": "afc-sampiyonlar-ligi-2",
    "kickoff": "2026-12-09T16:45:00+03:00",
    "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
+    "Smart Spor 2",
+    "Spor Smart 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -225,8 +225,7 @@ GM_REGISTER_DAY({
    "competitionId": "afc-sampiyonlar-ligi-2",
    "kickoff": "2026-12-09T19:00:00+03:00",
    "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
+    "D Smart Kanal 81"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -242,8 +241,7 @@ GM_REGISTER_DAY({
    "competitionId": "afc-sampiyonlar-ligi-2",
    "kickoff": "2026-12-09T19:00:00+03:00",
    "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
+    "D Smart Kanal 82"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -276,8 +274,8 @@ GM_REGISTER_DAY({
    "competitionId": "afc-sampiyonlar-ligi-2",
    "kickoff": "2026-12-09T19:00:00+03:00",
    "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
+    "Smart Spor 2",
+    "Spor Smart 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -293,7 +291,7 @@ GM_REGISTER_DAY({
    "competitionId": "cev-erkekler-sampiyonlar-ligi",
    "kickoff": "2026-12-09T19:00:00+03:00",
    "broadcasters": [
-    "TRT Spor Yildiz"
+    "tabii Spor 6"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -325,7 +323,7 @@ GM_REGISTER_DAY({
    "competitionId": "fiba-sampiyonlar-ligi",
    "kickoff": "2026-12-09T20:00:00+03:00",
    "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
+    "tabii Spor 7"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -527,20 +525,21 @@ GM_REGISTER_DAY({
    "away": "CSM Oradea"
   },
   {
-   "id": "se-497875",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-09T20:30:00+03:00",
+   "id": "se-501209",
+   "sport": "futbol",
+   "competition": "FIFA Intercontinental Cup",
+   "competitionId": "fifa-intercontinental-cup",
+   "kickoff": "2026-12-09T20:00:00+03:00",
    "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
+    "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
-   "home": "Hapoel Holon",
-   "away": "Subotica"
+   "home": "Palmeiras",
+   "away": "Toluca"
   },
   {
    "id": "se-500644",
@@ -700,38 +699,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "UCI Gala"
-  },
-  {
-   "id": "se-497876",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-09T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "JSF Nanterre",
-   "away": "Sabah BC"
-  },
-  {
-   "id": "se-497877",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-09T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA Şampiyonlar Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Varese",
-   "away": "Bamberg"
   },
   {
    "id": "se-499659",
@@ -901,7 +868,8 @@ GM_REGISTER_DAY({
    "competitionId": "ucl",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor",
+    "İçtimai TV"
    ],
    "verification": "tek_kaynak",
    "sources": [

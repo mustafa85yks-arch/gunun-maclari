@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T18:20:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T00:03:28+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-08T18:20:30+03:00",
+ "generatedAt": "2026-12-09T00:03:28+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -275,17 +275,35 @@ GM_REGISTER_DAY({
    "away": "A.Zouad"
   },
   {
+   "id": "se-501180",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-11T17:50:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Kholood",
+   "away": "Al Hilal"
+  },
+  {
    "id": "se-493827",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
    "competitionId": "bsl",
    "kickoff": "2026-12-11T19:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Çayırova Bld.",
    "away": "Petkimspor",
@@ -340,6 +358,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Dubai Basket",
    "away": "Beşiktaş"
+  },
+  {
+   "id": "se-501219",
+   "sport": "motor sporları",
+   "competition": "Ferrari Challenge",
+   "competitionId": "ferrari-challenge",
+   "kickoff": "2026-12-11T19:35:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yarış 1"
   },
   {
    "id": "se-499394",
@@ -417,6 +450,7 @@ GM_REGISTER_DAY({
    "competitionId": "suudi-arabistan-pro-lig",
    "kickoff": "2026-12-11T20:30:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -441,6 +475,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Aus Lustenau",
    "away": "Hartberg"
+  },
+  {
+   "id": "se-501216",
+   "sport": "hentbol",
+   "competition": "Fransa Hentbol Ligi",
+   "competitionId": "fransa-hentbol-ligi",
+   "kickoff": "2026-12-11T22:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Saran Loiret",
+   "away": "Chartres"
   },
   {
    "id": "se-500504",
@@ -532,11 +582,12 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2026-12-11T22:45:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Auxerre",
    "away": "Toulouse"
