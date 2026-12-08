@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T10:52:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T18:20:26+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T10:52:44+03:00",
+ "generatedAt": "2026-12-08T18:20:26+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -329,6 +329,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Galatasaray",
    "away": "Panathinaikos"
+  },
+  {
+   "id": "se-501175",
+   "sport": "futbol",
+   "competition": "Basin Toplantisi",
+   "competitionId": "basin-toplantisi",
+   "kickoff": "2026-12-08T20:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Emre Belözoğlu"
   },
   {
    "id": "se-497871",
