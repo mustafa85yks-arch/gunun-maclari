@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T01:22:00+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T06:17:10+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-08T01:22:00+03:00",
+ "generatedAt": "2026-12-08T06:17:10+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -34,22 +34,6 @@ GM_REGISTER_DAY({
    "away": "Chicago Bulls"
   },
   {
-   "id": "se-500474",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-11T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Washington Wizards",
-   "away": "Indiana Pacers"
-  },
-  {
    "id": "se-500472",
    "sport": "basketbol",
    "competition": "NBA",
@@ -64,6 +48,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Charlotte Hornets",
    "away": "New York Knicks"
+  },
+  {
+   "id": "se-501160",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-11T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Philadelphia 76ers",
+   "away": "Detroit Pistons"
+  },
+  {
+   "id": "se-500474",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-11T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Washington Wizards",
+   "away": "Indiana Pacers"
   },
   {
    "id": "se-500475",
@@ -117,6 +133,22 @@ GM_REGISTER_DAY({
    "away": "Toronto Raptors"
   },
   {
+   "id": "se-501161",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-11T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dallas Mavericks",
+   "away": "Portland TB"
+  },
+  {
    "id": "se-500478",
    "sport": "basketbol",
    "competition": "NBA",
@@ -133,7 +165,7 @@ GM_REGISTER_DAY({
    "away": "OKC Thunder"
   },
   {
-   "id": "se-500481",
+   "id": "se-500479",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -145,8 +177,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Sacramento Kings",
-   "away": "Minnesota TW"
+   "home": "GS Warriors",
+   "away": "Denver Nuggets"
   },
   {
    "id": "se-500480",
@@ -165,7 +197,7 @@ GM_REGISTER_DAY({
    "away": "Utah Jazz"
   },
   {
-   "id": "se-500479",
+   "id": "se-500481",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -177,8 +209,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "GS Warriors",
-   "away": "Denver Nuggets"
+   "home": "Sacramento Kings",
+   "away": "Minnesota TW"
   },
   {
    "id": "se-500482",

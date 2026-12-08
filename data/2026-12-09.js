@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T01:21:58+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-08T06:17:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-08T01:21:58+03:00",
+ "generatedAt": "2026-12-08T06:17:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -287,6 +287,22 @@ GM_REGISTER_DAY({
    "away": "Nasaf Qarshi"
   },
   {
+   "id": "se-501163",
+   "sport": "voleybol",
+   "competition": "CEV Erkekler Şampiyonlar Ligi",
+   "competitionId": "cev-erkekler-sampiyonlar-ligi",
+   "kickoff": "2026-12-09T19:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ziraat Bankkart",
+   "away": "Montpellier"
+  },
+  {
    "id": "se-500634",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -347,7 +363,7 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Rigas Zelli",
+   "home": "Riga Zelli",
    "away": "Rostock"
   },
   {
@@ -357,7 +373,7 @@ GM_REGISTER_DAY({
    "competitionId": "eurocup",
    "kickoff": "2026-12-09T20:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -837,7 +853,7 @@ GM_REGISTER_DAY({
    "competitionId": "eurocup",
    "kickoff": "2026-12-09T22:30:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
