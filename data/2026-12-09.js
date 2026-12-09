@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T10:08:45+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T20:46:03+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T10:08:45+03:00",
+ "generatedAt": "2026-12-09T20:46:03+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -301,6 +301,38 @@ GM_REGISTER_DAY({
    "away": "Montpellier"
   },
   {
+   "id": "se-501286",
+   "sport": "voleybol",
+   "competition": "CEV Cup Erkekler",
+   "competitionId": "cev-cup-erkekler",
+   "kickoff": "2026-12-09T19:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Arcada Galati",
+   "away": "PAOK"
+  },
+  {
+   "id": "se-501287",
+   "sport": "voleybol",
+   "competition": "CEV Cup Erkekler",
+   "competitionId": "cev-cup-erkekler",
+   "kickoff": "2026-12-09T19:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Arcada Galati",
+   "away": "PAOK"
+  },
+  {
    "id": "se-500634",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -540,6 +572,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Palmeiras",
    "away": "Toluca"
+  },
+  {
+   "id": "se-501288",
+   "sport": "voleybol",
+   "competition": "CEV Cup Erkekler",
+   "competitionId": "cev-cup-erkekler",
+   "kickoff": "2026-12-09T20:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ceske Budejovice",
+   "away": "Spor Toto SK"
   },
   {
    "id": "se-500644",
@@ -812,6 +860,23 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "1'inci Tur"
+  },
+  {
+   "id": "se-501252",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-09T22:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "MoraBanc Andorra",
+   "away": "Zaragoza"
   },
   {
    "id": "se-499662",

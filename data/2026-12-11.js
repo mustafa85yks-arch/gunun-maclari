@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T10:08:51+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T20:46:12+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-09T10:08:51+03:00",
+ "generatedAt": "2026-12-09T20:46:12+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,22 +17,6 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
-  {
-   "id": "se-500473",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-11T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Orlando Magic",
-   "away": "Chicago Bulls"
-  },
   {
    "id": "se-500472",
    "sport": "basketbol",
@@ -64,6 +48,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Philadelphia 76ers",
    "away": "Detroit Pistons"
+  },
+  {
+   "id": "se-500473",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-11T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Orlando Magic",
+   "away": "Chicago Bulls"
   },
   {
    "id": "se-500474",
@@ -244,6 +244,22 @@ GM_REGISTER_DAY({
    "title": "Kura Çekimi"
   },
   {
+   "id": "se-501269",
+   "sport": "padel",
+   "competition": "Premier Padel",
+   "competitionId": "premier-padel",
+   "kickoff": "2026-12-11T15:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Alcorisa/Jensen",
+   "away": "Prieto/Fallada"
+  },
+  {
    "id": "se-500501",
    "sport": "dövüş sporları",
    "competition": "One Championship Dövüş Serisi",
@@ -273,6 +289,22 @@ GM_REGISTER_DAY({
    ],
    "home": "B.Diani",
    "away": "A.Zouad"
+  },
+  {
+   "id": "se-501270",
+   "sport": "padel",
+   "competition": "Premier Padel",
+   "competitionId": "premier-padel",
+   "kickoff": "2026-12-11T17:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Lebron/Augsburger",
+   "away": "Tello/Simo"
   },
   {
    "id": "se-501180",
@@ -308,6 +340,22 @@ GM_REGISTER_DAY({
    "home": "Çayırova Bld.",
    "away": "Petkimspor",
    "turkish": true
+  },
+  {
+   "id": "se-501271",
+   "sport": "padel",
+   "competition": "Premier Padel",
+   "competitionId": "premier-padel",
+   "kickoff": "2026-12-11T19:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sanchez/Santamaria",
+   "away": "Ulrich/Virseda"
   },
   {
    "id": "se-498733",
@@ -375,20 +423,23 @@ GM_REGISTER_DAY({
    "title": "Yarış 1"
   },
   {
-   "id": "se-499394",
-   "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "id": "se-498632",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
    "kickoff": "2026-12-11T20:00:00+03:00",
    "broadcasters": [
-    "Buz Hokeyi TV"
+    "TRT Spor",
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
-   "home": "İstanbul BB",
-   "away": "Zeytinburnu Bld."
+   "home": "Antalyaspor",
+   "away": "Manisa FK",
+   "turkish": true
   },
   {
    "id": "se-497165",
@@ -406,25 +457,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Çorum FK",
    "away": "Amedspor",
-   "turkish": true
-  },
-  {
-   "id": "se-498632",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-11T20:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN SPORTS 2"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Antalyaspor",
-   "away": "Manisa FK",
    "turkish": true
   },
   {
@@ -459,6 +491,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Al Ittihad",
    "away": "Al Ahli"
+  },
+  {
+   "id": "se-499394",
+   "sport": "buz hokeyi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi",
+   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "kickoff": "2026-12-11T20:50:00+03:00",
+   "broadcasters": [
+    "Buz Hokeyi TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İstanbul BB",
+   "away": "Zeytinburnu Bld."
+  },
+  {
+   "id": "se-501272",
+   "sport": "padel",
+   "competition": "Premier Padel",
+   "competitionId": "premier-padel",
+   "kickoff": "2026-12-11T21:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Alfonso/Libaak",
+   "away": "Chingotto/Galan"
   },
   {
    "id": "se-501036",

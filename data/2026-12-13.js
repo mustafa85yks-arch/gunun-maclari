@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T10:09:03+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T20:46:26+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-13",
- "generatedAt": "2026-12-09T10:09:03+03:00",
+ "generatedAt": "2026-12-09T20:46:26+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -705,6 +705,23 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-497374",
+   "sport": "voleybol",
+   "competition": "TVF Efeler Ligi",
+   "competitionId": "efeler-ligi",
+   "kickoff": "2026-12-13T16:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Halkbank",
+   "away": "Gaziantep Gençlik",
+   "turkish": true
+  },
+  {
    "id": "se-498639",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -848,10 +865,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Arsenal",
    "away": "Bournemouth"
@@ -1014,23 +1030,6 @@ GM_REGISTER_DAY({
    ]
   },
   {
-   "id": "se-497374",
-   "sport": "voleybol",
-   "competition": "TVF Efeler Ligi",
-   "competitionId": "efeler-ligi",
-   "kickoff": "2026-12-13T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Halkbank",
-   "away": "Gaziantep Gençlik",
-   "turkish": true
-  },
-  {
    "id": "se-498640",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -1123,10 +1122,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Coventry",
    "away": "Aston Villa"
