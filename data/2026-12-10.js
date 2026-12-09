@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T00:03:21+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-09T03:29:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-10",
- "generatedAt": "2026-12-09T00:03:21+03:00",
+ "generatedAt": "2026-12-09T03:29:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -110,40 +110,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Gence",
    "away": "Rilski Sportist"
-  },
-  {
-   "id": "se-499568",
-   "sport": "futbol",
-   "competition": "UEFA Avrupa Ligi",
-   "competitionId": "uel",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "tabii Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "AZ Alkmaar",
-   "away": "Sturm Graz"
-  },
-  {
-   "id": "se-497492",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-10T20:45:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "ssport.tv"
-   ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Anadolu Efes"
   },
   {
    "id": "se-499595",
@@ -291,6 +257,40 @@ GM_REGISTER_DAY({
    "away": "Hoffenheim"
   },
   {
+   "id": "se-499568",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Ligi",
+   "competitionId": "uel",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "tabii Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "AZ Alkmaar",
+   "away": "Sturm Graz"
+  },
+  {
+   "id": "se-497492",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-10T20:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "Fenerbahçe Tarfin",
+   "away": "Anadolu Efes"
+  },
+  {
    "id": "se-497493",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -338,22 +338,6 @@ GM_REGISTER_DAY({
    "title": "1'inci Tur"
   },
   {
-   "id": "se-497495",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-10T22:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Olimpia Milano",
-   "away": "Bayern Münih"
-  },
-  {
    "id": "se-497496",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -368,6 +352,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Valencia Basket",
    "away": "Kizilyildiz"
+  },
+  {
+   "id": "se-497495",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-10T22:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Olimpia Milano",
+   "away": "Bayern Münih"
   },
   {
    "id": "se-497497",
