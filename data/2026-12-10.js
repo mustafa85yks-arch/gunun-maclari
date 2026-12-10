@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T02:49:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T07:50:12+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T02:49:38+03:00",
+ "generatedAt": "2026-12-10T07:50:12+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -73,10 +73,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Ümraniyespor",
    "away": "Boluspor",
