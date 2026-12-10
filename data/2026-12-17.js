@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T13:49:04+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-10T13:49:04+03:00",
+ "generatedAt": "2026-12-10T22:26:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -32,7 +32,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-17T03:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -40,6 +42,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Boston Celtics",
    "away": "Washington Wizards"
+  },
+  {
+   "id": "se-501414",
+   "sport": "basketbol",
+   "competition": "NCAA",
+   "competitionId": "ncaa",
+   "kickoff": "2026-12-17T03:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "South Florida",
+   "away": "Alabama"
   },
   {
    "id": "se-494965",
@@ -208,7 +227,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-17T05:30:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -218,21 +239,35 @@ GM_REGISTER_DAY({
    "away": "LA Lakers"
   },
   {
-   "id": "se-497512",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-17T20:45:00+03:00",
+   "id": "se-501415",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-17T15:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Maccabi Fox"
+   "title": "Yayın 5"
+  },
+  {
+   "id": "se-501416",
+   "sport": "voleybol",
+   "competition": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "competitionId": "fivb-erkekler-kulupler-sampiyonasi",
+   "kickoff": "2026-12-17T18:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ziraat Bankkart",
+   "away": "Sirjan"
   },
   {
    "id": "se-497513",
@@ -241,8 +276,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-17T21:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -252,7 +286,23 @@ GM_REGISTER_DAY({
    "away": "Zalgiris Kaunas"
   },
   {
-   "id": "se-497514",
+   "id": "se-501420",
+   "sport": "voleybol",
+   "competition": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "competitionId": "fivb-erkekler-kulupler-sampiyonasi",
+   "kickoff": "2026-12-17T21:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Zawiercie",
+   "away": "Volei Renata"
+  },
+  {
+   "id": "se-497512",
    "sport": "basketbol",
    "competition": "Euroleague",
    "competitionId": "euroleague",
@@ -265,8 +315,39 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
+   "home": "Fenerbahçe Tarfin",
+   "away": "Maccabi Fox"
+  },
+  {
+   "id": "se-497514",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-17T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
    "home": "Asvel Villeurbanne",
    "away": "Dubai Basket"
+  },
+  {
+   "id": "se-501421",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-17T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 6"
   },
   {
    "id": "se-500005",
@@ -292,7 +373,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-17T22:45:00+03:00",
    "broadcasters": [
     "S Sport Plus",
-    "S Sport"
+    "S Sport 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -300,6 +381,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Real Madrid",
    "away": "Valencia Basket"
+  },
+  {
+   "id": "se-501422",
+   "sport": "futbol",
+   "competition": "İngiltere Lig Kupasi Çeyrek Final",
+   "competitionId": "ingiltere-lig-kupasi-ceyrek-final",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fleetwood",
+   "away": "Everton"
   },
   {
    "id": "se-499608",

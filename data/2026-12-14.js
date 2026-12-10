@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T13:49:04+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-10T13:49:04+03:00",
+ "generatedAt": "2026-12-10T22:26:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -164,23 +164,6 @@ GM_REGISTER_DAY({
    "away": "Kağıt Spor"
   },
   {
-   "id": "se-497173",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-14T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Gaziantep FK",
-   "away": "Beşiktaş",
-   "turkish": true
-  },
-  {
    "id": "se-498641",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -196,6 +179,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Vanspor",
    "away": "Esenler Erokspor",
+   "turkish": true
+  },
+  {
+   "id": "se-497173",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-14T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gaziantep FK",
+   "away": "Beşiktaş",
    "turkish": true
   },
   {

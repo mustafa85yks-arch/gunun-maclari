@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T13:48:56+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-10T13:48:56+03:00",
+ "generatedAt": "2026-12-10T22:26:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -272,6 +272,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Ağrı 1970",
    "away": "Mazıdağı Fosfat",
+   "turkish": true
+  },
+  {
+   "id": "se-501024",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-12-12T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Adanaspor",
+   "away": "Karaman FK",
    "turkish": true
   },
   {
@@ -602,23 +619,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-501024",
-   "sport": "futbol",
-   "competition": "TFF 3. Lig",
-   "competitionId": "tff-3-lig",
-   "kickoff": "2026-12-12T15:30:00+03:00",
-   "broadcasters": [
-    "Tivibu Spor 2"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Adanaspor",
-   "away": "Karaman FK",
-   "turkish": true
-  },
-  {
    "id": "se-501025",
    "sport": "futbol",
    "competition": "TFF 3. Lig",
@@ -686,6 +686,22 @@ GM_REGISTER_DAY({
    "home": "Galatasaray",
    "away": "İstanbul BB",
    "turkish": true
+  },
+  {
+   "id": "se-498461",
+   "sport": "hentbol",
+   "competition": "Hentbol Erkekler Süper Ligi",
+   "competitionId": "hentbol-erkekler-super-ligi",
+   "kickoff": "2026-12-12T16:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Güneysuspor",
+   "away": "İstanbul Gençlik"
   },
   {
    "id": "se-498635",
@@ -864,22 +880,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Gaziantep Basket",
    "away": "Kahramanmaraş İstiklal"
-  },
-  {
-   "id": "se-498461",
-   "sport": "hentbol",
-   "competition": "Hentbol Erkekler Süper Ligi",
-   "competitionId": "hentbol-erkekler-super-ligi",
-   "kickoff": "2026-12-12T17:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Güneysuspor",
-   "away": "İstanbul Gençlik"
   },
   {
    "id": "se-499093",

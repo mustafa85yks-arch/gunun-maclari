@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T13:48:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:32+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T13:48:38+03:00",
+ "generatedAt": "2026-12-10T22:26:32+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -54,6 +54,7 @@ GM_REGISTER_DAY({
    "competitionId": "artistik-buz-pateni-grand-prix",
    "kickoff": "2026-12-10T12:50:00+03:00",
    "broadcasters": [
+    "ISU Youtube",
     "Eurosport 2"
    ],
    "verification": "tek_kaynak",
@@ -508,6 +509,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "1'inci Tur"
+  },
+  {
+   "id": "se-501492",
+   "sport": "voleybol",
+   "competition": "CEV Cup Erkekler",
+   "competitionId": "cev-cup-erkekler",
+   "kickoff": "2026-12-10T22:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Orion Stars",
+   "away": "Zalau"
   },
   {
    "id": "se-497495",

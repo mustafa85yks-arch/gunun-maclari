@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T13:48:46+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-10T13:48:46+03:00",
+ "generatedAt": "2026-12-10T22:26:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -349,6 +349,22 @@ GM_REGISTER_DAY({
    "title": "Kura Çekimi"
   },
   {
+   "id": "se-501457",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T14:30:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Akhmatov",
+   "away": "T.Sato"
+  },
+  {
    "id": "se-501348",
    "sport": "buz pateni",
    "competition": "Artistik Buz Pateni Grand Prix",
@@ -378,6 +394,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Alcorisa/Jensen",
    "away": "Prieto/Fallada"
+  },
+  {
+   "id": "se-501458",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T15:00:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.Whitner",
+   "away": "G.Todoroki"
+  },
+  {
+   "id": "se-501459",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T15:30:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "B.Sitkhunma",
+   "away": "F.Smith"
   },
   {
    "id": "se-501327",
@@ -410,6 +458,22 @@ GM_REGISTER_DAY({
    "title": "Erkekler Sprint"
   },
   {
+   "id": "se-501460",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T16:00:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "C.Sitkhunma",
+   "away": "S.Jitmuangnon"
+  },
+  {
    "id": "se-501383",
    "sport": "buz pateni",
    "competition": "Artistik Buz Pateni Grand Prix",
@@ -425,7 +489,7 @@ GM_REGISTER_DAY({
    "title": "Buz Dansı Serbest Dans"
   },
   {
-   "id": "se-500501",
+   "id": "se-501461",
    "sport": "dövüş sporları",
    "competition": "One Championship Dövüş Serisi",
    "competitionId": "one-championship-dovus-serisi",
@@ -437,7 +501,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Friday Fights"
+   "home": "R.Rahimov",
+   "away": "M.Mokhari"
   },
   {
    "id": "se-500502",
@@ -472,6 +537,22 @@ GM_REGISTER_DAY({
    "away": "Tello/Simo"
   },
   {
+   "id": "se-501462",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "P.Waterubon",
+   "away": "J.Hyun Woo"
+  },
+  {
    "id": "se-501350",
    "sport": "kayaklı koşu",
    "competition": "Kuzey Kombine Dünya Kupasi",
@@ -485,6 +566,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkekler Kompakt 7,5 km"
+  },
+  {
+   "id": "se-501463",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T17:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "K.Sor Sommai",
+   "away": "S.Min Min"
   },
   {
    "id": "se-501180",
@@ -516,6 +613,38 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkek Takım HS 142"
+  },
+  {
+   "id": "se-501464",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T18:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "S.Fairtex",
+   "away": "K.Sor Yingcharoenkarnchang"
+  },
+  {
+   "id": "se-501465",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-11T18:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Torfunfarm",
+   "away": "D.Dotsenko"
   },
   {
    "id": "se-493827",

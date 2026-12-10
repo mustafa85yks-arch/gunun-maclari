@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T13:49:04+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-15",
- "generatedAt": "2026-12-10T13:49:04+03:00",
+ "generatedAt": "2026-12-10T22:26:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -122,13 +122,31 @@ GM_REGISTER_DAY({
    "away": "GS Warriors"
   },
   {
+   "id": "se-501396",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2026-12-15T04:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "JV Jaguars",
+   "away": "Pittsburgh Steelers"
+  },
+  {
    "id": "se-494955",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-15T04:30:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -186,6 +204,37 @@ GM_REGISTER_DAY({
    "away": "NO Pelicans"
   },
   {
+   "id": "se-501397",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T15:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 1"
+  },
+  {
+   "id": "se-501398",
+   "sport": "voleybol",
+   "competition": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "competitionId": "fivb-erkekler-kulupler-sampiyonasi",
+   "kickoff": "2026-12-15T18:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Volei Renata",
+   "away": "Ziraat Bankkart"
+  },
+  {
    "id": "se-500002",
    "sport": "voleybol",
    "competition": "CEV Kadinlar Şampiyonlar Ligi",
@@ -234,6 +283,22 @@ GM_REGISTER_DAY({
    "away": "Landau Lions"
   },
   {
+   "id": "se-497508",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-15T20:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Maccabi Fox",
+   "away": "Zalgiris Kaunas"
+  },
+  {
    "id": "se-499664",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -257,7 +322,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-15T20:30:00+03:00",
    "broadcasters": [
     "S Sport Plus",
-    "S Sport"
+    "S Sport 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -364,6 +429,21 @@ GM_REGISTER_DAY({
    "away": "Slask Wroclaw"
   },
   {
+   "id": "se-501401",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 2"
+  },
+  {
    "id": "se-500657",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -434,8 +514,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-15T22:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -451,8 +530,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-15T22:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -501,7 +579,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-15T22:45:00+03:00",
    "broadcasters": [
     "S Sport Plus",
-    "S Sport"
+    "S Sport 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -517,8 +595,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-15T22:45:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -528,21 +605,20 @@ GM_REGISTER_DAY({
    "away": "Bayern Münih"
   },
   {
-   "id": "se-497508",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-501403",
+   "sport": "futbol",
+   "competition": "İngiltere Lig Kupasi Çeyrek Final",
+   "competitionId": "ingiltere-lig-kupasi-ceyrek-final",
    "kickoff": "2026-12-15T23:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Maccabi Fox",
-   "away": "Zalgiris Kaunas"
+   "home": "Manchester City",
+   "away": "Bradford City"
   }
  ]
 });
