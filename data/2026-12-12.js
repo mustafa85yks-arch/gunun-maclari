@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T07:50:28+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T12:25:41+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-10T07:50:28+03:00",
+ "generatedAt": "2026-12-10T12:25:41+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -34,6 +34,66 @@ GM_REGISTER_DAY({
    "away": "I.Rodriguez"
   },
   {
+   "id": "se-501354",
+   "sport": "kızak",
+   "competition": "Kizak Luge Dünya Kupasi",
+   "competitionId": "kizak-luge-dunya-kupasi",
+   "kickoff": "2026-12-12T10:10:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çift Erkekler Ayak 2"
+  },
+  {
+   "id": "se-501330",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-12T10:20:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS106 Gün 2"
+  },
+  {
+   "id": "se-501374",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-12T11:00:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Genç Erkekler Serbest Patinaj"
+  },
+  {
+   "id": "se-501355",
+   "sport": "kayaklı koşu",
+   "competition": "Kuzey Kombine Dünya Kupasi",
+   "competitionId": "kuzey-kombine-dunya-kupasi",
+   "kickoff": "2026-12-12T11:05:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS106 Gün 2"
+  },
+  {
    "id": "se-499626",
    "sport": "basketbol",
    "competition": "Avustralya NBL",
@@ -48,6 +108,51 @@ GM_REGISTER_DAY({
    ],
    "home": "Melbourne United",
    "away": "Tasmania JackJumpers"
+  },
+  {
+   "id": "se-501331",
+   "sport": "alp disiplini",
+   "competition": "Serbest Stil Kayak Dünya Kupasi",
+   "competitionId": "serbest-stil-kayak-dunya-kupasi",
+   "kickoff": "2026-12-12T11:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Dev Slalom Ayak 1"
+  },
+  {
+   "id": "se-501356",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-12T12:05:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 142 Elemeler"
+  },
+  {
+   "id": "se-501382",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-12T12:35:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çiftler Serbest Patinaj"
   },
   {
    "id": "se-493828",
@@ -170,6 +275,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-501357",
+   "sport": "snowboard",
+   "competition": "Snowboard Dünya Kupasi",
+   "competitionId": "snowboard-dunya-kupasi",
+   "kickoff": "2026-12-12T13:00:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "SBX Gün 1"
+  },
+  {
    "id": "se-497166",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -277,6 +397,67 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-501308",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T14:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Teşvikiye",
+   "away": "İlkler Şehri Uşak"
+  },
+  {
+   "id": "se-501332",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-12T14:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Takip"
+  },
+  {
+   "id": "se-501381",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-12T14:25:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Serbest Patinaj"
+  },
+  {
+   "id": "se-501358",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-12T14:45:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 142 Gün 1"
+  },
+  {
    "id": "se-499049",
    "sport": "futbol",
    "competition": "Almanya Bundesliga 2",
@@ -323,6 +504,37 @@ GM_REGISTER_DAY({
    "home": "Eyüpspor",
    "away": "Galatasaray",
    "turkish": true
+  },
+  {
+   "id": "se-501309",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Konya Gelişim",
+   "away": "Egospor"
+  },
+  {
+   "id": "se-501333",
+   "sport": "alp disiplini",
+   "competition": "Serbest Stil Kayak Dünya Kupasi",
+   "competitionId": "serbest-stil-kayak-dunya-kupasi",
+   "kickoff": "2026-12-12T15:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Dev Slalom Ayak 2"
   },
   {
    "id": "se-493829",
@@ -529,6 +741,67 @@ GM_REGISTER_DAY({
    "away": "St. Etienne"
   },
   {
+   "id": "se-501310",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türk Telekom Gelişim",
+   "away": "Karatay Bld."
+  },
+  {
+   "id": "se-501334",
+   "sport": "snooker",
+   "competition": "Snooker Shoot Out",
+   "competitionId": "snooker-shoot-out",
+   "kickoff": "2026-12-12T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 3"
+  },
+  {
+   "id": "se-501380",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-12T16:00:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gala"
+  },
+  {
+   "id": "se-501386",
+   "sport": "buz pateni",
+   "competition": "ISU Sürat Pateni Dünya Kupasi",
+   "competitionId": "isu-surat-pateni-dunya-kupasi",
+   "kickoff": "2026-12-12T16:15:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 2"
+  },
+  {
    "id": "se-497373",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -560,6 +833,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Göztepe",
    "away": "Mersin Spor"
+  },
+  {
+   "id": "se-501359",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2026-12-12T16:30:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Takip"
   },
   {
    "id": "se-498451",
@@ -610,6 +898,54 @@ GM_REGISTER_DAY({
    ],
    "home": "Cagliari",
    "away": "Venezia"
+  },
+  {
+   "id": "se-501311",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T17:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kütahya Bld.",
+   "away": "İstanbul BB"
+  },
+  {
+   "id": "se-501312",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T17:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Halkbank",
+   "away": "Manisa BB"
+  },
+  {
+   "id": "se-501315",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-12T17:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "King Szczecin",
+   "away": "Dziki Warszawa"
   },
   {
    "id": "se-499020",
@@ -674,6 +1010,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Stuttgart",
    "away": "Union Berlin"
+  },
+  {
+   "id": "se-501360",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-12T17:30:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 142 Gün 1"
   },
   {
    "id": "se-493830",
@@ -824,6 +1175,22 @@ GM_REGISTER_DAY({
    "away": "Kocaeli Akincilar"
   },
   {
+   "id": "se-501313",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T18:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Akhisar Bel",
+   "away": "Bayrampaşa Bld."
+  },
+  {
    "id": "se-501220",
    "sport": "motor sporları",
    "competition": "Ferrari Challenge",
@@ -892,6 +1259,22 @@ GM_REGISTER_DAY({
    "away": "D.Samuel"
   },
   {
+   "id": "se-501314",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-12T19:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Güngören Doruk",
+   "away": "Çorum Bld."
+  },
+  {
    "id": "se-499074",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -907,6 +1290,21 @@ GM_REGISTER_DAY({
    ],
    "home": "PSG",
    "away": "Paris FC"
+  },
+  {
+   "id": "se-501361",
+   "sport": "kayaklı koşu",
+   "competition": "Kayakli Koşu Dünya Kupasi",
+   "competitionId": "kayakli-kosu-dunya-kupasi",
+   "kickoff": "2026-12-12T19:25:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Serbest Stil Sprint"
   },
   {
    "id": "se-498739",
@@ -1044,6 +1442,21 @@ GM_REGISTER_DAY({
    "away": "Al Shabab"
   },
   {
+   "id": "se-501335",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-12T20:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar İniş Gün 1"
+  },
+  {
    "id": "se-501217",
    "sport": "hentbol",
    "competition": "Fransa Hentbol Ligi",
@@ -1076,6 +1489,22 @@ GM_REGISTER_DAY({
    "away": "SV Ried"
   },
   {
+   "id": "se-501316",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-12T21:45:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Trefl Sopot",
+   "away": "Start Lublin"
+  },
+  {
    "id": "se-500509",
    "sport": "dövüş sporları",
    "competition": "Glory Kickboks Serisi",
@@ -1105,6 +1534,36 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Londra Yayın 3"
+  },
+  {
+   "id": "se-501362",
+   "sport": "golf",
+   "competition": "Grant Thornton invitational Golf Turnuvasi",
+   "competitionId": "grant-thornton-invitational-golf-turnuvasi",
+   "kickoff": "2026-12-12T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gün 2"
+  },
+  {
+   "id": "se-501336",
+   "sport": "snooker",
+   "competition": "Snooker Shoot Out",
+   "competitionId": "snooker-shoot-out",
+   "kickoff": "2026-12-12T22:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "3'üncü Tur"
   },
   {
    "id": "se-499075",

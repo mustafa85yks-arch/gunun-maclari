@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T07:50:12+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T12:25:28+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T07:50:12+03:00",
+ "generatedAt": "2026-12-10T12:25:28+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,6 +18,36 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
+   "id": "se-501370",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-10T08:30:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Genç Çiftler Kısa Program"
+  },
+  {
+   "id": "se-501373",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-10T11:10:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Genç Kadınlar Kısa Program"
+  },
+  {
    "id": "se-500955",
    "sport": "buz pateni",
    "competition": "Artistik Buz Pateni Grand Prix",
@@ -31,6 +61,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkekler Kısa Program"
+  },
+  {
+   "id": "se-501384",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-10T14:10:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Kısa Program"
   },
   {
    "id": "se-500951",
@@ -64,6 +109,21 @@ GM_REGISTER_DAY({
    "away": "Espana/Villa"
   },
   {
+   "id": "se-501378",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-10T15:15:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Gençler Buz Dansı Ritim Dansı"
+  },
+  {
    "id": "se-501210",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -73,9 +133,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Ümraniyespor",
    "away": "Boluspor",
@@ -110,6 +171,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar Sprint"
+  },
+  {
+   "id": "se-501379",
+   "sport": "buz pateni",
+   "competition": "Artistik Buz Pateni Grand Prix",
+   "competitionId": "artistik-buz-pateni-grand-prix",
+   "kickoff": "2026-12-10T16:30:00+03:00",
+   "broadcasters": [
+    "ISU Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Buz Dansı Ritim Dansı"
   },
   {
    "id": "se-501266",
@@ -160,6 +236,22 @@ GM_REGISTER_DAY({
    "away": "Pons/Bengoechea"
   },
   {
+   "id": "se-501307",
+   "sport": "voleybol",
+   "competition": "CEV Erkekler Challenge Cup",
+   "competitionId": "cev-erkekler-challenge-cup",
+   "kickoff": "2026-12-10T20:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bigbank Tartu",
+   "away": "Karadorde Topola"
+  },
+  {
    "id": "se-497492",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -200,7 +292,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T20:45:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -264,7 +356,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T20:45:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -280,7 +372,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T20:45:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -296,7 +388,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T20:45:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -369,6 +461,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Coello/Tapia",
    "away": "Navarro/Nenno"
+  },
+  {
+   "id": "se-501306",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-10T21:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Legia Varşova",
+   "away": "GTK Gliwice"
   },
   {
    "id": "se-497494",
@@ -474,7 +582,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -490,7 +598,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -506,7 +614,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -554,7 +662,7 @@ GM_REGISTER_DAY({
    "competitionId": "uel",
    "kickoff": "2026-12-10T23:00:00+03:00",
    "broadcasters": [
-    "tabii Spor"
+    "tabii Spor 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -594,6 +702,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Salzburg",
    "away": "Sparta Prag"
+  },
+  {
+   "id": "se-499597",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi",
+   "competitionId": "uefa-avrupa-konferans-ligi",
+   "kickoff": "2026-12-10T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Brighton",
+   "away": "Monaco"
+  },
+  {
+   "id": "se-499602",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi",
+   "competitionId": "uefa-avrupa-konferans-ligi",
+   "kickoff": "2026-12-10T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 6"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "St.Truiden",
+   "away": "Ajax"
   }
  ]
 });
