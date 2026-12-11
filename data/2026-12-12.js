@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-10T22:26:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T05:14:25+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-10T22:26:50+03:00",
+ "generatedAt": "2026-12-11T05:14:25+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -32,6 +32,25 @@ GM_REGISTER_DAY({
    ],
    "home": "Murat Kazgan",
    "away": "I.Rodriguez"
+  },
+  {
+   "id": "se-501496",
+   "sport": "basketbol",
+   "competition": "NBA Kupasi Final",
+   "competitionId": "nba",
+   "kickoff": "2026-12-12T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Boston Celtics",
+   "away": "SA Spurs",
+   "tags": [
+    "final"
+   ]
   },
   {
    "id": "se-501354",
@@ -237,7 +256,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Yıldırımspor",
-   "away": "Eskişehir Anadolu Spor",
+   "away": "Eskişehir Anadolu Spor SporÜrünü Al",
    "turkish": true
   },
   {
@@ -309,7 +328,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-497166",
    "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
+   "competition": "Trendyol Süper Lig  FutbolMaçı İzle",
    "competitionId": "super-lig",
    "kickoff": "2026-12-12T13:30:00+03:00",
    "broadcasters": [
