@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T05:14:25+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T09:54:17+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-11T05:14:25+03:00",
+ "generatedAt": "2026-12-11T09:54:17+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -256,7 +256,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Yıldırımspor",
-   "away": "Eskişehir Anadolu Spor SporÜrünü Al",
+   "away": "Eskişehir Anadolu Spor",
    "turkish": true
   },
   {
@@ -328,7 +328,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-497166",
    "sport": "futbol",
-   "competition": "Trendyol Süper Lig  FutbolMaçı İzle",
+   "competition": "Trendyol Süper Lig",
    "competitionId": "super-lig",
    "kickoff": "2026-12-12T13:30:00+03:00",
    "broadcasters": [
