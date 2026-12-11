@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T09:54:09+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T13:52:22+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T09:54:09+03:00",
+ "generatedAt": "2026-12-11T13:52:22+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -274,6 +274,22 @@ GM_REGISTER_DAY({
    "title": "Genç Buz Dansı Serbest Dansı"
   },
   {
+   "id": "se-501514",
+   "sport": "golf",
+   "competition": "Mauritus Açik Golf Turnuvasi",
+   "competitionId": "mauritus-acik-golf-turnuvasi",
+   "kickoff": "2026-12-11T11:30:00+03:00",
+   "broadcasters": [
+    "Smart Spor 2",
+    "Spor Smart 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Mauritus"
+  },
+  {
    "id": "se-501325",
    "sport": "kayaklı koşu",
    "competition": "Kuzey Kombine Dünya Kupasi",
@@ -325,6 +341,7 @@ GM_REGISTER_DAY({
    "competitionId": "artistik-buz-pateni-grand-prix",
    "kickoff": "2026-12-11T13:25:00+03:00",
    "broadcasters": [
+    "ISU Youtube",
     "Eurosport 2"
    ],
    "verification": "tek_kaynak",
@@ -814,6 +831,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-499394",
+   "sport": "buz hokeyi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi",
+   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "kickoff": "2026-12-11T20:00:00+03:00",
+   "broadcasters": [
+    "Buz Hokeyi TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İstanbul BB",
+   "away": "Zeytinburnu Bld."
+  },
+  {
    "id": "se-499047",
    "sport": "futbol",
    "competition": "Almanya Bundesliga 2",
@@ -860,22 +893,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar İniş Gün 1"
-  },
-  {
-   "id": "se-499394",
-   "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
-   "kickoff": "2026-12-11T20:50:00+03:00",
-   "broadcasters": [
-    "Buz Hokeyi TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "İstanbul BB",
-   "away": "Zeytinburnu Bld."
   },
   {
    "id": "se-501272",
@@ -1119,6 +1136,23 @@ GM_REGISTER_DAY({
    ],
    "home": "L.Littler",
    "away": "C.Kist"
+  },
+  {
+   "id": "se-501512",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-11T23:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "La Laguna Tenerife",
+   "away": "Manresa"
   },
   {
    "id": "se-501495",

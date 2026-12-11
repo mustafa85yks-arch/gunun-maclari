@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T09:54:17+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T13:52:32+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-11T09:54:17+03:00",
+ "generatedAt": "2026-12-11T13:52:32+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -256,7 +256,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Yıldırımspor",
-   "away": "Eskişehir Anadolu Spor",
+   "away": "Eskişehir Anadolu Spor SporÜrünü Al",
    "turkish": true
   },
   {
@@ -328,7 +328,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-497166",
    "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
+   "competition": "Trendyol Süper Lig  FutbolMaçı İzle",
    "competitionId": "super-lig",
    "kickoff": "2026-12-12T13:30:00+03:00",
    "broadcasters": [
@@ -1182,7 +1182,7 @@ GM_REGISTER_DAY({
    "sport": "buz hokeyi",
    "competition": "TBHF Kadinlar Süper Ligi",
    "competitionId": "tbhf-kadinlar-super-ligi",
-   "kickoff": "2026-12-12T18:20:00+03:00",
+   "kickoff": "2026-12-12T18:30:00+03:00",
    "broadcasters": [
     "Buz Hokeyi TV"
    ],
