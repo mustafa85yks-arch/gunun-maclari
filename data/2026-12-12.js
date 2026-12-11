@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T14:47:34+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T23:39:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-11T14:47:34+03:00",
+ "generatedAt": "2026-12-11T23:39:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -183,9 +183,10 @@ GM_REGISTER_DAY({
     "beIN SPORTS 5",
     "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bandırma Bordo",
    "away": "Fenerbahçe Tarfin",
@@ -256,7 +257,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Yıldırımspor",
-   "away": "Eskişehir Anadolu Spor",
+   "away": "Eskişehir Anadolu Spor SporEkranı",
    "turkish": true
   },
   {
@@ -328,7 +329,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-497166",
    "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
+   "competition": "Trendyol Süper Lig  LigMaçları",
    "competitionId": "super-lig",
    "kickoff": "2026-12-12T13:30:00+03:00",
    "broadcasters": [
@@ -732,9 +733,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Pendikspor",
    "away": "Muğlaspor",
@@ -1302,10 +1304,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "PSG",
    "away": "Paris FC"
@@ -1626,10 +1627,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Le Havre",
    "away": "Le Mans"
