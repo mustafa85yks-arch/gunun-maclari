@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T14:59:12+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T22:26:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T14:59:12+03:00",
+ "generatedAt": "2026-12-12T22:26:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -175,6 +175,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Mauritus"
+  },
+  {
+   "id": "se-501682",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-12T11:40:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Melbourne Victory",
+   "away": "Newcastle Jets"
   },
   {
    "id": "se-501331",
@@ -1326,6 +1342,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Liverpool",
    "away": "Leeds United"
+  },
+  {
+   "id": "se-501683",
+   "sport": "sutopu",
+   "competition": "Avrupa Su Sporlari Konferans Kupasi",
+   "competitionId": "avrupa-su-sporlari-konferans-kupasi",
+   "kickoff": "2026-12-12T18:00:00+03:00",
+   "broadcasters": [
+    "Galatasaray Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Primorje Rijeka"
   },
   {
    "id": "se-499761",

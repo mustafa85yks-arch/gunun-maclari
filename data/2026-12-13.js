@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T14:59:21+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T22:26:57+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-13",
- "generatedAt": "2026-12-12T14:59:21+03:00",
+ "generatedAt": "2026-12-12T22:26:57+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -114,7 +114,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494935",
    "sport": "basketbol",
-   "competition": "NBA  BasketbolOyna",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-13T03:00:00+03:00",
    "broadcasters": [
@@ -126,6 +126,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Washington Wizards",
    "away": "Charlotte Hornets"
+  },
+  {
+   "id": "se-501670",
+   "sport": "basketbol",
+   "competition": "NBA G-League",
+   "competitionId": "nba",
+   "kickoff": "2026-12-13T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Maine Celtics",
+   "away": "Greensboro Swarm"
   },
   {
    "id": "se-494936",
@@ -213,7 +229,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494940",
    "sport": "basketbol",
-   "competition": "NBA  BasketbolOyna",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-13T05:30:00+03:00",
    "broadcasters": [
@@ -1158,10 +1174,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Brighton",
    "away": "Everton"
@@ -1429,10 +1444,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Rennes",
    "away": "Monaco"
@@ -1618,6 +1632,22 @@ GM_REGISTER_DAY({
    "away": "Barcelona"
   },
   {
+   "id": "se-501651",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2026-12-13T21:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Cincinnati Bengals",
+   "away": "Kansas Chiefs"
+  },
+  {
    "id": "se-499027",
    "sport": "futbol",
    "competition": "Almanya Bundesliga",
@@ -1642,9 +1672,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Crystal Palace",
    "away": "Manchester Utd"
@@ -1791,10 +1822,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Porto",
    "away": "Estrela"

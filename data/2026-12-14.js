@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T14:59:21+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T22:26:57+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-12T14:59:21+03:00",
+ "generatedAt": "2026-12-12T22:26:57+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-501652",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2026-12-14T00:25:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "SF 49ers",
+   "away": "LA Rams"
+  },
   {
    "id": "se-494944",
    "sport": "basketbol",
