@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T09:52:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T13:59:08+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T09:52:33+03:00",
+ "generatedAt": "2026-12-12T13:59:08+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -51,6 +51,38 @@ GM_REGISTER_DAY({
    "tags": [
     "final"
    ]
+  },
+  {
+   "id": "se-501610",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-12T07:00:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Auckland FC",
+   "away": "Sydney FC"
+  },
+  {
+   "id": "se-501606",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-12T09:00:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "CC Mariners",
+   "away": "Brisbane Roar"
   },
   {
    "id": "se-501354",
@@ -127,6 +159,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Melbourne United",
    "away": "Tasmania JackJumpers"
+  },
+  {
+   "id": "se-501640",
+   "sport": "golf",
+   "competition": "Mauritus Açik Golf Turnuvasi",
+   "competitionId": "mauritus-acik-golf-turnuvasi",
+   "kickoff": "2026-12-12T11:30:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Mauritus"
   },
   {
    "id": "se-501331",
@@ -325,6 +373,23 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "SBX Gün 1"
+  },
+  {
+   "id": "se-501601",
+   "sport": "futbol",
+   "competition": "TFF Elit U16 Ligi",
+   "competitionId": "tff-elit-u16-ligi",
+   "kickoff": "2026-12-12T13:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "İstanbul Başakşehir",
+   "turkish": true
   },
   {
    "id": "se-497166",
@@ -574,6 +639,26 @@ GM_REGISTER_DAY({
    "title": "Erkekler Dev Slalom Ayak 2"
   },
   {
+   "id": "se-501602",
+   "sport": "basketbol",
+   "competition": "Tekerlekli Sandalye Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-12T15:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe İstanbul Jet",
+   "away": "Beşiktaş Viennalife",
+   "turkish": true,
+   "tags": [
+    "derbi"
+   ]
+  },
+  {
    "id": "se-493829",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -655,6 +740,22 @@ GM_REGISTER_DAY({
    "home": "Altay",
    "away": "Ayvalıkgücü Bld.",
    "turkish": true
+  },
+  {
+   "id": "se-501607",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-12T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Esteghlal FC",
+   "away": "Shams Azar"
   },
   {
    "id": "se-497167",
@@ -823,6 +924,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Gala"
+  },
+  {
+   "id": "se-501608",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-12T16:00:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fajr Sepasi",
+   "away": "Tractor Sazi"
   },
   {
    "id": "se-501386",
@@ -1202,10 +1319,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Liverpool",
    "away": "Leeds United"
@@ -1453,10 +1569,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Manchester City",
    "away": "Chelsea"
@@ -1637,6 +1752,22 @@ GM_REGISTER_DAY({
    "title": "3'üncü Tur"
   },
   {
+   "id": "se-501609",
+   "sport": "basketbol",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
+   "kickoff": "2026-12-12T22:30:00+03:00",
+   "broadcasters": [
+    "İtalya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "BC Roma",
+   "away": "Basket Napoli"
+  },
+  {
    "id": "se-499075",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -1661,10 +1792,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Brest",
    "away": "Troyes"

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T09:52:41+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T13:59:16+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-12T09:52:41+03:00",
+ "generatedAt": "2026-12-12T13:59:16+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -100,6 +100,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-498744",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 1. Lig",
+   "competitionId": "tvf-erkekler-1-lig",
+   "kickoff": "2026-12-14T14:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Medicana",
+   "away": "Şiran Akademi"
+  },
+  {
    "id": "se-499632",
    "sport": "basketbol",
    "competition": "Çin CBA Basketbol Ligi",
@@ -130,22 +146,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Liaoning",
    "away": "Tianjin"
-  },
-  {
-   "id": "se-498744",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 1. Lig",
-   "competitionId": "tvf-erkekler-1-lig",
-   "kickoff": "2026-12-14T16:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Medicana",
-   "away": "Şiran Akademi"
   },
   {
    "id": "se-498745",

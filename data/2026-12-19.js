@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T09:52:41+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T13:59:16+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-12T09:52:41+03:00",
+ "generatedAt": "2026-12-12T13:59:16+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -463,22 +463,6 @@ GM_REGISTER_DAY({
    "away": "Trabzon BB"
   },
   {
-   "id": "se-499406",
-   "sport": "hentbol",
-   "competition": "Hentbol Erkekler Süper Ligi",
-   "competitionId": "hentbol-erkekler-super-ligi",
-   "kickoff": "2026-12-19T14:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Beşiktaş",
-   "away": "Eskişehir Mihalıççık"
-  },
-  {
    "id": "se-499407",
    "sport": "hentbol",
    "competition": "Hentbol Erkekler Süper Ligi",
@@ -906,6 +890,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Mainz",
    "away": "Köln"
+  },
+  {
+   "id": "se-499406",
+   "sport": "hentbol",
+   "competition": "Hentbol Erkekler Süper Ligi",
+   "competitionId": "hentbol-erkekler-super-ligi",
+   "kickoff": "2026-12-19T17:30:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Beşiktaş",
+   "away": "Eskişehir Mihalıççık"
   },
   {
    "id": "se-493838",
