@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T23:39:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T05:02:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-11T23:39:48+03:00",
+ "generatedAt": "2026-12-12T05:02:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -154,6 +154,22 @@ GM_REGISTER_DAY({
    "away": "N.Anane"
   },
   {
+   "id": "se-499316",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 1. Lig",
+   "competitionId": "tvf-erkekler-1-lig",
+   "kickoff": "2026-12-18T19:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "TVF Spor Lisesi"
+  },
+  {
    "id": "se-493835",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -172,22 +188,6 @@ GM_REGISTER_DAY({
    "tags": [
     "derbi"
    ]
-  },
-  {
-   "id": "se-499316",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 1. Lig",
-   "competitionId": "tvf-erkekler-1-lig",
-   "kickoff": "2026-12-18T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Galatasaray",
-   "away": "TVF Spor Lisesi"
   },
   {
    "id": "se-497174",
@@ -224,21 +224,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497516",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-18T20:30:00+03:00",
+   "id": "se-501551",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-18T20:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
+    "TRT Spor",
+    "beIN CONNECT"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Anadolu Efes",
-   "away": "Olimpia Milano"
+   "home": "Bursaspor",
+   "away": "Ümraniyespor",
+   "turkish": true
   },
   {
    "id": "se-499102",
@@ -255,6 +256,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Frosinone",
    "away": "Lazio"
+  },
+  {
+   "id": "se-497516",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-18T20:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Anadolu Efes",
+   "away": "Olimpia Milano"
   },
   {
    "id": "se-497517",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T23:39:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T05:02:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-13",
- "generatedAt": "2026-12-11T23:39:48+03:00",
+ "generatedAt": "2026-12-12T05:02:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -33,6 +33,22 @@ GM_REGISTER_DAY({
    "title": "Çeyrek Final"
   },
   {
+   "id": "se-501595",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-13T00:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "G.Clemens",
+   "away": "M.Cuming"
+  },
+  {
    "id": "se-494934",
    "sport": "basketbol",
    "competition": "NBA",
@@ -62,6 +78,23 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yarı Final"
+  },
+  {
+   "id": "se-501596",
+   "sport": "futbol",
+   "competition": "Arjantin Primera Division",
+   "competitionId": "arjantin-primera-division",
+   "kickoff": "2026-12-13T01:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rosario Central",
+   "away": "River Plate"
   },
   {
    "id": "se-501339",
@@ -599,6 +632,23 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar Toplu Çıkış"
+  },
+  {
+   "id": "se-501598",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-13T14:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Joventut Badalona",
+   "away": "Obradoiro CAB"
   },
   {
    "id": "se-500513",
@@ -1282,6 +1332,23 @@ GM_REGISTER_DAY({
    "away": "Athletic Bilbao"
   },
   {
+   "id": "se-501599",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-13T18:30:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "MoraBanc Andorra",
+   "away": "Murcia"
+  },
+  {
    "id": "se-497172",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -1531,6 +1598,23 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Gün 3"
+  },
+  {
+   "id": "se-501600",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-13T21:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "SP Burgos",
+   "away": "Barcelona"
   },
   {
    "id": "se-499027",

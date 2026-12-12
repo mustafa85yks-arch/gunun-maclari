@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-11T23:39:40+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T05:02:22+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-12",
- "generatedAt": "2026-12-11T23:39:40+03:00",
+ "generatedAt": "2026-12-12T05:02:22+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -257,7 +257,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Yıldırımspor",
-   "away": "Eskişehir Anadolu Spor SporEkranı",
+   "away": "Eskişehir Anadolu Spor",
    "turkish": true
   },
   {
@@ -329,7 +329,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-497166",
    "sport": "futbol",
-   "competition": "Trendyol Süper Lig  LigMaçları",
+   "competition": "Trendyol Süper Lig",
    "competitionId": "super-lig",
    "kickoff": "2026-12-12T13:30:00+03:00",
    "broadcasters": [
@@ -619,7 +619,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Londra Yayın 2"
+   "home": "J.Williams",
+   "away": "J.De Zwaan"
   },
   {
    "id": "se-501023",
@@ -839,6 +840,22 @@ GM_REGISTER_DAY({
    "title": "Gün 2"
   },
   {
+   "id": "se-501590",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-12T16:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "C.Menzies",
+   "away": "J.Drayton"
+  },
+  {
    "id": "se-497373",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -969,6 +986,22 @@ GM_REGISTER_DAY({
    "away": "Dziki Warszawa"
   },
   {
+   "id": "se-501591",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-12T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "C.Rydz",
+   "away": "K.Baysal"
+  },
+  {
    "id": "se-499020",
    "sport": "futbol",
    "competition": "Almanya Bundesliga",
@@ -1046,6 +1079,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkekler HS 142 Gün 1"
+  },
+  {
+   "id": "se-501592",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-12T17:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "W.Nijman",
+   "away": "J.van den Herik"
   },
   {
    "id": "se-493830",
@@ -1304,9 +1353,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "PSG",
    "away": "Paris FC"
@@ -1553,7 +1603,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Londra Yayın 3"
+   "home": "M.Kuivenhoven",
+   "away": "A.Sevada"
   },
   {
    "id": "se-501362",
@@ -1627,9 +1678,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Le Havre",
    "away": "Le Mans"
@@ -1670,6 +1722,22 @@ GM_REGISTER_DAY({
    "away": "Bologna"
   },
   {
+   "id": "se-501593",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-12T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "N.Zonneveld",
+   "away": "G.Mawson"
+  },
+  {
    "id": "se-499763",
    "sport": "futbol",
    "competition": "İspanya La Liga",
@@ -1688,6 +1756,23 @@ GM_REGISTER_DAY({
    "away": "Racing Santander"
   },
   {
+   "id": "se-501597",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-12T23:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Breogan",
+   "away": "Real Madrid"
+  },
+  {
    "id": "se-501213",
    "sport": "futbol",
    "competition": "Portekiz Liga NOS",
@@ -1702,6 +1787,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Gil Vicente",
    "away": "Sporting Lisbon"
+  },
+  {
+   "id": "se-501594",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-12T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Wade",
+   "away": "B.Greaves"
   }
  ]
 });
