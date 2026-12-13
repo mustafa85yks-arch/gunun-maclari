@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T22:26:57+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T03:48:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-12T22:26:57+03:00",
+ "generatedAt": "2026-12-13T03:48:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -298,6 +298,22 @@ GM_REGISTER_DAY({
    "away": "E.Sanchez"
   },
   {
+   "id": "se-501689",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-19T07:00:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Wellington Phoenix",
+   "away": "Auckland FC"
+  },
+  {
    "id": "se-501475",
    "sport": "dövüş sporları",
    "competition": "One Championship Dövüş Serisi",
@@ -360,6 +376,38 @@ GM_REGISTER_DAY({
    ],
    "home": "R.Bravo",
    "away": "B.Kouyate"
+  },
+  {
+   "id": "se-501690",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-19T09:00:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Brisbane Roar",
+   "away": "WS Wanderers"
+  },
+  {
+   "id": "se-501691",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-19T11:40:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Melbourne City",
+   "away": "Melbourne Victory"
   },
   {
    "id": "se-499634",

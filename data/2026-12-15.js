@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T22:26:57+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T03:48:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-15",
- "generatedAt": "2026-12-12T22:26:57+03:00",
+ "generatedAt": "2026-12-13T03:48:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -220,6 +220,22 @@ GM_REGISTER_DAY({
    "away": "NO Pelicans"
   },
   {
+   "id": "se-501687",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-15T11:30:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Adelaide United",
+   "away": "Brisbane Roar"
+  },
+  {
    "id": "se-501397",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -284,22 +300,6 @@ GM_REGISTER_DAY({
    "away": "VEF Riga"
   },
   {
-   "id": "se-499664",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-15T20:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Balkan",
-   "away": "BC Roma"
-  },
-  {
    "id": "se-497508",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -314,6 +314,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Maccabi Fox",
    "away": "Zalgiris Kaunas"
+  },
+  {
+   "id": "se-499664",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-15T20:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Balkan",
+   "away": "BC Roma"
   },
   {
    "id": "se-500652",

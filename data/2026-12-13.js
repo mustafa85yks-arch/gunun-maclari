@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-12T22:26:57+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T03:48:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-13",
- "generatedAt": "2026-12-12T22:26:57+03:00",
+ "generatedAt": "2026-12-13T03:48:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -337,6 +337,22 @@ GM_REGISTER_DAY({
    ],
    "home": "C.Oliveira",
    "away": "D.Lopes"
+  },
+  {
+   "id": "se-501686",
+   "sport": "futbol",
+   "competition": "Avustralya A Ligi",
+   "competitionId": "avustralya-a-ligi",
+   "kickoff": "2026-12-13T09:00:00+03:00",
+   "broadcasters": [
+    "A-Leagues Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "WS Wanderers",
+   "away": "Wellington Phoenix"
   },
   {
    "id": "se-501363",
@@ -1174,9 +1190,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Brighton",
    "away": "Everton"
@@ -1444,9 +1461,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Rennes",
    "away": "Monaco"
@@ -1822,9 +1840,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Porto",
    "away": "Estrela"
