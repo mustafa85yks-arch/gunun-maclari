@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T08:28:06+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T12:04:22+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-13",
- "generatedAt": "2026-12-13T08:28:06+03:00",
+ "generatedAt": "2026-12-13T12:04:22+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -385,6 +385,22 @@ GM_REGISTER_DAY({
    "title": "Tek Erkekler Ayak 1"
   },
   {
+   "id": "se-501745",
+   "sport": "golf",
+   "competition": "Mauritus Açik Golf Turnuvasi",
+   "competitionId": "mauritus-acik-golf-turnuvasi",
+   "kickoff": "2026-12-13T11:00:00+03:00",
+   "broadcasters": [
+    "Smart Spor 2",
+    "Spor Smart 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Mauritus"
+  },
+  {
    "id": "se-501340",
    "sport": "kayaklı koşu",
    "competition": "Kuzey Kombine Dünya Kupasi",
@@ -581,6 +597,22 @@ GM_REGISTER_DAY({
    "title": "Erkekler 5km Heat Toplu Çıkış"
   },
   {
+   "id": "se-501747",
+   "sport": "sutopu",
+   "competition": "Avrupa Su Sporlari Konferans Kupasi",
+   "competitionId": "avrupa-su-sporlari-konferans-kupasi",
+   "kickoff": "2026-12-13T13:00:00+03:00",
+   "broadcasters": [
+    "Galatasaray Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Kos Sintez Kazan"
+  },
+  {
    "id": "se-497169",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -715,6 +747,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Lazio",
    "away": "Roma"
+  },
+  {
+   "id": "se-501718",
+   "sport": "atletizm",
+   "competition": "Avrupa Cross Country Şampiyonasi",
+   "competitionId": "avrupa-cross-country-sampiyonasi",
+   "kickoff": "2026-12-13T14:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Belgrad"
   },
   {
    "id": "se-498728",
