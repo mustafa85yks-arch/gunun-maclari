@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T12:47:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-13T12:47:15+03:00",
+ "generatedAt": "2026-12-13T21:57:09+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -383,22 +383,6 @@ GM_REGISTER_DAY({
    "away": "Valencia Basket"
   },
   {
-   "id": "se-501422",
-   "sport": "futbol",
-   "competition": "İngiltere Lig Kupasi Çeyrek Final",
-   "competitionId": "ingiltere-lig-kupasi-ceyrek-final",
-   "kickoff": "2026-12-17T23:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fleetwood",
-   "away": "Everton"
-  },
-  {
    "id": "se-499608",
    "sport": "futbol",
    "competition": "UEFA Avrupa Konferans Ligi",
@@ -413,6 +397,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Kizilyildiz",
    "away": "Trabzonspor"
+  },
+  {
+   "id": "se-501422",
+   "sport": "futbol",
+   "competition": "İngiltere Lig Kupasi Çeyrek Final",
+   "competitionId": "ingiltere-lig-kupasi-ceyrek-final",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fleetwood",
+   "away": "Everton"
   }
  ]
 });

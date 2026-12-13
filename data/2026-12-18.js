@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T12:47:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-13T12:47:15+03:00",
+ "generatedAt": "2026-12-13T21:57:09+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,22 +9,6 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
-  {
-   "id": "se-494975",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-18T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Philadelphia 76ers",
-   "away": "Dallas Mavericks"
-  },
   {
    "id": "se-494974",
    "sport": "basketbol",
@@ -40,6 +24,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Indiana Pacers",
    "away": "Portland TB"
+  },
+  {
+   "id": "se-494975",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-18T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Philadelphia 76ers",
+   "away": "Dallas Mavericks"
   },
   {
    "id": "se-494976",

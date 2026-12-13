@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T12:47:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-15",
- "generatedAt": "2026-12-13T12:47:15+03:00",
+ "generatedAt": "2026-12-13T21:57:09+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,22 +9,6 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
-  {
-   "id": "se-494949",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-15T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Detroit Pistons",
-   "away": "Brooklyn Nets"
-  },
   {
    "id": "se-494948",
    "sport": "basketbol",
@@ -56,6 +40,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Orlando Magic",
    "away": "Philadelphia 76ers"
+  },
+  {
+   "id": "se-494949",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-15T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Detroit Pistons",
+   "away": "Brooklyn Nets"
   },
   {
    "id": "se-494951",
@@ -284,22 +284,6 @@ GM_REGISTER_DAY({
    "away": "Voluntari"
   },
   {
-   "id": "se-500653",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-15T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Mykonos",
-   "away": "VEF Riga"
-  },
-  {
    "id": "se-497508",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -346,6 +330,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Denizli Basket",
    "away": "Landau Lions"
+  },
+  {
+   "id": "se-500653",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-15T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Mykonos",
+   "away": "VEF Riga"
   },
   {
    "id": "se-497502",
@@ -430,22 +430,6 @@ GM_REGISTER_DAY({
    "away": "Dinamo Bükreş"
   },
   {
-   "id": "se-499666",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-15T21:30:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Tortona",
-   "away": "Aris"
-  },
-  {
    "id": "se-499665",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -462,20 +446,36 @@ GM_REGISTER_DAY({
    "away": "London Lions"
   },
   {
-   "id": "se-500656",
+   "id": "se-499666",
    "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-15T22:00:00+03:00",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-15T21:30:00+03:00",
    "broadcasters": [
-    "FIBA TV"
+    "Euroleague TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Elan Chalon",
-   "away": "Bashkimi"
+   "home": "Tortona",
+   "away": "Aris"
+  },
+  {
+   "id": "se-499668",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-15T22:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rostock",
+   "away": "Le Mans Basket"
   },
   {
    "id": "se-501633",
@@ -580,20 +580,20 @@ GM_REGISTER_DAY({
    "away": "King Szczecin"
   },
   {
-   "id": "se-499668",
+   "id": "se-500656",
    "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
    "kickoff": "2026-12-15T22:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "FIBA TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Rostock",
-   "away": "Le Mans Basket"
+   "home": "Elan Chalon",
+   "away": "Bashkimi"
   },
   {
    "id": "se-499667",

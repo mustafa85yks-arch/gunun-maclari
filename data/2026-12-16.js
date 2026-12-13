@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T12:47:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-13T12:47:15+03:00",
+ "generatedAt": "2026-12-13T21:57:09+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -107,22 +107,6 @@ GM_REGISTER_DAY({
    "away": "Valmiera Glass"
   },
   {
-   "id": "se-500661",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-16T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Petrolina AEK",
-   "away": "MZT Skopje"
-  },
-  {
    "id": "se-500667",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -217,6 +201,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Bakken Bears",
    "away": "BC Prievidza"
+  },
+  {
+   "id": "se-500661",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-16T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Petrolina AEK",
+   "away": "MZT Skopje"
   },
   {
    "id": "se-499671",
@@ -396,20 +396,20 @@ GM_REGISTER_DAY({
    "away": "Neptunas"
   },
   {
-   "id": "se-499677",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
+   "id": "se-501408",
+   "sport": "voleybol",
+   "competition": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "competitionId": "fivb-erkekler-kulupler-sampiyonasi",
    "kickoff": "2026-12-16T21:30:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "KK Bosna",
-   "away": "Ratiopharm Ulm"
+   "home": "Zawiercie",
+   "away": "Ziraat Bankkart"
   },
   {
    "id": "se-500671",
@@ -428,37 +428,20 @@ GM_REGISTER_DAY({
    "away": "Gence"
   },
   {
-   "id": "se-501408",
-   "sport": "voleybol",
-   "competition": "FiVB Erkekler Kulüpler Şampiyonasi",
-   "competitionId": "fivb-erkekler-kulupler-sampiyonasi",
+   "id": "se-499677",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
    "kickoff": "2026-12-16T21:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "Euroleague TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Zawiercie",
-   "away": "Ziraat Bankkart"
-  },
-  {
-   "id": "se-501636",
-   "sport": "espor",
-   "competition": "TEFL Türkiye Espor Futbol Ligi",
-   "competitionId": "tefl-turkiye-espor-futbol-ligi",
-   "kickoff": "2026-12-16T22:00:00+03:00",
-   "broadcasters": [
-    "TEFL Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Karagümrük",
-   "away": "Galatasaray",
-   "turkish": true
+   "home": "KK Bosna",
+   "away": "Ratiopharm Ulm"
   },
   {
    "id": "se-501637",
@@ -475,6 +458,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Fenerbahçe",
    "away": "Sivasspor",
+   "turkish": true
+  },
+  {
+   "id": "se-501636",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
+   "kickoff": "2026-12-16T22:00:00+03:00",
+   "broadcasters": [
+    "TEFL Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karagümrük",
+   "away": "Galatasaray",
    "turkish": true
   },
   {
