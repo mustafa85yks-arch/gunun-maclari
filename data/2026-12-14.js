@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T13:13:41+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T23:38:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T13:13:41+03:00",
+ "generatedAt": "2026-12-14T23:38:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -266,6 +266,22 @@ GM_REGISTER_DAY({
    "away": "Genoa"
   },
   {
+   "id": "se-500522",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-14T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "K.Huybrechts",
+   "away": "H.Muramatsu"
+  },
+  {
    "id": "se-501903",
    "sport": "snooker",
    "competition": "Snooker İskoçya Açik",
@@ -279,21 +295,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "1'inci Tur"
-  },
-  {
-   "id": "se-500522",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
-   "kickoff": "2026-12-14T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Londra Yayın 6"
   },
   {
    "id": "se-499101",
@@ -312,6 +313,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Juventus",
    "away": "Monza"
+  },
+  {
+   "id": "se-501966",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-14T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Cross",
+   "away": "D.Coulson"
   },
   {
    "id": "se-501212",
@@ -380,6 +397,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Benfica",
    "away": "Braga"
+  },
+  {
+   "id": "se-501967",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-14T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Smith",
+   "away": "R-J.Rodriguez"
   }
  ]
 });

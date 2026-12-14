@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T13:13:41+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T23:38:30+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-14T13:13:41+03:00",
+ "generatedAt": "2026-12-14T23:38:30+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,22 +17,6 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
-  {
-   "id": "se-494962",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-17T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Charlotte Hornets",
-   "away": "LA Clippers"
-  },
   {
    "id": "se-494961",
    "sport": "basketbol",
@@ -100,6 +84,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Detroit Pistons",
    "away": "Phoenix Suns"
+  },
+  {
+   "id": "se-494962",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-17T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Charlotte Hornets",
+   "away": "LA Clippers"
   },
   {
    "id": "se-494964",
@@ -264,12 +264,31 @@ GM_REGISTER_DAY({
    "title": "Yayın 5"
   },
   {
+   "id": "se-489834",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-17T17:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Mardin 1969",
+   "away": "Bandırmaspor",
+   "turkish": true
+  },
+  {
    "id": "se-501416",
    "sport": "voleybol",
    "competition": "FiVB Erkekler Kulüpler Şampiyonasi",
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi",
    "kickoff": "2026-12-17T18:00:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -278,6 +297,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Ziraat Bankkart",
    "away": "Sirjan"
+  },
+  {
+   "id": "se-501969",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-17T20:30:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Hilal",
+   "away": "Abha"
   },
   {
    "id": "se-497513",
@@ -312,22 +347,19 @@ GM_REGISTER_DAY({
    "away": "Volei Renata"
   },
   {
-   "id": "se-497512",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-501421",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
    "kickoff": "2026-12-17T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "ssport.tv"
+    "sporekrani.com"
    ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Maccabi Fox"
+   "title": "Yayın 6"
   },
   {
    "id": "se-497514",
@@ -346,19 +378,22 @@ GM_REGISTER_DAY({
    "away": "Dubai Basket"
   },
   {
-   "id": "se-501421",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "id": "se-497512",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
    "kickoff": "2026-12-17T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
-   "title": "Yayın 6"
+   "home": "Fenerbahçe Tarfin",
+   "away": "Maccabi Fox"
   },
   {
    "id": "se-500005",
@@ -395,20 +430,20 @@ GM_REGISTER_DAY({
    "away": "Valencia Basket"
   },
   {
-   "id": "se-499608",
+   "id": "se-501970",
    "sport": "futbol",
-   "competition": "UEFA Avrupa Konferans Ligi",
-   "competitionId": "uefa-avrupa-konferans-ligi",
+   "competition": "İspanya Kral Kupasi Copa Del Rey",
+   "competitionId": "ispanya-kral-kupasi-copa-del-rey",
    "kickoff": "2026-12-17T23:00:00+03:00",
    "broadcasters": [
-    "TRT 1"
+    "HT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Kizilyildiz",
-   "away": "Trabzonspor"
+   "home": "Real Avila",
+   "away": "Real Madrid"
   },
   {
    "id": "se-501422",
@@ -425,6 +460,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Fleetwood",
    "away": "Everton"
+  },
+  {
+   "id": "se-499608",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi",
+   "competitionId": "uefa-avrupa-konferans-ligi",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "TRT 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kizilyildiz",
+   "away": "Trabzonspor"
   }
  ]
 });

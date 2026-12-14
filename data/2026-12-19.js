@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T13:13:47+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T23:38:35+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-14T13:13:47+03:00",
+ "generatedAt": "2026-12-14T23:38:35+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -773,7 +773,7 @@ GM_REGISTER_DAY({
    "competitionId": "1-lig",
    "kickoff": "2026-12-19T16:00:00+03:00",
    "broadcasters": [
-    "TRT Spor",
+    "tabii Spor 6",
     "beIN CONNECT"
    ],
    "verification": "tek_kaynak",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T13:13:45+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T23:38:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-14T13:13:45+03:00",
+ "generatedAt": "2026-12-14T23:38:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -317,6 +317,21 @@ GM_REGISTER_DAY({
    "away": "Partizan"
   },
   {
+   "id": "se-501425",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-18T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 8"
+  },
+  {
    "id": "se-497518",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -331,21 +346,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Bayern Münih",
    "away": "Panathinaikos"
-  },
-  {
-   "id": "se-501425",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
-   "kickoff": "2026-12-18T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Yayın 8"
   },
   {
    "id": "se-497519",
