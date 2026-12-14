@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T07:44:58+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T12:28:30+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T07:44:58+03:00",
+ "generatedAt": "2026-12-14T12:28:30+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -180,6 +180,21 @@ GM_REGISTER_DAY({
    "away": "Tianjin"
   },
   {
+   "id": "se-501902",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-14T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 1"
+  },
+  {
    "id": "se-498745",
    "sport": "voleybol",
    "competition": "TVF Erkekler 1. Lig",
@@ -194,6 +209,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Arkas",
    "away": "Kağıt Spor"
+  },
+  {
+   "id": "se-497173",
+   "sport": "futbol",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
+   "kickoff": "2026-12-14T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gaziantep FK",
+   "away": "Beşiktaş",
+   "turkish": true
   },
   {
    "id": "se-498641",
@@ -215,24 +247,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497173",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-14T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Gaziantep FK",
-   "away": "Beşiktaş",
-   "turkish": true
-  },
-  {
    "id": "se-499100",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -248,6 +262,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Atalanta",
    "away": "Genoa"
+  },
+  {
+   "id": "se-501903",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-14T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "1'inci Tur"
   },
   {
    "id": "se-500522",

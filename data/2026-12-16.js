@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T07:44:58+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T12:28:30+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-14T07:44:58+03:00",
+ "generatedAt": "2026-12-14T12:28:30+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -105,6 +105,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Körfez Basket",
    "away": "Valmiera Glass"
+  },
+  {
+   "id": "se-499671",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-16T20:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Cluj Napoca",
+   "away": "BC Siauliai"
   },
   {
    "id": "se-500667",
@@ -219,22 +235,6 @@ GM_REGISTER_DAY({
    "away": "MZT Skopje"
   },
   {
-   "id": "se-499671",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-16T20:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Cluj Napoca",
-   "away": "BC Siauliai"
-  },
-  {
    "id": "se-497509",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -250,38 +250,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Beşiktaş Fuzul",
    "away": "Olimpia Milano"
-  },
-  {
-   "id": "se-501407",
-   "sport": "futbol",
-   "competition": "Suudi Arabistan Pro Lig",
-   "competitionId": "suudi-arabistan-pro-lig",
-   "kickoff": "2026-12-16T20:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Al Fayha",
-   "away": "Al Nassr"
-  },
-  {
-   "id": "se-500669",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-16T20:30:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "BC Trepca",
-   "away": "Batumi"
   },
   {
    "id": "se-499672",
@@ -300,6 +268,22 @@ GM_REGISTER_DAY({
    "away": "Riga Zelli"
   },
   {
+   "id": "se-501407",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-16T20:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Fayha",
+   "away": "Al Nassr"
+  },
+  {
    "id": "se-500668",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -314,6 +298,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Iraklis Saloniki",
    "away": "Tartu Ulikool"
+  },
+  {
+   "id": "se-500669",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-16T20:30:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "BC Trepca",
+   "away": "Batumi"
   },
   {
    "id": "se-499673",
@@ -512,19 +512,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-501410",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "id": "se-500674",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
    "kickoff": "2026-12-16T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "FIBA TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 4"
+   "home": "Trier",
+   "away": "Opava"
   },
   {
    "id": "se-500673",
@@ -575,20 +576,19 @@ GM_REGISTER_DAY({
    "away": "SP Burgos"
   },
   {
-   "id": "se-500674",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
+   "id": "se-501410",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
    "kickoff": "2026-12-16T22:00:00+03:00",
    "broadcasters": [
-    "FIBA TV"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Trier",
-   "away": "Opava"
+   "title": "Yayın 4"
   },
   {
    "id": "se-497510",
