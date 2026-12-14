@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T03:23:25+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-14",
- "generatedAt": "2026-12-13T21:57:09+03:00",
+ "generatedAt": "2026-12-14T03:23:25+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -205,9 +205,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Vanspor",
    "away": "Esenler Erokspor",
@@ -222,9 +223,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Gaziantep FK",
    "away": "Beşiktaş",
@@ -304,9 +306,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Hull City",
    "away": "Tottenham"
@@ -337,9 +340,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Benfica",
    "away": "Braga"

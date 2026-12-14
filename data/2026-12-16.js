@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T03:23:25+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-13T21:57:09+03:00",
+ "generatedAt": "2026-12-14T03:23:25+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -81,7 +81,7 @@ GM_REGISTER_DAY({
    "competitionId": "eurocup",
    "kickoff": "2026-12-16T19:30:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TRT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -248,7 +248,7 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Beşiktaş",
+   "home": "Beşiktaş Fuzul",
    "away": "Olimpia Milano"
   },
   {
@@ -608,23 +608,6 @@ GM_REGISTER_DAY({
    "away": "Kizilyildiz"
   },
   {
-   "id": "se-497511",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-16T22:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Baskonia",
-   "away": "Barcelona"
-  },
-  {
    "id": "se-499679",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -655,6 +638,39 @@ GM_REGISTER_DAY({
    ],
    "home": "Crystal Palace",
    "away": "Sunderland"
+  },
+  {
+   "id": "se-497511",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-16T22:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Baskonia",
+   "away": "Barcelona"
+  },
+  {
+   "id": "se-501859",
+   "sport": "futbol",
+   "competition": "İtalya Kupasi",
+   "competitionId": "italya-kupasi",
+   "kickoff": "2026-12-16T23:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Napoli",
+   "away": "Fiorentina"
   },
   {
    "id": "se-501413",

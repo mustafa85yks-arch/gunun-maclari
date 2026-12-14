@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-13T21:57:09+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-14T03:23:25+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-15",
- "generatedAt": "2026-12-13T21:57:09+03:00",
+ "generatedAt": "2026-12-14T03:23:25+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -462,22 +462,6 @@ GM_REGISTER_DAY({
    "away": "Aris"
   },
   {
-   "id": "se-499668",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-15T22:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Rostock",
-   "away": "Le Mans Basket"
-  },
-  {
    "id": "se-501633",
    "sport": "espor",
    "competition": "TEFL Türkiye Espor Futbol Ligi",
@@ -564,22 +548,6 @@ GM_REGISTER_DAY({
    "title": "Yayın 2"
   },
   {
-   "id": "se-500657",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-15T22:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Nancy",
-   "away": "King Szczecin"
-  },
-  {
    "id": "se-500656",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -594,6 +562,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Elan Chalon",
    "away": "Bashkimi"
+  },
+  {
+   "id": "se-499668",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-15T22:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rostock",
+   "away": "Le Mans Basket"
   },
   {
    "id": "se-499667",
@@ -618,7 +602,7 @@ GM_REGISTER_DAY({
    "competitionId": "fiba-sampiyonlar-ligi",
    "kickoff": "2026-12-15T22:00:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -628,36 +612,20 @@ GM_REGISTER_DAY({
    "away": "Galatasaray MCT Technic"
   },
   {
-   "id": "se-497504",
+   "id": "se-500657",
    "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-15T22:30:00+03:00",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-15T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "FIBA TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Valencia Basket",
-   "away": "Dubai Basket"
-  },
-  {
-   "id": "se-497505",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-15T22:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Virtus Bologna",
-   "away": "Asvel Villeurbanne"
+   "home": "Nancy",
+   "away": "King Szczecin"
   },
   {
    "id": "se-499669",
@@ -690,6 +658,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Oostende",
    "away": "Zielona Gora"
+  },
+  {
+   "id": "se-497505",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-15T22:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Virtus Bologna",
+   "away": "Asvel Villeurbanne"
+  },
+  {
+   "id": "se-497504",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-15T22:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Valencia Basket",
+   "away": "Dubai Basket"
   },
   {
    "id": "se-497506",
@@ -755,6 +755,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Real Zaragoza",
    "away": "Barcelona"
+  },
+  {
+   "id": "se-501858",
+   "sport": "futbol",
+   "competition": "İtalya Kupasi",
+   "competitionId": "italya-kupasi",
+   "kickoff": "2026-12-15T23:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bologna",
+   "away": "Palermo"
   }
  ]
 });
