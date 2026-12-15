@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T08:57:58+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T14:06:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-15",
- "generatedAt": "2026-12-15T08:57:58+03:00",
+ "generatedAt": "2026-12-15T14:06:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -273,7 +273,71 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 1"
+   "home": "J.Hood",
+   "away": "D.Larrson"
+  },
+  {
+   "id": "se-501996",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-15T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 1"
+  },
+  {
+   "id": "se-502004",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T16:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Gurney",
+   "away": "A.Borbely"
+  },
+  {
+   "id": "se-502005",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.Soutar",
+   "away": "A.Merkx"
+  },
+  {
+   "id": "se-502006",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T17:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Searle",
+   "away": "T.Sykes"
   },
   {
    "id": "se-501398",
@@ -563,7 +627,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 2"
+   "home": "C.Reyes",
+   "away": "A.Self"
   },
   {
    "id": "se-501630",
@@ -635,6 +700,21 @@ GM_REGISTER_DAY({
    "home": "Gençlerbirliği",
    "away": "Beşiktaş",
    "turkish": true
+  },
+  {
+   "id": "se-501997",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-15T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "1'inci Tur"
   },
   {
    "id": "se-497503",
@@ -753,6 +833,22 @@ GM_REGISTER_DAY({
    "away": "Bayern Münih"
   },
   {
+   "id": "se-502007",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Hurrell",
+   "away": "C.Manby"
+  },
+  {
    "id": "se-501403",
    "sport": "futbol",
    "competition": "İngiltere Lig Kupasi Çeyrek Final",
@@ -799,6 +895,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Bologna",
    "away": "Palermo"
+  },
+  {
+   "id": "se-502008",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-15T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Clayton",
+   "away": "J.Hunt"
   }
  ]
 });

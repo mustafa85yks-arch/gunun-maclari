@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T08:57:58+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T14:06:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T08:57:58+03:00",
+ "generatedAt": "2026-12-15T14:06:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-502009",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-16T00:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Heta",
+   "away": "A.Ostlund"
+  },
   {
    "id": "se-494959",
    "sport": "basketbol",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T08:58:05+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T14:06:10+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-15T08:58:05+03:00",
+ "generatedAt": "2026-12-15T14:06:10+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -442,9 +442,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 5"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Körfez Basket",
    "away": "Bursaspor",
@@ -731,6 +732,22 @@ GM_REGISTER_DAY({
    "away": "Ankaragücü"
   },
   {
+   "id": "se-499408",
+   "sport": "hentbol",
+   "competition": "Hentbol Erkekler Süper Ligi",
+   "competitionId": "hentbol-erkekler-super-ligi",
+   "kickoff": "2026-12-19T16:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "Güneysuspor"
+  },
+  {
    "id": "se-500706",
    "sport": "futbol",
    "competition": "İspanya La Liga",
@@ -756,11 +773,12 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-19T16:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Kayserispor",
    "away": "Boluspor",
@@ -773,7 +791,7 @@ GM_REGISTER_DAY({
    "competitionId": "1-lig",
    "kickoff": "2026-12-19T16:00:00+03:00",
    "broadcasters": [
-    "tabii Spor 6",
+    "TRT Türk",
     "beIN CONNECT"
    ],
    "verification": "tek_kaynak",
@@ -1045,22 +1063,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Harem Spor",
    "away": "OGM Orman"
-  },
-  {
-   "id": "se-499408",
-   "sport": "hentbol",
-   "competition": "Hentbol Erkekler Süper Ligi",
-   "competitionId": "hentbol-erkekler-super-ligi",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Göztepe",
-   "away": "Güneysuspor"
   },
   {
    "id": "se-501431",
