@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:29:21+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:58+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-16T12:29:21+03:00",
+ "generatedAt": "2026-12-16T12:57:58+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -1156,6 +1156,23 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-497384",
+   "sport": "voleybol",
+   "competition": "TVF Efeler Ligi",
+   "competitionId": "efeler-ligi",
+   "kickoff": "2026-12-19T18:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "TFL Altekma",
+   "away": "İstanbul Gençlik",
+   "turkish": true
+  },
+  {
    "id": "se-499143",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -1334,23 +1351,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Fenerbahçe Medicana",
    "away": "Sultanbeyli Bld.",
-   "turkish": true
-  },
-  {
-   "id": "se-497384",
-   "sport": "voleybol",
-   "competition": "TVF Efeler Ligi",
-   "competitionId": "efeler-ligi",
-   "kickoff": "2026-12-19T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "TFL Altekma",
-   "away": "İstanbul Gençlik",
    "turkish": true
   },
   {

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:29:14+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:49+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T12:29:14+03:00",
+ "generatedAt": "2026-12-16T12:57:49+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -81,7 +81,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 3"
+   "home": "S.Bialecki",
+   "away": "C.Perez"
   },
   {
    "id": "se-502066",
@@ -97,6 +98,54 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Tur 2"
+  },
+  {
+   "id": "se-502077",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-16T16:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Owen",
+   "away": "D.Cameron"
+  },
+  {
+   "id": "se-502078",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-16T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "K.Doets",
+   "away": "D.Herberg"
+  },
+  {
+   "id": "se-502079",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-16T17:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Rock",
+   "away": "A.Gawlas"
   },
   {
    "id": "se-500659",
@@ -562,7 +611,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 4"
+   "home": "K.Sedlacek",
+   "away": "D.Munyua"
   },
   {
    "id": "se-501634",
@@ -716,6 +766,22 @@ GM_REGISTER_DAY({
    "away": "Sunderland"
   },
   {
+   "id": "se-502080",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-16T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.vBarneveld",
+   "away": "G.Hayter"
+  },
+  {
    "id": "se-500675",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -778,6 +844,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Napoli",
    "away": "Fiorentina"
+  },
+  {
+   "id": "se-502081",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-16T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Humphries",
+   "away": "O.Bates"
   }
  ]
 });

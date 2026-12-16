@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:29:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:51+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T12:29:15+03:00",
+ "generatedAt": "2026-12-16T12:57:51+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,20 +18,20 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-494962",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-17T03:00:00+03:00",
+   "id": "se-502082",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-17T00:15:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Charlotte Hornets",
-   "away": "LA Clippers"
+   "home": "N.Springer",
+   "away": "T.Bissel"
   },
   {
    "id": "se-494961",
@@ -99,6 +99,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Detroit Pistons",
    "away": "Phoenix Suns"
+  },
+  {
+   "id": "se-494962",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-17T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Charlotte Hornets",
+   "away": "LA Clippers"
   },
   {
    "id": "se-494964",
