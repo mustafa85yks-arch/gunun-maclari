@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T19:14:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T03:09:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-15T19:14:26+03:00",
+ "generatedAt": "2026-12-16T03:09:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -101,21 +101,6 @@ GM_REGISTER_DAY({
    "away": "R.Yunus"
   },
   {
-   "id": "se-501104",
-   "sport": "futbol",
-   "competition": "TFF Elit U19 Ligi",
-   "competitionId": "tff-elit-u19-ligi",
-   "kickoff": "2026-12-18T15:00:00+03:00",
-   "broadcasters": [],
-   "verification": "yayin_yok",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kasımpaşa",
-   "away": "Fenerbahçe",
-   "turkish": true
-  },
-  {
    "id": "se-501467",
    "sport": "dövüş sporları",
    "competition": "One Championship Dövüş Serisi",
@@ -130,6 +115,21 @@ GM_REGISTER_DAY({
    ],
    "home": "S.Looksaikongdin",
    "away": "Z.Chongyang"
+  },
+  {
+   "id": "se-501104",
+   "sport": "futbol",
+   "competition": "TFF Elit U19 Ligi",
+   "competitionId": "tff-elit-u19-ligi",
+   "kickoff": "2026-12-18T15:00:00+03:00",
+   "broadcasters": [],
+   "verification": "yayin_yok",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kasımpaşa",
+   "away": "Fenerbahçe",
+   "turkish": true
   },
   {
    "id": "se-501423",
@@ -240,9 +240,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Amedspor",
    "away": "Göztepe",

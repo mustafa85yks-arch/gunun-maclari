@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T19:14:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T03:09:32+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-15T19:14:23+03:00",
+ "generatedAt": "2026-12-16T03:09:32+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-494962",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-17T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Charlotte Hornets",
+   "away": "LA Clippers"
+  },
   {
    "id": "se-494961",
    "sport": "basketbol",
@@ -43,8 +59,7 @@ GM_REGISTER_DAY({
    "competitionId": "ncaa",
    "kickoff": "2026-12-17T03:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -84,22 +99,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Detroit Pistons",
    "away": "Phoenix Suns"
-  },
-  {
-   "id": "se-494962",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-17T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Charlotte Hornets",
-   "away": "LA Clippers"
   },
   {
    "id": "se-494964",
@@ -347,19 +346,22 @@ GM_REGISTER_DAY({
    "away": "Volei Renata"
   },
   {
-   "id": "se-501421",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "id": "se-497512",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
    "kickoff": "2026-12-17T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
-   "title": "Yayın 6"
+   "home": "Fenerbahçe Tarfin",
+   "away": "Maccabi Fox"
   },
   {
    "id": "se-497514",
@@ -378,22 +380,19 @@ GM_REGISTER_DAY({
    "away": "Dubai Basket"
   },
   {
-   "id": "se-497512",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-501421",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
    "kickoff": "2026-12-17T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "ssport.tv"
+    "sporekrani.com"
    ],
-   "home": "Fenerbahçe Tarfin",
-   "away": "Maccabi Fox"
+   "title": "Yayın 6"
   },
   {
    "id": "se-500005",

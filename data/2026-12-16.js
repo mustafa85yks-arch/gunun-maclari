@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T19:14:22+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T03:09:31+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T19:14:22+03:00",
+ "generatedAt": "2026-12-16T03:09:31+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -98,6 +98,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Esenler Erokspor",
    "away": "Kolossos Rhodes"
+  },
+  {
+   "id": "se-501407",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-16T19:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Fayha",
+   "away": "Al Nassr"
   },
   {
    "id": "se-499670",
@@ -324,22 +340,6 @@ GM_REGISTER_DAY({
    ],
    "home": "BC Trepca",
    "away": "Batumi"
-  },
-  {
-   "id": "se-501407",
-   "sport": "futbol",
-   "competition": "Suudi Arabistan Pro Lig",
-   "competitionId": "suudi-arabistan-pro-lig",
-   "kickoff": "2026-12-16T20:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Al Fayha",
-   "away": "Al Nassr"
   },
   {
    "id": "se-499673",

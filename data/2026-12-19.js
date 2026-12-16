@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-15T19:14:28+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T03:09:37+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-15T19:14:28+03:00",
+ "generatedAt": "2026-12-16T03:09:37+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -469,6 +469,108 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502010",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-19T13:00:00+03:00",
+   "broadcasters": [
+    "Yaay"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Muşspor",
+   "away": "Şanlıurfaspor",
+   "turkish": true
+  },
+  {
+   "id": "se-502011",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-19T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Aksaray Bld.",
+   "away": "Menemenspor",
+   "turkish": true
+  },
+  {
+   "id": "se-502012",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-19T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "24 Erzincanspor",
+   "away": "1461 Trabzon",
+   "turkish": true
+  },
+  {
+   "id": "se-502013",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-12-19T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fatsa Bld.",
+   "away": "Kartal Bulvar Kartalimen",
+   "turkish": true
+  },
+  {
+   "id": "se-502014",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-12-19T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 3"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Küçükçekmece Sinop",
+   "away": "Orduspor",
+   "turkish": true
+  },
+  {
+   "id": "se-502015",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-12-19T13:00:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bitlis 1916 FK",
+   "away": "Ağrı 1970",
+   "turkish": true
+  },
+  {
    "id": "se-497176",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -477,9 +579,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Konyaspor",
    "away": "Eyüpspor",
@@ -617,6 +720,23 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502016",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-19T15:00:00+03:00",
+   "broadcasters": [
+    "Yaay"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gebzespor",
+   "away": "Çorluspor 1947",
+   "turkish": true
+  },
+  {
    "id": "se-493837",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -665,6 +785,40 @@ GM_REGISTER_DAY({
    "title": "Yayın 9"
   },
   {
+   "id": "se-502017",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-19T15:30:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Somaspor",
+   "away": "Kastamonuspor",
+   "turkish": true
+  },
+  {
+   "id": "se-502018",
+   "sport": "futbol",
+   "competition": "TFF 3. Lig",
+   "competitionId": "tff-3-lig",
+   "kickoff": "2026-12-19T15:30:00+03:00",
+   "broadcasters": [
+    "Tivibu Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Denizli İdmanyurdu Güreller",
+   "away": "Etimesgut Bld.",
+   "turkish": true
+  },
+  {
    "id": "se-497177",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -673,9 +827,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "İstanbul Başakşehir",
    "away": "Erzurumspor",
@@ -1155,9 +1310,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Galatasaray",
    "away": "Alanyaspor",
