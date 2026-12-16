@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T18:14:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T22:14:18+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T18:14:30+03:00",
+ "generatedAt": "2026-12-16T22:14:18+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -288,10 +288,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Mardin 1969",
    "away": "Sarıyer",
