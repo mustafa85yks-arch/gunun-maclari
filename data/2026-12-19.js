@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T22:14:28+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T00:59:38+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-16T22:14:28+03:00",
+ "generatedAt": "2026-12-17T00:59:38+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -762,11 +762,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-19T15:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Brentford",
    "away": "Newcastle"
@@ -984,7 +985,7 @@ GM_REGISTER_DAY({
    "competitionId": "basketbol-1-ligi",
    "kickoff": "2026-12-19T16:30:00+03:00",
    "broadcasters": [
-    "HT Spor"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1050,6 +1051,7 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-yari-final",
    "kickoff": "2026-12-19T17:00:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1182,7 +1184,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-19T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1198,11 +1200,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-19T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Leeds United",
    "away": "Fulham"
@@ -1214,11 +1217,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-19T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Manchester City",
    "away": "Hull City"
@@ -1474,6 +1478,23 @@ GM_REGISTER_DAY({
    "away": "Iowa"
   },
   {
+   "id": "se-502089",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-19T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Lannion",
+   "away": "Le Mans"
+  },
+  {
    "id": "se-499033",
    "sport": "futbol",
    "competition": "Almanya Bundesliga",
@@ -1496,11 +1517,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-19T20:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Liverpool",
    "away": "Tottenham"
@@ -1530,6 +1552,7 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-yari-final",
    "kickoff": "2026-12-19T20:30:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1606,6 +1629,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Barcelona",
    "away": "Real Sociedad"
+  },
+  {
+   "id": "se-502090",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-19T23:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Milizac",
+   "away": "PSG"
   },
   {
    "id": "se-501438",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T22:14:18+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T00:59:25+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T22:14:18+03:00",
+ "generatedAt": "2026-12-17T00:59:25+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -87,7 +87,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494963",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-17T03:00:00+03:00",
    "broadcasters": [
@@ -167,7 +167,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494968",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-17T04:00:00+03:00",
    "broadcasters": [
@@ -288,9 +288,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Mardin 1969",
    "away": "Sarıyer",
@@ -445,6 +446,22 @@ GM_REGISTER_DAY({
    "away": "Valencia Basket"
   },
   {
+   "id": "se-499614",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi",
+   "competitionId": "uefa-avrupa-konferans-ligi",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Lugano",
+   "away": "St.Truiden"
+  },
+  {
    "id": "se-501970",
    "sport": "futbol",
    "competition": "İspanya Kral Kupasi Copa Del Rey",
@@ -477,6 +494,198 @@ GM_REGISTER_DAY({
    "away": "Everton"
   },
   {
+   "id": "se-499621",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Uni. Craiova",
+   "away": "Kopenhag"
+  },
+  {
+   "id": "se-499620",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Twente",
+   "away": "Kairat Almaty"
+  },
+  {
+   "id": "se-499619",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Panathinaikos",
+   "away": "Brighton"
+  },
+  {
+   "id": "se-499618",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Pafos",
+   "away": "Hearts"
+  },
+  {
+   "id": "se-499617",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nordsjaelland",
+   "away": "KuPS"
+  },
+  {
+   "id": "se-499616",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Monaco",
+   "away": "Lincoln City"
+  },
+  {
+   "id": "se-499615",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Midtjylland",
+   "away": "Hajduk Split"
+  },
+  {
+   "id": "se-499613",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kauno Zalgiris",
+   "away": "Freiburg"
+  },
+  {
+   "id": "se-499612",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Jablonec",
+   "away": "Iberia 1999"
+  },
+  {
+   "id": "se-499611",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Inter Escaldes",
+   "away": "Aarhus"
+  },
+  {
+   "id": "se-499610",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "KAA Gent",
+   "away": "Brann"
+  },
+  {
+   "id": "se-499609",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "CSKA Sofya",
+   "away": "Thun"
+  },
+  {
    "id": "se-499608",
    "sport": "futbol",
    "competition": "UEFA Avrupa Konferans Ligi",
@@ -491,6 +700,70 @@ GM_REGISTER_DAY({
    ],
    "home": "Kizilyildiz",
    "away": "Trabzonspor"
+  },
+  {
+   "id": "se-499607",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi",
+   "competitionId": "uefa-avrupa-konferans-ligi",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Braga",
+   "away": "Egnatia"
+  },
+  {
+   "id": "se-499606",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Borac Banja Luka",
+   "away": "Riga"
+  },
+  {
+   "id": "se-499605",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Atalanta",
+   "away": "Mjallby"
+  },
+  {
+   "id": "se-499604",
+   "sport": "futbol",
+   "competition": "UEFA Avrupa Konferans Ligi Konferans Yayın",
+   "competitionId": "uefa-avrupa-konferans-ligi-konferans-yayin",
+   "kickoff": "2026-12-17T23:00:00+03:00",
+   "broadcasters": [
+    "tabii Spor 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ajax",
+   "away": "Getafe"
   }
  ]
 });

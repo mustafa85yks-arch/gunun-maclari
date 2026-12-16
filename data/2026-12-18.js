@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T22:14:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T00:59:31+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-16T22:14:23+03:00",
+ "generatedAt": "2026-12-17T00:59:31+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,22 +18,6 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-494974",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-18T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Indiana Pacers",
-   "away": "Portland TB"
-  },
-  {
    "id": "se-494975",
    "sport": "basketbol",
    "competition": "NBA",
@@ -48,6 +32,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Philadelphia 76ers",
    "away": "Dallas Mavericks"
+  },
+  {
+   "id": "se-494974",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-18T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Indiana Pacers",
+   "away": "Portland TB"
   },
   {
    "id": "se-494976",
@@ -271,6 +271,23 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502086",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-18T20:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Nice",
+   "away": "Toulouse"
+  },
+  {
    "id": "se-499102",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -434,6 +451,40 @@ GM_REGISTER_DAY({
    ],
    "home": "Lecce",
    "away": "Inter"
+  },
+  {
+   "id": "se-502087",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-18T22:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Oberlauterbach",
+   "away": "Strasbourg"
+  },
+  {
+   "id": "se-502088",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-18T22:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 3"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Stade Bordelais",
+   "away": "Lorient"
   },
   {
    "id": "se-501427",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T22:14:31+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T00:59:44+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-21",
- "generatedAt": "2026-12-16T22:14:31+03:00",
+ "generatedAt": "2026-12-17T00:59:44+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -281,6 +281,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502098",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-21T21:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rio Ave",
+   "away": "Benfica"
+  },
+  {
    "id": "se-501455",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -302,7 +318,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-21T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -327,6 +343,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Athletic Bilbao",
    "away": "Real Betis"
+  },
+  {
+   "id": "se-502099",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-21T23:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Famalicao",
+   "away": "Porto"
   }
  ]
 });

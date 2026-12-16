@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T22:14:31+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T00:59:44+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-16T22:14:31+03:00",
+ "generatedAt": "2026-12-17T00:59:44+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -689,6 +689,86 @@ GM_REGISTER_DAY({
    "title": "3'üncülük"
   },
   {
+   "id": "se-502091",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T16:45:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Lyon",
+   "away": "Nancy"
+  },
+  {
+   "id": "se-502092",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T16:45:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Paris FC",
+   "away": "Sochaux"
+  },
+  {
+   "id": "se-502093",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T16:45:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sable",
+   "away": "Rennes"
+  },
+  {
+   "id": "se-502094",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T16:45:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "US Castanet",
+   "away": "Marsilya"
+  },
+  {
+   "id": "se-502095",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T16:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Valenciennes",
+   "away": "Lille"
+  },
+  {
    "id": "se-499108",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -729,11 +809,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-20T17:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Brighton",
    "away": "Ipswich Town"
@@ -745,11 +826,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-20T17:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Nottingham Forest",
    "away": "Everton"
@@ -761,7 +843,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-20T17:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1060,14 +1142,32 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-20T19:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Arsenal",
    "away": "Manchester Utd"
+  },
+  {
+   "id": "se-502096",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T19:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Riviera",
+   "away": "Monaco"
   },
   {
    "id": "se-499110",
@@ -1395,6 +1495,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Castellon",
    "away": "Granada"
+  },
+  {
+   "id": "se-502097",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-20T23:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Lens",
+   "away": "Reipertswiller"
   },
   {
    "id": "se-494994",
