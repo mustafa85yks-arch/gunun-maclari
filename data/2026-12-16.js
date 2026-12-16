@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:49+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T18:14:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T12:57:49+03:00",
+ "generatedAt": "2026-12-16T18:14:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -178,6 +178,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Al Fayha",
    "away": "Al Nassr"
+  },
+  {
+   "id": "se-502083",
+   "sport": "futbol",
+   "competition": "FIFA Intercontinental Cup",
+   "competitionId": "fifa-intercontinental-cup",
+   "kickoff": "2026-12-16T19:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "PSG",
+   "away": "Mamelodi Sundowns"
   },
   {
    "id": "se-499670",

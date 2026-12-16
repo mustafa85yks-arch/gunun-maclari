@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:51+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T18:14:30+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-16T12:57:51+03:00",
+ "generatedAt": "2026-12-16T18:14:30+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -87,7 +87,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494963",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  NBAmaçları",
    "competitionId": "nba",
    "kickoff": "2026-12-17T03:00:00+03:00",
    "broadcasters": [
@@ -167,7 +167,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494968",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  NBAmaçları",
    "competitionId": "nba",
    "kickoff": "2026-12-17T04:00:00+03:00",
    "broadcasters": [
@@ -286,14 +286,15 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-17T17:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN SPORTS MAX 1"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Mardin 1969",
-   "away": "Bandırmaspor",
+   "away": "Sarıyer",
    "turkish": true
   },
   {

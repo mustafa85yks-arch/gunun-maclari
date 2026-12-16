@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:58+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T18:14:41+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-16T12:57:58+03:00",
+ "generatedAt": "2026-12-16T18:14:41+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -440,7 +440,8 @@ GM_REGISTER_DAY({
    "competitionId": "bsl",
    "kickoff": "2026-12-19T13:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
    "verification": "dogrulandi",
    "sources": [
@@ -596,11 +597,12 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-19T13:30:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Batman Petrol",
    "away": "Antalyaspor",
@@ -947,11 +949,12 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-19T16:00:00+03:00",
    "broadcasters": [
     "TRT Türk",
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Esenler Erokspor",
    "away": "Bandırmaspor",
@@ -1425,11 +1428,12 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-19T19:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Fatih Karagümrük",
    "away": "Bodrumspor",
@@ -1551,6 +1555,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 10"
+  },
+  {
+   "id": "se-502084",
+   "sport": "tenis",
+   "competition": "Stan Wawrinka",
+   "competitionId": "stan-wawrinka",
+   "kickoff": "2026-12-19T22:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Stan Wawrinka Farewell"
   },
   {
    "id": "se-499106",

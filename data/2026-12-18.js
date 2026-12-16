@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:57:54+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T18:14:35+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-16T12:57:54+03:00",
+ "generatedAt": "2026-12-16T18:14:35+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -185,11 +185,13 @@ GM_REGISTER_DAY({
    "competitionId": "bsl",
    "kickoff": "2026-12-18T19:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Trabzonspor",
    "away": "Galatasaray MCT Technic",
@@ -258,7 +260,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-18T20:00:00+03:00",
    "broadcasters": [
     "TRT Spor",
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -381,7 +383,7 @@ GM_REGISTER_DAY({
     "ssport.tv"
    ],
    "home": "Kizilyildiz",
-   "away": "Beşiktaş"
+   "away": "Beşiktaş Fuzul"
   },
   {
    "id": "se-499028",
