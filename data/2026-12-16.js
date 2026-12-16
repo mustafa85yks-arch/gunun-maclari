@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T09:52:29+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-16T12:29:14+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T09:52:29+03:00",
+ "generatedAt": "2026-12-16T12:29:14+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -82,6 +82,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 3"
+  },
+  {
+   "id": "se-502066",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-16T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Tur 2"
   },
   {
    "id": "se-500659",
@@ -616,6 +631,21 @@ GM_REGISTER_DAY({
    "home": "Fenerbahçe",
    "away": "Sivasspor",
    "turkish": true
+  },
+  {
+   "id": "se-502067",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-16T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "2'nci Tur"
   },
   {
    "id": "se-497510",
