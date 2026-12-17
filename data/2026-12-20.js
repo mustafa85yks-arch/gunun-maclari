@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T13:53:01+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T18:32:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-17T13:53:01+03:00",
+ "generatedAt": "2026-12-17T18:32:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -420,6 +420,22 @@ GM_REGISTER_DAY({
    "away": "Celtic"
   },
   {
+   "id": "se-502181",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-20T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İlkler Şehri Uşak",
+   "away": "Halkbank"
+  },
+  {
    "id": "se-493840",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -518,6 +534,22 @@ GM_REGISTER_DAY({
    "home": "Karşıyaka",
    "away": "Akşehirspor",
    "turkish": true
+  },
+  {
+   "id": "se-502182",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-20T15:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karatay Bld.",
+   "away": "Antalya Gençlik PB"
   },
   {
    "id": "se-497180",
@@ -656,6 +688,22 @@ GM_REGISTER_DAY({
    "home": "Iğdir FK",
    "away": "Vanspor",
    "turkish": true
+  },
+  {
+   "id": "se-502183",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-20T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kerasusspor",
+   "away": "Konya Gelişim"
   },
   {
    "id": "se-499477",

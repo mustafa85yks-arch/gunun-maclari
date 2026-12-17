@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T13:53:01+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T18:32:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-23",
- "generatedAt": "2026-12-17T13:53:01+03:00",
+ "generatedAt": "2026-12-17T18:32:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -48,7 +48,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-23T06:30:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -74,6 +76,21 @@ GM_REGISTER_DAY({
    "away": "Şanlıurfa BB"
   },
   {
+   "id": "se-502157",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-23T15:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 17"
+  },
+  {
    "id": "se-500319",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -91,22 +108,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500684",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-23T18:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Landau Lions",
-   "away": "Benfica"
-  },
-  {
    "id": "se-500685",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -121,6 +122,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Neftchi IK",
    "away": "Lokomotiv Plovdiv"
+  },
+  {
+   "id": "se-500684",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-23T18:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Landau Lions",
+   "away": "Benfica"
   },
   {
    "id": "se-497527",
@@ -188,6 +205,21 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom"
   },
   {
+   "id": "se-502158",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Süper Kupasi",
+   "competitionId": "suudi-arabistan-super-kupasi",
+   "kickoff": "2026-12-23T20:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final"
+  },
+  {
    "id": "se-501115",
    "sport": "basketbol",
    "competition": "FIBA Şampiyonlar Ligi",
@@ -218,7 +250,7 @@ GM_REGISTER_DAY({
    "away": "Fribourg Olympic"
   },
   {
-   "id": "se-500688",
+   "id": "se-500687",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -230,8 +262,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Opava",
-   "away": "Promitheas"
+   "home": "CSM Oradea",
+   "away": "Mykonos"
   },
   {
    "id": "se-500686",
@@ -282,7 +314,7 @@ GM_REGISTER_DAY({
    "away": "Hapoel Jerusalem"
   },
   {
-   "id": "se-500687",
+   "id": "se-500688",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -294,8 +326,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "CSM Oradea",
-   "away": "Mykonos"
+   "home": "Opava",
+   "away": "Promitheas"
   },
   {
    "id": "se-500690",
@@ -433,7 +465,7 @@ GM_REGISTER_DAY({
    "kickoff": "2026-12-23T21:00:00+03:00",
    "broadcasters": [
     "S Sport Plus",
-    "S Sport"
+    "S Sport 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -457,6 +489,21 @@ GM_REGISTER_DAY({
    ],
    "home": "BC Prievidza",
    "away": "Geneva Lions"
+  },
+  {
+   "id": "se-502159",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-23T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 18"
   },
   {
    "id": "se-500698",
@@ -513,8 +560,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-23T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -547,8 +593,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-23T22:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [

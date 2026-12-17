@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T13:52:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T18:32:07+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-17",
- "generatedAt": "2026-12-17T13:52:43+03:00",
+ "generatedAt": "2026-12-17T18:32:07+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -279,6 +279,22 @@ GM_REGISTER_DAY({
    "title": "Erkekler İniş Gün 1"
   },
   {
+   "id": "se-502170",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-17T14:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Tractor Sazi",
+   "away": "Nassaji Mazandaran FC"
+  },
+  {
    "id": "se-502137",
    "sport": "snowboard",
    "competition": "Snowboard Dünya Kupasi",
@@ -358,6 +374,38 @@ GM_REGISTER_DAY({
    "away": "D.Labanauskas"
   },
   {
+   "id": "se-502171",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-17T16:15:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Shams Azar",
+   "away": "Mes Shahr Babak"
+  },
+  {
+   "id": "se-502172",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-17T16:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sepahan Isfahan",
+   "away": "Aluminium Arak"
+  },
+  {
    "id": "se-489834",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -391,6 +439,22 @@ GM_REGISTER_DAY({
    ],
    "home": "D.Van Dujvenbode",
    "away": "R.Van Staden"
+  },
+  {
+   "id": "se-502149",
+   "sport": "futsal",
+   "competition": "Futsal Hazirlik Maç",
+   "competitionId": "futsal-hazirlik-mac",
+   "kickoff": "2026-12-17T17:00:00+03:00",
+   "broadcasters": [
+    "TFF Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "Yunanistan"
   },
   {
    "id": "se-502145",

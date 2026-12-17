@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T13:53:01+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T18:32:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-24",
- "generatedAt": "2026-12-17T13:53:01+03:00",
+ "generatedAt": "2026-12-17T18:32:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -248,6 +248,22 @@ GM_REGISTER_DAY({
    ],
    "home": "LA Clippers",
    "away": "GS Warriors"
+  },
+  {
+   "id": "se-502160",
+   "sport": "boks",
+   "competition": "MVP Boxing",
+   "competitionId": "mvp-boxing",
+   "kickoff": "2026-12-24T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Paul",
+   "away": "C.Doumbe"
   }
  ]
 });
