@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T18:32:29+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T21:47:33+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-17T18:32:29+03:00",
+ "generatedAt": "2026-12-17T21:47:33+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -712,7 +712,7 @@ GM_REGISTER_DAY({
    "competitionId": "basketbol-1-ligi",
    "kickoff": "2026-12-20T16:30:00+03:00",
    "broadcasters": [
-    "HT Spor"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -728,6 +728,7 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-3-unculuk",
    "kickoff": "2026-12-20T16:30:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1242,6 +1243,7 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-final",
    "kickoff": "2026-12-20T20:00:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",

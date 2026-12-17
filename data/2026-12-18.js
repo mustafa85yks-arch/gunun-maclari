@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T18:32:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T21:47:21+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-18",
- "generatedAt": "2026-12-17T18:32:15+03:00",
+ "generatedAt": "2026-12-17T21:47:21+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -117,22 +117,6 @@ GM_REGISTER_DAY({
    "away": "R.Yunus"
   },
   {
-   "id": "se-501467",
-   "sport": "dövüş sporları",
-   "competition": "One Championship Dövüş Serisi",
-   "competitionId": "one-championship-dovus-serisi",
-   "kickoff": "2026-12-18T15:00:00+03:00",
-   "broadcasters": [
-    "One Championship Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "S.Looksaikongdin",
-   "away": "Z.Chongyang"
-  },
-  {
    "id": "se-502173",
    "sport": "basketbol",
    "competition": "Basketbol 2. Ligi",
@@ -147,6 +131,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Egospor",
    "away": "Akhisar Bel"
+  },
+  {
+   "id": "se-501467",
+   "sport": "dövüş sporları",
+   "competition": "One Championship Dövüş Serisi",
+   "competitionId": "one-championship-dovus-serisi",
+   "kickoff": "2026-12-18T15:00:00+03:00",
+   "broadcasters": [
+    "One Championship Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "S.Looksaikongdin",
+   "away": "Z.Chongyang"
   },
   {
    "id": "se-501104",
@@ -249,37 +249,22 @@ GM_REGISTER_DAY({
    "away": "TVF Spor Lisesi"
   },
   {
-   "id": "se-502174",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-18T20:00:00+03:00",
-   "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Stal Ostrow Wielkopolski",
-   "away": "Astoria Bydgoszcz"
-  },
-  {
-   "id": "se-502086",
+   "id": "se-497174",
    "sport": "futbol",
-   "competition": "Fransa Kupasi",
-   "competitionId": "fransa-kupasi",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 4"
+    "beIN SPORTS 1"
    ],
    "verification": "dogrulandi",
    "sources": [
     "sporekrani.com",
     "beinsports.com.tr"
    ],
-   "home": "Nice",
-   "away": "Toulouse"
+   "home": "Kasımpaşa",
+   "away": "Fenerbahçe",
+   "turkish": true
   },
   {
    "id": "se-497175",
@@ -297,24 +282,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Amedspor",
    "away": "Göztepe",
-   "turkish": true
-  },
-  {
-   "id": "se-497174",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-18T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Kasımpaşa",
-   "away": "Fenerbahçe",
    "turkish": true
   },
   {
@@ -336,22 +303,37 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497516",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-18T20:30:00+03:00",
+   "id": "se-502086",
+   "sport": "futbol",
+   "competition": "Fransa Kupasi",
+   "competitionId": "fransa-kupasi",
+   "kickoff": "2026-12-18T20:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
+    "beIN SPORTS 4"
    ],
    "verification": "dogrulandi",
    "sources": [
     "sporekrani.com",
-    "ssport.tv"
+    "beinsports.com.tr"
    ],
-   "home": "Anadolu Efes",
-   "away": "Olimpia Milano"
+   "home": "Nice",
+   "away": "Toulouse"
+  },
+  {
+   "id": "se-502174",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-18T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Stal Ostrow Wielkopolski",
+   "away": "Astoria Bydgoszcz"
   },
   {
    "id": "se-499102",
@@ -368,6 +350,24 @@ GM_REGISTER_DAY({
    ],
    "home": "Frosinone",
    "away": "Lazio"
+  },
+  {
+   "id": "se-497516",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-18T20:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "Anadolu Efes",
+   "away": "Olimpia Milano"
   },
   {
    "id": "se-497517",
