@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T04:46:35+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T13:26:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-18T04:46:35+03:00",
+ "generatedAt": "2026-12-18T13:26:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -712,7 +712,7 @@ GM_REGISTER_DAY({
    "competitionId": "basketbol-1-ligi",
    "kickoff": "2026-12-20T16:30:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "HT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -728,7 +728,6 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-3-unculuk",
    "kickoff": "2026-12-20T16:30:00+03:00",
    "broadcasters": [
-    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1038,6 +1037,7 @@ GM_REGISTER_DAY({
    "competitionId": "italya-basketbol-ligi",
    "kickoff": "2026-12-20T18:00:00+03:00",
    "broadcasters": [
+    "İtalya Basketbol Ligi Youtube",
     "Euroleague TV"
    ],
    "verification": "tek_kaynak",
@@ -1424,6 +1424,7 @@ GM_REGISTER_DAY({
    "competitionId": "italya-basketbol-ligi",
    "kickoff": "2026-12-20T21:30:00+03:00",
    "broadcasters": [
+    "İtalya Basketbol Ligi Youtube",
     "Euroleague TV"
    ],
    "verification": "tek_kaynak",

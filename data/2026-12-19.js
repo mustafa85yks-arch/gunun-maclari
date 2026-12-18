@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T04:46:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T13:26:44+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-18T04:46:30+03:00",
+ "generatedAt": "2026-12-18T13:26:44+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-502258",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-19T00:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "W.O'Connor",
+   "away": "L.Wen"
+  },
   {
    "id": "se-486284",
    "sport": "basketbol",
@@ -1017,7 +1033,7 @@ GM_REGISTER_DAY({
    "competitionId": "basketbol-1-ligi",
    "kickoff": "2026-12-19T16:30:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "HT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1522,6 +1538,22 @@ GM_REGISTER_DAY({
    "home": "Fatih Karagümrük",
    "away": "Bodrumspor",
    "turkish": true
+  },
+  {
+   "id": "se-502221",
+   "sport": "basketbol",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
+   "kickoff": "2026-12-19T19:00:00+03:00",
+   "broadcasters": [
+    "İtalya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Basket Napoli",
+   "away": "Varese"
   },
   {
    "id": "se-499105",
