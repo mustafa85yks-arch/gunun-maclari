@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T18:31:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T21:33:15+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-18T18:31:44+03:00",
+ "generatedAt": "2026-12-18T21:33:15+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -293,10 +293,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Gençlerbirliği",
    "away": "Çorum FK",
@@ -560,10 +559,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Samsunspor",
    "away": "Gaziantep FK",
@@ -1090,10 +1088,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Beşiktaş",
    "away": "Ç.Rizespor",

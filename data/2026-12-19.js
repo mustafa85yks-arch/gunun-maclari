@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T18:31:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T21:33:08+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-18T18:31:38+03:00",
+ "generatedAt": "2026-12-18T21:33:08+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -36,7 +36,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-486284",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-19T03:00:00+03:00",
    "broadcasters": [
@@ -116,7 +116,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494982",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-19T03:30:00+03:00",
    "broadcasters": [
@@ -459,10 +459,9 @@ GM_REGISTER_DAY({
     "beIN SPORTS 5",
     "beIN SPORTS HABER"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Körfez Basket",
    "away": "Bursaspor",
@@ -596,10 +595,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Konyaspor",
    "away": "Eyüpspor",
@@ -796,10 +794,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Brentford",
    "away": "Newcastle"
@@ -862,10 +859,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "İstanbul Başakşehir",
    "away": "Erzurumspor",
@@ -965,10 +961,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS HABER"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Kayserispor",
    "away": "Boluspor",
@@ -1099,14 +1094,14 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-yari-final",
    "kickoff": "2026-12-19T17:00:00+03:00",
    "broadcasters": [
-    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yarı Final Maç 1",
+   "home": "Zawiercie",
+   "away": "Al Ahly",
    "tags": [
     "yari-final"
    ]
@@ -1299,10 +1294,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Manchester City",
    "away": "Hull City"
@@ -1430,10 +1424,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Galatasaray",
    "away": "Alanyaspor",
@@ -1511,6 +1504,7 @@ GM_REGISTER_DAY({
    "competitionId": "suudi-arabistan-pro-lig",
    "kickoff": "2026-12-19T19:00:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1647,10 +1641,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Liverpool",
    "away": "Tottenham"
@@ -1680,14 +1673,14 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-yari-final",
    "kickoff": "2026-12-19T20:30:00+03:00",
    "broadcasters": [
-    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yarı Final Maç 2",
+   "home": "Perugia",
+   "away": "Sirjan",
    "tags": [
     "yari-final"
    ]
