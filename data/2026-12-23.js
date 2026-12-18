@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T21:47:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T03:26:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-23",
- "generatedAt": "2026-12-17T21:47:33+03:00",
+ "generatedAt": "2026-12-18T03:26:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -60,6 +60,23 @@ GM_REGISTER_DAY({
    "away": "Dallas Mavericks"
   },
   {
+   "id": "se-502209",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-23T13:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bandırmaspor",
+   "away": "Gençlerbirliği",
+   "turkish": true
+  },
+  {
    "id": "se-500322",
    "sport": "voleybol",
    "competition": "TVF Erkekler 1. Lig",
@@ -76,6 +93,23 @@ GM_REGISTER_DAY({
    "away": "Şanlıurfa BB"
   },
   {
+   "id": "se-502210",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-23T15:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sivasspor",
+   "away": "Samsunspor",
+   "turkish": true
+  },
+  {
    "id": "se-502157",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -89,6 +123,23 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 17"
+  },
+  {
+   "id": "se-502211",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-23T16:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Erzurumspor",
+   "away": "Antalyaspor",
+   "turkish": true
   },
   {
    "id": "se-500319",
@@ -108,20 +159,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500685",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-23T18:00:00+03:00",
+   "id": "se-502212",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-23T17:00:00+03:00",
    "broadcasters": [
-    "FIBA TV"
+    "A Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Neftchi IK",
-   "away": "Lokomotiv Plovdiv"
+   "home": "Fatih Karagümrük",
+   "away": "Ç.Rizespor",
+   "turkish": true
   },
   {
    "id": "se-500684",
@@ -138,6 +190,71 @@ GM_REGISTER_DAY({
    ],
    "home": "Landau Lions",
    "away": "Benfica"
+  },
+  {
+   "id": "se-500685",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-23T18:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Neftchi IK",
+   "away": "Lokomotiv Plovdiv"
+  },
+  {
+   "id": "se-502213",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-23T19:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Alanyaspor",
+   "away": "1461 Trabzon",
+   "turkish": true
+  },
+  {
+   "id": "se-500321",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 1. Lig",
+   "competitionId": "tvf-erkekler-1-lig",
+   "kickoff": "2026-12-23T19:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Medicana",
+   "away": "Ziraat Bankkart"
+  },
+  {
+   "id": "se-500320",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 1. Lig",
+   "competitionId": "tvf-erkekler-1-lig",
+   "kickoff": "2026-12-23T19:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "TVF Spor Lisesi",
+   "away": "Kağıt Spor"
   },
   {
    "id": "se-497527",
@@ -157,38 +274,6 @@ GM_REGISTER_DAY({
    "away": "Panathinaikos"
   },
   {
-   "id": "se-500320",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 1. Lig",
-   "competitionId": "tvf-erkekler-1-lig",
-   "kickoff": "2026-12-23T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "TVF Spor Lisesi",
-   "away": "Kağıt Spor"
-  },
-  {
-   "id": "se-500321",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 1. Lig",
-   "competitionId": "tvf-erkekler-1-lig",
-   "kickoff": "2026-12-23T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Medicana",
-   "away": "Ziraat Bankkart"
-  },
-  {
    "id": "se-499688",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -203,6 +288,22 @@ GM_REGISTER_DAY({
    ],
    "home": "BC Siauliai",
    "away": "Türk Telekom"
+  },
+  {
+   "id": "se-500687",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-23T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "CSM Oradea",
+   "away": "Mykonos"
   },
   {
    "id": "se-502158",
@@ -248,22 +349,6 @@ GM_REGISTER_DAY({
    ],
    "home": "VEF Riga",
    "away": "Fribourg Olympic"
-  },
-  {
-   "id": "se-500687",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-23T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "CSM Oradea",
-   "away": "Mykonos"
   },
   {
    "id": "se-500686",
@@ -376,6 +461,23 @@ GM_REGISTER_DAY({
    ],
    "home": "BC Trepca",
    "away": "Trier"
+  },
+  {
+   "id": "se-502214",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-23T20:30:00+03:00",
+   "broadcasters": [
+    "ATV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Muşspor",
+   "turkish": true
   },
   {
    "id": "se-500696",

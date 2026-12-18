@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-17T21:47:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T03:26:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-24",
- "generatedAt": "2026-12-17T21:47:33+03:00",
+ "generatedAt": "2026-12-18T03:26:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -248,6 +248,91 @@ GM_REGISTER_DAY({
    ],
    "home": "LA Clippers",
    "away": "GS Warriors"
+  },
+  {
+   "id": "se-502215",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-24T13:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gaziantep FK",
+   "away": "Balıkesirspor",
+   "turkish": true
+  },
+  {
+   "id": "se-502216",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-24T15:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Keçiörengücü",
+   "away": "Kocaelispor",
+   "turkish": true
+  },
+  {
+   "id": "se-502217",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-24T17:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "Çorum FK",
+   "turkish": true
+  },
+  {
+   "id": "se-502218",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-24T19:00:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Trabzonspor",
+   "away": "Sebat Gençlik",
+   "turkish": true
+  },
+  {
+   "id": "se-502219",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-24T20:30:00+03:00",
+   "broadcasters": [
+    "ATV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Beşiktaş",
+   "away": "Eskişehirspor",
+   "turkish": true
   },
   {
    "id": "se-502160",
