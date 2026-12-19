@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-18T21:33:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T03:22:13+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-18T21:33:15+03:00",
+ "generatedAt": "2026-12-19T03:22:13+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -230,7 +230,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Sebat Gençlik",
-   "away": "Isparta 32 Spor",
+   "away": "Isparta 32 Spor Canlıspor yayınları",
    "turkish": true
   },
   {
@@ -293,9 +293,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Gençlerbirliği",
    "away": "Çorum FK",
@@ -334,7 +335,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Dinamo Spor",
-   "away": "Galatasaray"
+   "away": "Galatasaray Canlıspor yayınları"
   },
   {
    "id": "se-501106",
@@ -385,6 +386,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Fiorentina",
    "away": "Bologna"
+  },
+  {
+   "id": "se-502305",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-20T14:30:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Valencia Basket",
+   "away": "La Laguna Tenerife"
   },
   {
    "id": "se-499635",
@@ -559,9 +577,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Samsunspor",
    "away": "Gaziantep FK",
@@ -1088,9 +1107,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Beşiktaş",
    "away": "Ç.Rizespor",
