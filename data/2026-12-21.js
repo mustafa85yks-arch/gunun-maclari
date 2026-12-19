@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T21:00:08+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T02:50:03+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-21",
- "generatedAt": "2026-12-19T21:00:08+03:00",
+ "generatedAt": "2026-12-20T02:50:03+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -68,7 +68,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494997",
    "sport": "basketbol",
-   "competition": "NBA  BasketbolOyna",
+   "competition": "NBA  NBAmaçları",
    "competitionId": "nba",
    "kickoff": "2026-12-21T02:00:00+03:00",
    "broadcasters": [

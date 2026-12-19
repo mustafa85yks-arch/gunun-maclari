@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T21:00:08+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T02:50:03+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-19T21:00:08+03:00",
+ "generatedAt": "2026-12-20T02:50:03+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -328,9 +328,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "İstanbulspor",
    "away": "Sivasspor",
@@ -712,9 +713,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Iğdir FK",
    "away": "Vanspor",
@@ -765,7 +767,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "3'üncülük"
+   "home": "Al Ahly",
+   "away": "Sirjan"
   },
   {
    "id": "se-502091",
@@ -1150,10 +1153,11 @@ GM_REGISTER_DAY({
   {
    "id": "se-501444",
    "sport": "futbol",
-   "competition": "Suudi Arabistan Pro Lig",
-   "competitionId": "suudi-arabistan-pro-lig",
+   "competition": "Suudi Arabistan Süper Kupasi",
+   "competitionId": "suudi-arabistan-super-kupasi",
    "kickoff": "2026-12-20T19:00:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
@@ -1173,9 +1177,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Muğlaspor",
    "away": "Keçiörengücü",
@@ -1273,14 +1278,14 @@ GM_REGISTER_DAY({
    "competitionId": "fivb-erkekler-kulupler-sampiyonasi-final",
    "kickoff": "2026-12-20T20:00:00+03:00",
    "broadcasters": [
-    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Final",
+   "home": "Zawiercie",
+   "away": "Perugia",
    "tags": [
     "final"
    ]
