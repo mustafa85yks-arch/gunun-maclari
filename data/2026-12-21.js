@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T12:57:00+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T17:50:51+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-21",
- "generatedAt": "2026-12-19T12:57:00+03:00",
+ "generatedAt": "2026-12-19T17:50:51+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -263,22 +263,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-502184",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-21T20:00:00+03:00",
-   "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "GTK Gliwice",
-   "away": "Anwil Wloclawek"
-  },
-  {
    "id": "se-501560",
    "sport": "futbol",
    "competition": "Trendyol 1. Lig",
@@ -295,6 +279,22 @@ GM_REGISTER_DAY({
    "home": "Manisa FK",
    "away": "Sarıyer",
    "turkish": true
+  },
+  {
+   "id": "se-502184",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-21T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "GTK Gliwice",
+   "away": "Anwil Wloclawek"
   },
   {
    "id": "se-502098",

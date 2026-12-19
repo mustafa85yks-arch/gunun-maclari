@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T12:57:00+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T17:50:51+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-19T12:57:00+03:00",
+ "generatedAt": "2026-12-19T17:50:51+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -17,6 +17,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-502329",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-20T00:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Woodhouse",
+   "away": "B.Robb"
+  },
   {
    "id": "se-494989",
    "sport": "basketbol",

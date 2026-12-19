@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T12:56:51+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T17:50:43+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T12:56:51+03:00",
+ "generatedAt": "2026-12-19T17:50:43+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -954,7 +954,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 9"
+   "home": "R.Veenstra",
+   "away": "M. L.Leung"
   },
   {
    "id": "se-502017",
@@ -1178,6 +1179,22 @@ GM_REGISTER_DAY({
    "title": "Yarı Final Seans 1"
   },
   {
+   "id": "se-502324",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-19T16:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Chisnall",
+   "away": "L.Ashton"
+  },
+  {
    "id": "se-497382",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -1327,6 +1344,22 @@ GM_REGISTER_DAY({
    "away": "Twarde Pierniki Torun"
   },
   {
+   "id": "se-502325",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-19T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "K.Ratajski",
+   "away": "J.Long"
+  },
+  {
    "id": "se-502315",
    "sport": "kayaklı koşu",
    "competition": "Kuzey Kombine Dünya Kupasi",
@@ -1436,6 +1469,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Beşiktaş",
    "away": "Eskişehir Mihalıççık"
+  },
+  {
+   "id": "se-502326",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-19T17:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Noppert",
+   "away": "B.caHall"
   },
   {
    "id": "se-493838",
@@ -1983,7 +2032,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 10"
+   "home": "M.Decker",
+   "away": "N.Kumar"
   },
   {
    "id": "se-502084",
@@ -2032,6 +2082,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Roma",
    "away": "Juventus"
+  },
+  {
+   "id": "se-502327",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-19T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Pietreczko",
+   "away": "D.Klose"
   },
   {
    "id": "se-500709",
@@ -2083,6 +2149,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Texas Longhorns",
    "away": "Boise Broncos"
+  },
+  {
+   "id": "se-502328",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-19T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "N.Aspinall",
+   "away": "J.Schie"
   }
  ]
 });
