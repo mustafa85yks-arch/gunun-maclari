@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T17:50:51+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-19T21:00:08+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-19T17:50:51+03:00",
+ "generatedAt": "2026-12-19T21:00:08+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -328,10 +328,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "İstanbulspor",
    "away": "Sivasspor",
@@ -713,10 +712,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Iğdir FK",
    "away": "Vanspor",
@@ -1175,10 +1173,9 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Muğlaspor",
    "away": "Keçiörengücü",
@@ -1312,8 +1309,7 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-12-20T20:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -1329,11 +1325,13 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2026-12-20T20:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Getafe",
    "away": "Levante"
