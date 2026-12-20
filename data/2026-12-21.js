@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T13:00:03+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T18:00:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-21",
- "generatedAt": "2026-12-20T13:00:03+03:00",
+ "generatedAt": "2026-12-20T18:00:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -68,7 +68,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494997",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  NBAmaçları",
    "competitionId": "nba",
    "kickoff": "2026-12-21T02:00:00+03:00",
    "broadcasters": [
@@ -246,6 +246,21 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502449",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-21T19:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Slalom Ayak 1"
+  },
+  {
    "id": "se-497182",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -261,6 +276,22 @@ GM_REGISTER_DAY({
    "home": "Trabzonspor",
    "away": "Kocaelispor",
    "turkish": true
+  },
+  {
+   "id": "se-502184",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-21T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "GTK Gliwice",
+   "away": "Anwil Wloclawek"
   },
   {
    "id": "se-501560",
@@ -279,22 +310,6 @@ GM_REGISTER_DAY({
    "home": "Manisa FK",
    "away": "Sarıyer",
    "turkish": true
-  },
-  {
-   "id": "se-502184",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-21T20:00:00+03:00",
-   "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "GTK Gliwice",
-   "away": "Anwil Wloclawek"
   },
   {
    "id": "se-502098",
@@ -326,6 +341,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 14"
+  },
+  {
+   "id": "se-502450",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-21T22:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Slalom Ayak 2"
   },
   {
    "id": "se-499151",

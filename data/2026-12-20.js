@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T13:00:02+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T18:00:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T13:00:02+03:00",
+ "generatedAt": "2026-12-20T18:00:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -376,6 +376,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Fenerbahçe",
    "away": "Kasımpaşa",
+   "turkish": true
+  },
+  {
+   "id": "se-502455",
+   "sport": "futbol",
+   "competition": "TFF 2. Lig",
+   "competitionId": "tff-2-lig",
+   "kickoff": "2026-12-20T13:00:00+03:00",
+   "broadcasters": [
+    "Kahramanmaraş İstiklal Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İskenderunspor",
+   "away": "Kahramanmaraş İstiklal",
    "turkish": true
   },
   {
@@ -1118,22 +1135,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Sunderland",
    "away": "Crystal Palace"
-  },
-  {
-   "id": "se-499482",
-   "sport": "buz hokeyi",
-   "competition": "TBHF Kadinlar Süper Ligi",
-   "competitionId": "tbhf-kadinlar-super-ligi",
-   "kickoff": "2026-12-20T17:20:00+03:00",
-   "broadcasters": [
-    "Buz Hokeyi TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "TED Kocaeli",
-   "away": "Kocaeli Akincilar"
   },
   {
    "id": "se-499034",
