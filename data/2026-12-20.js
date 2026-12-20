@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T04:26:10+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T13:00:02+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T04:26:10+03:00",
+ "generatedAt": "2026-12-20T13:00:02+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -133,6 +133,22 @@ GM_REGISTER_DAY({
    "away": "Newcastle Jets"
   },
   {
+   "id": "se-502342",
+   "sport": "tenis",
+   "competition": "Türkiye Tenis Ligi",
+   "competitionId": "turkiye-tenis-ligi",
+   "kickoff": "2026-12-20T10:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Finali",
+   "turkish": true
+  },
+  {
    "id": "se-499484",
    "sport": "voleybol",
    "competition": "TVF Erkekler 2. Lig",
@@ -147,6 +163,51 @@ GM_REGISTER_DAY({
    ],
    "home": "Başkent Beşiktaşlılar",
    "away": "Halkbank"
+  },
+  {
+   "id": "se-502371",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-20T11:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Dev Slalom Ayak 1"
+  },
+  {
+   "id": "se-502364",
+   "sport": "kızak",
+   "competition": "Kizak Luge Dünya Kupasi",
+   "competitionId": "kizak-luge-dunya-kupasi",
+   "kickoff": "2026-12-20T11:35:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çift Erkekler Ayak 2"
+  },
+  {
+   "id": "se-502372",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-20T12:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Dev Slalom Ayak 1"
   },
   {
    "id": "se-493839",
@@ -301,6 +362,38 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502343",
+   "sport": "futbol",
+   "competition": "TFF Elit U14 Ligi",
+   "competitionId": "tff-elit-u14-ligi",
+   "kickoff": "2026-12-20T13:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "Kasımpaşa",
+   "turkish": true
+  },
+  {
+   "id": "se-502365",
+   "sport": "kızak",
+   "competition": "Kizak Luge Dünya Kupasi",
+   "competitionId": "kizak-luge-dunya-kupasi",
+   "kickoff": "2026-12-20T13:05:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler Seans 1"
+  },
+  {
    "id": "se-497179",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -336,6 +429,21 @@ GM_REGISTER_DAY({
    "home": "İstanbulspor",
    "away": "Sivasspor",
    "turkish": true
+  },
+  {
+   "id": "se-502366",
+   "sport": "kızak",
+   "competition": "Kizak Luge Dünya Kupasi",
+   "competitionId": "kizak-luge-dunya-kupasi",
+   "kickoff": "2026-12-20T13:50:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler Seans 2"
   },
   {
    "id": "se-499489",
@@ -384,6 +492,21 @@ GM_REGISTER_DAY({
    "home": "12 Bingölspor",
    "away": "Karacabey Bld.",
    "turkish": true
+  },
+  {
+   "id": "se-502373",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-20T14:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Dev Slalom Ayak 2"
   },
   {
    "id": "se-499107",
@@ -467,6 +590,38 @@ GM_REGISTER_DAY({
    ],
    "home": "İlkler Şehri Uşak",
    "away": "Halkbank"
+  },
+  {
+   "id": "se-502344",
+   "sport": "futbol",
+   "competition": "TFF Elit U15 Ligi",
+   "competitionId": "tff-elit-u15-ligi",
+   "kickoff": "2026-12-20T15:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "Kasımpaşa",
+   "turkish": true
+  },
+  {
+   "id": "se-502367",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-20T15:15:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 140 Gün 2"
   },
   {
    "id": "se-493840",
@@ -583,6 +738,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Karatay Bld.",
    "away": "Antalya Gençlik PB"
+  },
+  {
+   "id": "se-502374",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-20T15:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Dev Slalom Ayak 2"
   },
   {
    "id": "se-497180",
@@ -769,6 +939,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Al Ahly",
    "away": "Sirjan"
+  },
+  {
+   "id": "se-502375",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-20T16:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Seans 1"
   },
   {
    "id": "se-502091",
@@ -1013,6 +1198,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Glasgow Rangers",
    "away": "Hearts"
+  },
+  {
+   "id": "se-502368",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama Dünya Kupasi",
+   "competitionId": "kayakla-atlama-dunya-kupasi",
+   "kickoff": "2026-12-20T17:45:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 140 Gün 2"
   },
   {
    "id": "se-493841",
@@ -1471,6 +1671,21 @@ GM_REGISTER_DAY({
    "away": "Virtus Bologna"
   },
   {
+   "id": "se-502369",
+   "sport": "alp disiplini",
+   "competition": "Serbest Stil Kayak Dünya Kupasi",
+   "competitionId": "serbest-stil-kayak-dunya-kupasi",
+   "kickoff": "2026-12-20T21:45:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Halfpipe"
+  },
+  {
    "id": "se-501449",
    "sport": "futbol",
    "competition": "Hollanda Eredivisie",
@@ -1500,6 +1715,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 12"
+  },
+  {
+   "id": "se-502376",
+   "sport": "snooker",
+   "competition": "Snooker İskoçya Açik",
+   "competitionId": "snooker-iskocya-acik",
+   "kickoff": "2026-12-20T22:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Seans 2"
   },
   {
    "id": "se-499111",
