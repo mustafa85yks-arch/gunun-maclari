@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T14:40:03+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T21:29:23+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-23",
- "generatedAt": "2026-12-21T14:40:03+03:00",
+ "generatedAt": "2026-12-21T21:29:23+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -234,22 +234,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500321",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 1. Lig",
-   "competitionId": "tvf-erkekler-1-lig",
-   "kickoff": "2026-12-23T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Medicana",
-   "away": "Ziraat Bankkart"
-  },
-  {
    "id": "se-500320",
    "sport": "voleybol",
    "competition": "TVF Erkekler 1. Lig",
@@ -264,6 +248,22 @@ GM_REGISTER_DAY({
    ],
    "home": "TVF Spor Lisesi",
    "away": "Kağıt Spor"
+  },
+  {
+   "id": "se-500321",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 1. Lig",
+   "competitionId": "tvf-erkekler-1-lig",
+   "kickoff": "2026-12-23T19:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Medicana",
+   "away": "Ziraat Bankkart"
   },
   {
    "id": "se-497527",
@@ -290,7 +290,7 @@ GM_REGISTER_DAY({
    "competitionId": "eurocup",
    "kickoff": "2026-12-23T19:30:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -300,35 +300,21 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom"
   },
   {
-   "id": "se-500686",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-23T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Petrolina AEK",
-   "away": "Iraklis Saloniki"
-  },
-  {
    "id": "se-502158",
    "sport": "futbol",
    "competition": "Suudi Arabistan Süper Kupasi",
    "competitionId": "suudi-arabistan-super-kupasi",
    "kickoff": "2026-12-23T20:00:00+03:00",
    "broadcasters": [
+    "HT Spor",
     "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Final"
+   "home": "Al Ahli",
+   "away": "Al Nassr Riyadh"
   },
   {
    "id": "se-501115",
@@ -363,6 +349,22 @@ GM_REGISTER_DAY({
    "away": "Fribourg Olympic"
   },
   {
+   "id": "se-500688",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-23T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Opava",
+   "away": "Promitheas"
+  },
+  {
    "id": "se-500687",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -377,6 +379,22 @@ GM_REGISTER_DAY({
    ],
    "home": "CSM Oradea",
    "away": "Mykonos"
+  },
+  {
+   "id": "se-500686",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-23T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Petrolina AEK",
+   "away": "Iraklis Saloniki"
   },
   {
    "id": "se-499690",
@@ -409,22 +427,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Riga Zelli",
    "away": "Hapoel Jerusalem"
-  },
-  {
-   "id": "se-500688",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-23T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Opava",
-   "away": "Promitheas"
   },
   {
    "id": "se-500690",
@@ -524,7 +526,7 @@ GM_REGISTER_DAY({
    "away": "Parnu"
   },
   {
-   "id": "se-500695",
+   "id": "se-500694",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -536,8 +538,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "KK Split",
-   "away": "Batumi"
+   "home": "BC Prievidza",
+   "away": "Geneva Lions"
   },
   {
    "id": "se-500693",
@@ -590,7 +592,7 @@ GM_REGISTER_DAY({
    "away": "Valencia Basket"
   },
   {
-   "id": "se-500694",
+   "id": "se-500695",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -602,8 +604,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "BC Prievidza",
-   "away": "Geneva Lions"
+   "home": "KK Split",
+   "away": "Batumi"
   },
   {
    "id": "se-502159",
