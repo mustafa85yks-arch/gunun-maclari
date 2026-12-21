@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T21:05:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T03:21:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-23",
- "generatedAt": "2026-12-20T21:05:26+03:00",
+ "generatedAt": "2026-12-21T03:21:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-12-23"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -52,9 +60,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "GS Warriors",
    "away": "Dallas Mavericks"
@@ -131,7 +140,7 @@ GM_REGISTER_DAY({
    "competitionId": "ziraat-turkiye-kupasi-ztk",
    "kickoff": "2026-12-23T16:00:00+03:00",
    "broadcasters": [
-    "A Spor"
+    "A Haber"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -266,9 +275,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Dubai Basket",
    "away": "Panathinaikos"
@@ -326,8 +336,10 @@ GM_REGISTER_DAY({
    "competition": "FIBA Şampiyonlar Ligi",
    "competitionId": "fiba-sampiyonlar-ligi",
    "kickoff": "2026-12-23T20:00:00+03:00",
-   "broadcasters": [],
-   "verification": "yayin_yok",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
@@ -569,9 +581,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Zalgiris Kaunas",
    "away": "Valencia Basket"
@@ -681,9 +694,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Maccabi Fox",
    "away": "Anadolu Efes"

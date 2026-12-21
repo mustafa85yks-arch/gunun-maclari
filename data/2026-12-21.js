@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T21:05:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T03:21:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-21",
- "generatedAt": "2026-12-20T21:05:26+03:00",
+ "generatedAt": "2026-12-21T03:21:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -68,7 +68,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-494997",
    "sport": "basketbol",
-   "competition": "NBA  BasketbolOyna",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-21T02:00:00+03:00",
    "broadcasters": [
@@ -237,9 +237,10 @@ GM_REGISTER_DAY({
     "TRT Spor",
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Mardin 1969",
    "away": "Pendikspor",
@@ -261,6 +262,41 @@ GM_REGISTER_DAY({
    "title": "Erkekler Slalom Ayak 1"
   },
   {
+   "id": "se-502467",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-21T20:00:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Ittihad",
+   "away": "Al Shabab"
+  },
+  {
+   "id": "se-501560",
+   "sport": "futbol",
+   "competition": "Trendyol 1. Lig",
+   "competitionId": "1-lig",
+   "kickoff": "2026-12-21T20:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor",
+    "beIN SPORTS 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Manisa FK",
+   "away": "Sarıyer",
+   "turkish": true
+  },
+  {
    "id": "se-497182",
    "sport": "futbol",
    "competition": "Trendyol Süper Lig",
@@ -269,9 +305,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Trabzonspor",
    "away": "Kocaelispor",
@@ -294,24 +331,6 @@ GM_REGISTER_DAY({
    "away": "Anwil Wloclawek"
   },
   {
-   "id": "se-501560",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2026-12-21T20:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN SPORTS 2"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Manisa FK",
-   "away": "Sarıyer",
-   "turkish": true
-  },
-  {
    "id": "se-502098",
    "sport": "futbol",
    "competition": "Portekiz Liga NOS",
@@ -320,9 +339,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Rio Ave",
    "away": "Benfica"
@@ -366,9 +386,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Chelsea",
    "away": "Aston Villa"
@@ -383,9 +404,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Athletic Bilbao",
    "away": "Real Betis"
@@ -399,9 +421,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Famalicao",
    "away": "Porto"

@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T21:05:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T03:21:28+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-20T21:05:26+03:00",
+ "generatedAt": "2026-12-21T03:21:28+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-12-27"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -282,22 +290,6 @@ GM_REGISTER_DAY({
    "away": "Dev Ataşehir"
   },
   {
-   "id": "se-497792",
-   "sport": "hentbol",
-   "competition": "Hentbol Kadinlar Süper Ligi",
-   "competitionId": "hentbol-kadinlar-super-ligi",
-   "kickoff": "2026-12-27T17:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Yalıkavak",
-   "away": "Manisa BB"
-  },
-  {
    "id": "se-499159",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -312,6 +304,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Coventry",
    "away": "Chelsea"
+  },
+  {
+   "id": "se-497792",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Süper Ligi",
+   "competitionId": "hentbol-kadinlar-super-ligi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Yalıkavak",
+   "away": "Manisa BB"
   },
   {
    "id": "se-499645",
@@ -396,6 +404,23 @@ GM_REGISTER_DAY({
    "away": "Al Wasl"
   },
   {
+   "id": "se-502495",
+   "sport": "futbol",
+   "competition": "AFC Şampiyonlar Ligi",
+   "competitionId": "afc-sampiyonlar-ligi",
+   "kickoff": "2026-12-27T19:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Nassr Riyadh",
+   "away": "Al Wasl"
+  },
+  {
    "id": "se-499160",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -458,6 +483,23 @@ GM_REGISTER_DAY({
    "title": "Yayın 20"
   },
   {
+   "id": "se-502496",
+   "sport": "basketbol",
+   "competition": "İspanya Basketbol Ligi",
+   "competitionId": "ispanya-basketbol-ligi",
+   "kickoff": "2026-12-27T23:00:00+03:00",
+   "broadcasters": [
+    "Spor Smart",
+    "Smart Spor HD"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Barcelona",
+   "away": "Real Madrid"
+  },
+  {
    "id": "se-495044",
    "sport": "basketbol",
    "competition": "NBA",
@@ -468,9 +510,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Houston Rockets",
    "away": "OKC Thunder"

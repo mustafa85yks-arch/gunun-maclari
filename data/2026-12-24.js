@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-20T21:05:26+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T03:21:27+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-24",
- "generatedAt": "2026-12-20T21:05:26+03:00",
+ "generatedAt": "2026-12-21T03:21:27+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -290,7 +290,7 @@ GM_REGISTER_DAY({
    "competitionId": "ziraat-turkiye-kupasi-ztk",
    "kickoff": "2026-12-24T17:00:00+03:00",
    "broadcasters": [
-    "A Spor"
+    "A Haber"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -324,7 +324,7 @@ GM_REGISTER_DAY({
    "competitionId": "ziraat-turkiye-kupasi-ztk",
    "kickoff": "2026-12-24T20:30:00+03:00",
    "broadcasters": [
-    "ATV"
+    "A Haber"
    ],
    "verification": "tek_kaynak",
    "sources": [
