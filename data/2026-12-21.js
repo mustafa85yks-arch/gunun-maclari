@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T04:33:18+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T14:40:03+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T04:33:18+03:00",
+ "generatedAt": "2026-12-21T14:40:03+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -225,7 +225,40 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 13"
+   "home": "W.O'Connor",
+   "away": "R.Edhouse"
+  },
+  {
+   "id": "se-502554",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-21T16:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "K.Ratajski",
+   "away": "C.Perez"
+  },
+  {
+   "id": "se-502555",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-21T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.Gawlas",
+   "away": "C.Manby"
   },
   {
    "id": "se-501559",
@@ -247,6 +280,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502556",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-21T17:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Cross",
+   "away": "R.Pietreczko"
+  },
+  {
    "id": "se-502449",
    "sport": "alp disiplini",
    "competition": "Alp Disiplini Dünya Kupasi",
@@ -262,20 +311,22 @@ GM_REGISTER_DAY({
    "title": "Erkekler Slalom Ayak 1"
   },
   {
-   "id": "se-502467",
+   "id": "se-497182",
    "sport": "futbol",
-   "competition": "Suudi Arabistan Pro Lig",
-   "competitionId": "suudi-arabistan-pro-lig",
+   "competition": "Trendyol Süper Lig",
+   "competitionId": "super-lig",
    "kickoff": "2026-12-21T20:00:00+03:00",
    "broadcasters": [
-    "HT Spor"
+    "beIN SPORTS 1"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
-   "home": "Al Ittihad",
-   "away": "Al Shabab"
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "turkish": true
   },
   {
    "id": "se-501560",
@@ -297,24 +348,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-497182",
-   "sport": "futbol",
-   "competition": "Trendyol Süper Lig",
-   "competitionId": "super-lig",
-   "kickoff": "2026-12-21T20:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 1"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "turkish": true
-  },
-  {
    "id": "se-502184",
    "sport": "basketbol",
    "competition": "Polonya Basketbol Ligi",
@@ -331,6 +364,22 @@ GM_REGISTER_DAY({
    "away": "Anwil Wloclawek"
   },
   {
+   "id": "se-502467",
+   "sport": "futbol",
+   "competition": "Suudi Arabistan Pro Lig",
+   "competitionId": "suudi-arabistan-pro-lig",
+   "kickoff": "2026-12-21T20:00:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Al Ittihad",
+   "away": "Al Shabab"
+  },
+  {
    "id": "se-502098",
    "sport": "futbol",
    "competition": "Portekiz Liga NOS",
@@ -339,9 +388,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Rio Ave",
    "away": "Benfica"
@@ -359,7 +409,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 14"
+   "home": "M.Schindler",
+   "away": "K.Sedlacek"
   },
   {
    "id": "se-502450",
@@ -375,6 +426,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkekler Slalom Ayak 2"
+  },
+  {
+   "id": "se-502557",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-21T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Hunt",
+   "away": "A.Self"
   },
   {
    "id": "se-499151",
@@ -412,6 +479,22 @@ GM_REGISTER_DAY({
    "away": "Real Betis"
   },
   {
+   "id": "se-502558",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-21T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Humphries",
+   "away": "B.Brooks"
+  },
+  {
    "id": "se-502099",
    "sport": "futbol",
    "competition": "Portekiz Liga NOS",
@@ -420,9 +503,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Famalicao",
    "away": "Porto"

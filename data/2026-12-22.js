@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T04:33:18+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T14:40:03+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-22",
- "generatedAt": "2026-12-21T04:33:18+03:00",
+ "generatedAt": "2026-12-21T14:40:03+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,6 +18,22 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
+   "id": "se-502559",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T00:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.Aspinall",
+   "away": "C.Rydz"
+  },
+  {
    "id": "se-495003",
    "sport": "basketbol",
    "competition": "NBA",
@@ -32,22 +48,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Charlotte Hornets",
    "away": "Philadelphia 76ers"
-  },
-  {
-   "id": "se-502150",
-   "sport": "basketbol",
-   "competition": "NCAA",
-   "competitionId": "ncaa",
-   "kickoff": "2026-12-22T03:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Florida Gators",
-   "away": "Florida A&M University"
   },
   {
    "id": "se-495004",
@@ -85,7 +85,39 @@ GM_REGISTER_DAY({
    "away": "Sacramento Kings"
   },
   {
-   "id": "se-495007",
+   "id": "se-502150",
+   "sport": "basketbol",
+   "competition": "NCAA",
+   "competitionId": "ncaa",
+   "kickoff": "2026-12-22T03:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Florida Gators",
+   "away": "Florida A&M University"
+  },
+  {
+   "id": "se-502560",
+   "sport": "basketbol",
+   "competition": "NCAA",
+   "competitionId": "ncaa",
+   "kickoff": "2026-12-22T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Duke",
+   "away": "Texas Tech"
+  },
+  {
+   "id": "se-495006",
    "sport": "basketbol",
    "competition": "NBA  NBAmaçları",
    "competitionId": "nba",
@@ -97,11 +129,11 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Miami Heat",
-   "away": "Chicago Bulls"
+   "home": "Brooklyn Nets",
+   "away": "Portland TB"
   },
   {
-   "id": "se-495006",
+   "id": "se-495007",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -113,8 +145,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Brooklyn Nets",
-   "away": "Portland TB"
+   "home": "Miami Heat",
+   "away": "Chicago Bulls"
   },
   {
    "id": "se-495008",
@@ -328,23 +360,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-502220",
-   "sport": "futbol",
-   "competition": "Ziraat Türkiye Kupasi ZTK",
-   "competitionId": "ziraat-turkiye-kupasi-ztk",
-   "kickoff": "2026-12-22T16:30:00+03:00",
-   "broadcasters": [
-    "A Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kasımpaşa",
-   "away": "Y.Malatyaspor",
-   "turkish": true
-  },
-  {
    "id": "se-500313",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -359,6 +374,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Galatasaray",
    "away": "TFL Altekma",
+   "turkish": true
+  },
+  {
+   "id": "se-502220",
+   "sport": "futbol",
+   "competition": "Ziraat Türkiye Kupasi ZTK",
+   "competitionId": "ziraat-turkiye-kupasi-ztk",
+   "kickoff": "2026-12-22T16:30:00+03:00",
+   "broadcasters": [
+    "A Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kasımpaşa",
+   "away": "Y.Malatyaspor",
    "turkish": true
   },
   {
@@ -444,23 +476,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500314",
-   "sport": "voleybol",
-   "competition": "TVF Efeler Ligi",
-   "competitionId": "efeler-ligi",
-   "kickoff": "2026-12-22T19:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Halkbank",
-   "away": "İstanbul BB",
-   "turkish": true
-  },
-  {
    "id": "se-499680",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -477,20 +492,21 @@ GM_REGISTER_DAY({
    "away": "KK Bosna"
   },
   {
-   "id": "se-500677",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
+   "id": "se-500314",
+   "sport": "voleybol",
+   "competition": "TVF Efeler Ligi",
+   "competitionId": "efeler-ligi",
    "kickoff": "2026-12-22T19:00:00+03:00",
    "broadcasters": [
-    "FIBA TV"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Kolossos Rhodes",
-   "away": "Rilski Sportist"
+   "home": "Halkbank",
+   "away": "İstanbul BB",
+   "turkish": true
   },
   {
    "id": "se-500315",
@@ -510,6 +526,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500677",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T19:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kolossos Rhodes",
+   "away": "Rilski Sportist"
+  },
+  {
    "id": "se-502453",
    "sport": "alp disiplini",
    "competition": "Alp Disiplini Dünya Kupasi",
@@ -523,118 +555,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar Slalom Ayak 1"
-  },
-  {
-   "id": "se-500680",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Szolnoki Olaj",
-   "away": "Oostende"
-  },
-  {
-   "id": "se-501107",
-   "sport": "basketbol",
-   "competition": "FIBA Şampiyonlar Ligi",
-   "competitionId": "fiba-sampiyonlar-ligi",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor Yildiz"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "JSF Nanterre",
-   "away": "Trabzonspor"
-  },
-  {
-   "id": "se-500681",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Tartu Ulikool",
-   "away": "Wurzburg"
-  },
-  {
-   "id": "se-500679",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Keravnos",
-   "away": "Nancy"
-  },
-  {
-   "id": "se-500678",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Dinamo Bükreş",
-   "away": "Zielona Gora"
-  },
-  {
-   "id": "se-499682",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Neptunas",
-   "away": "Buducnost"
-  },
-  {
-   "id": "se-499681",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-22T20:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "BC Lietkabelis",
-   "away": "Balkan"
   },
   {
    "id": "se-497522",
@@ -658,6 +578,118 @@ GM_REGISTER_DAY({
    ]
   },
   {
+   "id": "se-499681",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "BC Lietkabelis",
+   "away": "Balkan"
+  },
+  {
+   "id": "se-499682",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Neptunas",
+   "away": "Buducnost"
+  },
+  {
+   "id": "se-500678",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dinamo Bükreş",
+   "away": "Zielona Gora"
+  },
+  {
+   "id": "se-500679",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Keravnos",
+   "away": "Nancy"
+  },
+  {
+   "id": "se-500680",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Szolnoki Olaj",
+   "away": "Oostende"
+  },
+  {
+   "id": "se-500681",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Tartu Ulikool",
+   "away": "Wurzburg"
+  },
+  {
+   "id": "se-501107",
+   "sport": "basketbol",
+   "competition": "FIBA Şampiyonlar Ligi",
+   "competitionId": "fiba-sampiyonlar-ligi",
+   "kickoff": "2026-12-22T20:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "JSF Nanterre",
+   "away": "Trabzonspor"
+  },
+  {
    "id": "se-502208",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -673,54 +705,6 @@ GM_REGISTER_DAY({
    "home": "Fenerbahçe",
    "away": "24 Erzincanspor",
    "turkish": true
-  },
-  {
-   "id": "se-500683",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-22T21:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "MZT Skopje",
-   "away": "Dziki Warszawa"
-  },
-  {
-   "id": "se-500682",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-22T21:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Patrioti Levice",
-   "away": "Basquet Girona"
-  },
-  {
-   "id": "se-499684",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-22T21:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Slask Wroclaw",
-   "away": "Chemnitz"
   },
   {
    "id": "se-499683",
@@ -739,6 +723,22 @@ GM_REGISTER_DAY({
    "away": "Rostock"
   },
   {
+   "id": "se-499684",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-22T21:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Slask Wroclaw",
+   "away": "Chemnitz"
+  },
+  {
    "id": "se-499685",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -753,6 +753,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Energia Trento",
    "away": "JL Bourg"
+  },
+  {
+   "id": "se-500682",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T21:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Patrioti Levice",
+   "away": "Basquet Girona"
+  },
+  {
+   "id": "se-500683",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-22T21:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "MZT Skopje",
+   "away": "Dziki Warszawa"
   },
   {
    "id": "se-497523",
@@ -771,6 +803,55 @@ GM_REGISTER_DAY({
    "away": "Partizan"
   },
   {
+   "id": "se-497524",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-22T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "Bayern Münih",
+   "away": "Olympiakos"
+  },
+  {
+   "id": "se-497525",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-22T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Asvel Villeurbanne",
+   "away": "Barcelona"
+  },
+  {
+   "id": "se-502154",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 16"
+  },
+  {
    "id": "se-502445",
    "sport": "espor",
    "competition": "TEFL Türkiye Espor Futbol Ligi",
@@ -785,40 +866,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Bursaspor",
    "away": "Kocaelispor",
-   "turkish": true
-  },
-  {
-   "id": "se-502448",
-   "sport": "espor",
-   "competition": "TEFL Türkiye Espor Futbol Ligi",
-   "competitionId": "tefl-turkiye-espor-futbol-ligi",
-   "kickoff": "2026-12-22T22:00:00+03:00",
-   "broadcasters": [
-    "TEFL Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Samsunspor",
-   "away": "Fenerbahçe",
-   "turkish": true
-  },
-  {
-   "id": "se-502447",
-   "sport": "espor",
-   "competition": "TEFL Türkiye Espor Futbol Ligi",
-   "competitionId": "tefl-turkiye-espor-futbol-ligi",
-   "kickoff": "2026-12-22T22:00:00+03:00",
-   "broadcasters": [
-    "TEFL Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Gaziantep FK",
-   "away": "Galatasaray",
    "turkish": true
   },
   {
@@ -842,53 +889,38 @@ GM_REGISTER_DAY({
    ]
   },
   {
-   "id": "se-502154",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "id": "se-502447",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
    "kickoff": "2026-12-22T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "TEFL Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 16"
+   "home": "Gaziantep FK",
+   "away": "Galatasaray",
+   "turkish": true
   },
   {
-   "id": "se-497525",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
+   "id": "se-502448",
+   "sport": "espor",
+   "competition": "TEFL Türkiye Espor Futbol Ligi",
+   "competitionId": "tefl-turkiye-espor-futbol-ligi",
    "kickoff": "2026-12-22T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "TEFL Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Asvel Villeurbanne",
-   "away": "Barcelona"
-  },
-  {
-   "id": "se-497524",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-22T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "ssport.tv"
-   ],
-   "home": "Bayern Münih",
-   "away": "Olympiakos"
+   "home": "Samsunspor",
+   "away": "Fenerbahçe",
+   "turkish": true
   },
   {
    "id": "se-497526",

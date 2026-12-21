@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T04:33:18+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T14:40:03+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-23",
- "generatedAt": "2026-12-21T04:33:18+03:00",
+ "generatedAt": "2026-12-21T14:40:03+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -300,7 +300,7 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom"
   },
   {
-   "id": "se-500687",
+   "id": "se-500686",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -312,8 +312,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "CSM Oradea",
-   "away": "Mykonos"
+   "home": "Petrolina AEK",
+   "away": "Iraklis Saloniki"
   },
   {
    "id": "se-502158",
@@ -363,7 +363,7 @@ GM_REGISTER_DAY({
    "away": "Fribourg Olympic"
   },
   {
-   "id": "se-500686",
+   "id": "se-500687",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
    "competitionId": "fiba-europe-cup",
@@ -375,8 +375,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Petrolina AEK",
-   "away": "Iraklis Saloniki"
+   "home": "CSM Oradea",
+   "away": "Mykonos"
   },
   {
    "id": "se-499690",
@@ -492,22 +492,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500696",
-   "sport": "basketbol",
-   "competition": "FIBA Europe Cup",
-   "competitionId": "fiba-europe-cup",
-   "kickoff": "2026-12-23T21:00:00+03:00",
-   "broadcasters": [
-    "FIBA TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "King Szczecin",
-   "away": "Parnu"
-  },
-  {
    "id": "se-500697",
    "sport": "basketbol",
    "competition": "FIBA Europe Cup",
@@ -522,6 +506,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Vienna",
    "away": "Nitra Blue Wings"
+  },
+  {
+   "id": "se-500696",
+   "sport": "basketbol",
+   "competition": "FIBA Europe Cup",
+   "competitionId": "fiba-europe-cup",
+   "kickoff": "2026-12-23T21:00:00+03:00",
+   "broadcasters": [
+    "FIBA TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "King Szczecin",
+   "away": "Parnu"
   },
   {
    "id": "se-500695",

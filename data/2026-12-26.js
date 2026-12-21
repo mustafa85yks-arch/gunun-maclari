@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T04:33:19+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T14:40:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-26",
- "generatedAt": "2026-12-21T04:33:19+03:00",
+ "generatedAt": "2026-12-21T14:40:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -216,20 +216,20 @@ GM_REGISTER_DAY({
    "away": "Yükseliş SK"
   },
   {
-   "id": "se-499152",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
+   "id": "se-500777",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Aston Villa",
-   "away": "Leeds United"
+   "home": "iLab Basketbol",
+   "away": "Keçiören Bld"
   },
   {
    "id": "se-502161",
@@ -265,20 +265,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500777",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
+   "id": "se-499152",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "beIN CONNECT"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "iLab Basketbol",
-   "away": "Keçiören Bld"
+   "home": "Aston Villa",
+   "away": "Leeds United"
   },
   {
    "id": "se-500779",
@@ -380,22 +380,6 @@ GM_REGISTER_DAY({
    "away": "Konya BB"
   },
   {
-   "id": "se-500787",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-26T16:30:00+03:00",
-   "broadcasters": [
-    "HT Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Göztepe",
-   "away": "Büyükçekmece"
-  },
-  {
    "id": "se-500788",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -411,6 +395,22 @@ GM_REGISTER_DAY({
    "home": "İstanbul BB",
    "away": "Onikişubat Belediyespor",
    "turkish": true
+  },
+  {
+   "id": "se-500787",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-26T16:30:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "Büyükçekmece"
   },
   {
    "id": "se-499153",

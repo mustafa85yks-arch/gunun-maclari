@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T04:33:20+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-21T14:40:04+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-21T04:33:20+03:00",
+ "generatedAt": "2026-12-21T14:40:04+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -194,22 +194,6 @@ GM_REGISTER_DAY({
    "away": "Final Spor"
   },
   {
-   "id": "se-500902",
-   "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
-   "kickoff": "2026-12-27T15:00:00+03:00",
-   "broadcasters": [
-    "Buz Hokeyi TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kocaeli Akincilar",
-   "away": "Yükseliş SK"
-  },
-  {
    "id": "se-502164",
    "sport": "futbol",
    "competition": "İskoçya Premier Lig",
@@ -224,6 +208,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Hearts",
    "away": "Hibernian"
+  },
+  {
+   "id": "se-500902",
+   "sport": "buz hokeyi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi",
+   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "Buz Hokeyi TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kocaeli Akincilar",
+   "away": "Yükseliş SK"
   },
   {
    "id": "se-500899",
@@ -387,7 +387,7 @@ GM_REGISTER_DAY({
    "away": "Kocaeli Akincilar"
   },
   {
-   "id": "se-501131",
+   "id": "se-502495",
    "sport": "futbol",
    "competition": "AFC Şampiyonlar Ligi",
    "competitionId": "afc-sampiyonlar-ligi",
@@ -404,7 +404,7 @@ GM_REGISTER_DAY({
    "away": "Al Wasl"
   },
   {
-   "id": "se-502495",
+   "id": "se-501131",
    "sport": "futbol",
    "competition": "AFC Şampiyonlar Ligi",
    "competitionId": "afc-sampiyonlar-ligi",
