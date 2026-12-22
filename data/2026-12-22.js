@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T06:30:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T14:15:32+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-22",
- "generatedAt": "2026-12-22T06:30:44+03:00",
+ "generatedAt": "2026-12-22T14:15:32+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -313,6 +313,39 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502636",
+   "sport": "futbol",
+   "competition": "TFF Elit U17 Ligi",
+   "competitionId": "tff-elit-u17-ligi",
+   "kickoff": "2026-12-22T15:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe",
+   "away": "Başakşehir",
+   "turkish": true
+  },
+  {
+   "id": "se-502655",
+   "sport": "güreş",
+   "competition": "Büyükler Güreş Türkiye Şampiyonasi",
+   "competitionId": "buyukler-gures-turkiye-sampiyonasi",
+   "kickoff": "2026-12-22T15:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Ödül Töreni",
+   "turkish": true
+  },
+  {
    "id": "se-502152",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -325,7 +358,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 15"
+   "home": "D.Gurnley",
+   "away": "M.Suljovic"
   },
   {
    "id": "se-502451",
@@ -358,6 +392,22 @@ GM_REGISTER_DAY({
    "home": "Spor Toto SK",
    "away": "Gebze Bld.",
    "turkish": true
+  },
+  {
+   "id": "se-502685",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T16:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "N.Zonneveld",
+   "away": "P.Nebrida"
   },
   {
    "id": "se-500313",
@@ -425,6 +475,22 @@ GM_REGISTER_DAY({
    "away": "SCMU Craiova"
   },
   {
+   "id": "se-502686",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Noppert",
+   "away": "J.Hood"
+  },
+  {
    "id": "se-500316",
    "sport": "voleybol",
    "competition": "TVF Efeler Ligi",
@@ -440,6 +506,22 @@ GM_REGISTER_DAY({
    "home": "Sungurlu Bld.",
    "away": "Gaziantep Gençlik",
    "turkish": true
+  },
+  {
+   "id": "se-502687",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T17:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "S.Bunting",
+   "away": "L.Wenig"
   },
   {
    "id": "se-502206",
@@ -474,6 +556,21 @@ GM_REGISTER_DAY({
    "home": "İstanbul Başakşehir",
    "away": "Bursaspor",
    "turkish": true
+  },
+  {
+   "id": "se-502648",
+   "sport": "güreş",
+   "competition": "Büyükler Serbest Güreş Şampiyonasi",
+   "competitionId": "buyukler-serbest-gures-sampiyonasi",
+   "kickoff": "2026-12-22T18:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Müsabakaları"
   },
   {
    "id": "se-499680",
@@ -849,7 +946,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 16"
+   "home": "D.Van Dujvenbode",
+   "away": "R.vBarneveld"
   },
   {
    "id": "se-502445",
@@ -970,6 +1068,38 @@ GM_REGISTER_DAY({
    "title": "Kadınlar Slalom Ayak 2"
   },
   {
+   "id": "se-502659",
+   "sport": "hentbol",
+   "competition": "Fransa Hentbol Ligi",
+   "competitionId": "fransa-hentbol-ligi",
+   "kickoff": "2026-12-22T22:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nantes",
+   "away": "Limoges"
+  },
+  {
+   "id": "se-502688",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "G.Anderson",
+   "away": "M.Smith"
+  },
+  {
    "id": "se-499687",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -1001,6 +1131,39 @@ GM_REGISTER_DAY({
    ],
    "home": "Inter",
    "away": "Lazio"
+  },
+  {
+   "id": "se-502689",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-22T23:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "G.Van Veen",
+   "away": "H.Coates"
+  },
+  {
+   "id": "se-502656",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-22T23:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Sporting Lisbon",
+   "away": "Estoril"
   }
  ]
 });

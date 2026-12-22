@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T06:30:45+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T14:15:42+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-28",
- "generatedAt": "2026-12-22T06:30:45+03:00",
+ "generatedAt": "2026-12-22T14:15:42+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,6 +9,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-495045",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-28T02:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Cleveland Cavaliers",
+   "away": "Washington Wizards"
+  },
   {
    "id": "se-495046",
    "sport": "basketbol",
@@ -72,22 +88,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Sacramento Kings",
    "away": "Utah Jazz"
-  },
-  {
-   "id": "se-495045",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-28T02:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Cleveland Cavaliers",
-   "away": "Washington Wizards"
   },
   {
    "id": "se-495050",
@@ -250,6 +250,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502657",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-28T21:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 3"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Maritimo",
+   "away": "Braga"
+  },
+  {
    "id": "se-502169",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -263,6 +279,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 22"
+  },
+  {
+   "id": "se-502658",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-28T23:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Porto",
+   "away": "Nacional"
   }
  ]
 });

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T06:30:45+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T14:15:42+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-22T06:30:45+03:00",
+ "generatedAt": "2026-12-22T14:15:42+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -194,22 +194,6 @@ GM_REGISTER_DAY({
    "away": "Final Spor"
   },
   {
-   "id": "se-502164",
-   "sport": "futbol",
-   "competition": "İskoçya Premier Lig",
-   "competitionId": "iskocya-premier-lig",
-   "kickoff": "2026-12-27T15:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Hearts",
-   "away": "Hibernian"
-  },
-  {
    "id": "se-500902",
    "sport": "buz hokeyi",
    "competition": "Intercity Buz Hokeyi Süper Ligi",
@@ -224,6 +208,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Kocaeli Akincilar",
    "away": "Yükseliş SK"
+  },
+  {
+   "id": "se-502164",
+   "sport": "futbol",
+   "competition": "İskoçya Premier Lig",
+   "competitionId": "iskocya-premier-lig",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Hearts",
+   "away": "Hibernian"
   },
   {
    "id": "se-500899",
@@ -296,7 +296,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-27T17:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -387,23 +387,6 @@ GM_REGISTER_DAY({
    "away": "Kocaeli Akincilar"
   },
   {
-   "id": "se-502495",
-   "sport": "futbol",
-   "competition": "AFC Şampiyonlar Ligi",
-   "competitionId": "afc-sampiyonlar-ligi",
-   "kickoff": "2026-12-27T19:00:00+03:00",
-   "broadcasters": [
-    "Spor Smart",
-    "Smart Spor HD"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Al Nassr Riyadh",
-   "away": "Al Wasl"
-  },
-  {
    "id": "se-501131",
    "sport": "futbol",
    "competition": "AFC Şampiyonlar Ligi",
@@ -427,7 +410,8 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-27T19:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN CONNECT",
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -458,7 +442,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-27T22:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [

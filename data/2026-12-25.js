@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T06:30:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T14:15:35+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-25",
- "generatedAt": "2026-12-22T06:30:44+03:00",
+ "generatedAt": "2026-12-22T14:15:35+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -24,11 +24,13 @@ GM_REGISTER_DAY({
    "competitionId": "bsl",
    "kickoff": "2026-12-25T19:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Bahçeşehir Klj",
    "away": "Trabzonspor",
