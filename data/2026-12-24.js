@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T19:23:42+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T23:06:55+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-24",
- "generatedAt": "2026-12-22T19:23:42+03:00",
+ "generatedAt": "2026-12-22T23:06:55+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -10,7 +10,7 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-495016",
+   "id": "se-495017",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -22,8 +22,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Atlanta Hawks",
-   "away": "Detroit Pistons"
+   "home": "Orlando Magic",
+   "away": "Charlotte Hornets"
   },
   {
    "id": "se-495018",
@@ -42,7 +42,7 @@ GM_REGISTER_DAY({
    "away": "Cleveland Cavaliers"
   },
   {
-   "id": "se-495017",
+   "id": "se-495016",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -54,8 +54,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Orlando Magic",
-   "away": "Charlotte Hornets"
+   "home": "Atlanta Hawks",
+   "away": "Detroit Pistons"
   },
   {
    "id": "se-486285",
@@ -154,22 +154,6 @@ GM_REGISTER_DAY({
    "away": "Toronto Raptors"
   },
   {
-   "id": "se-495025",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-24T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Milwaukee Bucks",
-   "away": "Minnesota TW"
-  },
-  {
    "id": "se-495026",
    "sport": "basketbol",
    "competition": "NBA",
@@ -184,6 +168,22 @@ GM_REGISTER_DAY({
    ],
    "home": "NO Pelicans",
    "away": "OKC Thunder"
+  },
+  {
+   "id": "se-495025",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-24T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Milwaukee Bucks",
+   "away": "Minnesota TW"
   },
   {
    "id": "se-495027",
