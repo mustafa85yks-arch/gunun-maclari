@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T05:55:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T14:18:59+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T05:55:23+03:00",
+ "generatedAt": "2026-12-23T14:18:59+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -102,6 +102,38 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502727",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-23T14:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Mes Shahr Babak",
+   "away": "Esteghlal Khuzestan"
+  },
+  {
+   "id": "se-502728",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-23T14:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Malavan",
+   "away": "Esteghlal FC"
+  },
+  {
    "id": "se-500322",
    "sport": "voleybol",
    "competition": "TVF Erkekler 1. Lig",
@@ -149,6 +181,21 @@ GM_REGISTER_DAY({
    ],
    "home": "N.Springer",
    "away": "R.Arihara"
+  },
+  {
+   "id": "se-502715",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Trophy",
+   "competitionId": "bisikletli-kros-trophy",
+   "kickoff": "2026-12-23T15:40:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
   },
   {
    "id": "se-500319",
@@ -201,6 +248,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502729",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-23T16:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Aluminium Arak",
+   "away": "Tractor Sazi"
+  },
+  {
    "id": "se-502710",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -215,6 +278,21 @@ GM_REGISTER_DAY({
    ],
    "home": "R.Joyce",
    "away": "N.Kumar"
+  },
+  {
+   "id": "se-502716",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Trophy",
+   "competitionId": "bisikletli-kros-trophy",
+   "kickoff": "2026-12-23T16:55:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
   },
   {
    "id": "se-502212",
@@ -398,6 +476,21 @@ GM_REGISTER_DAY({
    "away": "Lokomotiv Plovdiv"
   },
   {
+   "id": "se-502717",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-23T19:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Slalom Ayak 1"
+  },
+  {
    "id": "se-499689",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -492,6 +585,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Galatasaray MCT Technic",
    "away": "BC Cibona"
+  },
+  {
+   "id": "se-502718",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-23T20:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Stal Ostrow Wielkopolski",
+   "away": "Twarde Pierniki Torun"
   },
   {
    "id": "se-500688",
@@ -833,6 +942,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Sporting CP",
    "away": "Esenler Erokspor"
+  },
+  {
+   "id": "se-502719",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-23T22:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Slalom Ayak 2"
   },
   {
    "id": "se-499695",

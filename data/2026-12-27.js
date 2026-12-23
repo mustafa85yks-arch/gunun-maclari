@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T05:55:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T14:19:12+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-23T05:55:33+03:00",
+ "generatedAt": "2026-12-23T14:19:12+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -290,6 +290,38 @@ GM_REGISTER_DAY({
    "away": "Dev Ataşehir"
   },
   {
+   "id": "se-502725",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Stal Ostrow Wielkopolski",
+   "away": "GTK Gliwice"
+  },
+  {
+   "id": "se-497792",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Süper Ligi",
+   "competitionId": "hentbol-kadinlar-super-ligi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Yalıkavak",
+   "away": "Manisa BB"
+  },
+  {
    "id": "se-499159",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -307,20 +339,20 @@ GM_REGISTER_DAY({
    "away": "Chelsea"
   },
   {
-   "id": "se-497792",
-   "sport": "hentbol",
-   "competition": "Hentbol Kadinlar Süper Ligi",
-   "competitionId": "hentbol-kadinlar-super-ligi",
-   "kickoff": "2026-12-27T17:00:00+03:00",
+   "id": "se-502767",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T17:30:00+03:00",
    "broadcasters": [
-    "THF TV Youtube"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Yalıkavak",
-   "away": "Manisa BB"
+   "home": "Tofaş",
+   "away": "Anadolu Efes"
   },
   {
    "id": "se-499645",
@@ -468,6 +500,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 20"
+  },
+  {
+   "id": "se-502726",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-27T22:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Astoria Bydgoszcz",
+   "away": "Dziki Warszawa"
   },
   {
    "id": "se-502496",
