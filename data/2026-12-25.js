@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T19:11:39+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T22:45:38+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-25",
- "generatedAt": "2026-12-23T19:11:39+03:00",
+ "generatedAt": "2026-12-23T22:45:38+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -114,22 +114,6 @@ GM_REGISTER_DAY({
    "away": "TED Kolejliler"
   },
   {
-   "id": "se-502742",
-   "sport": "basketbol",
-   "competition": "Kizlar Basketbol Gençler Ligi",
-   "competitionId": "kizlar-basketbol-gencler-ligi",
-   "kickoff": "2026-12-25T15:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Çağdaş Kolejliler",
-   "away": "OGM Orman"
-  },
-  {
    "id": "se-502741",
    "sport": "basketbol",
    "competition": "Kizlar Basketbol Gençler Ligi",
@@ -147,6 +131,22 @@ GM_REGISTER_DAY({
    "tags": [
     "derbi"
    ]
+  },
+  {
+   "id": "se-502742",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-25T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Çağdaş Kolejliler",
+   "away": "OGM Orman"
   },
   {
    "id": "se-502733",
@@ -248,29 +248,10 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-495031",
+   "id": "se-502745",
    "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-25T20:00:00+03:00",
-   "broadcasters": [
-    "Prime Video",
-    "S Sport Plus",
-    "S Sport"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "ssport.tv"
-   ],
-   "home": "New York Knicks",
-   "away": "SA Spurs"
-  },
-  {
-   "id": "se-502736",
-   "sport": "basketbol",
-   "competition": "Basketbol Gençler Ligi",
-   "competitionId": "basketbol-gencler-ligi",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
    "kickoff": "2026-12-25T20:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
@@ -279,8 +260,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Galatasaray",
-   "away": "Karşıyaka"
+   "home": "Çankaya Üni.",
+   "away": "ÇBK Mersin"
   },
   {
    "id": "se-502737",
@@ -299,10 +280,10 @@ GM_REGISTER_DAY({
    "away": "Petkimspor"
   },
   {
-   "id": "se-502745",
+   "id": "se-502736",
    "sport": "basketbol",
-   "competition": "Kizlar Basketbol Gençler Ligi",
-   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
    "kickoff": "2026-12-25T20:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
@@ -311,8 +292,27 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Çankaya Üni.",
-   "away": "ÇBK Mersin"
+   "home": "Galatasaray",
+   "away": "Karşıyaka"
+  },
+  {
+   "id": "se-495031",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-25T20:00:00+03:00",
+   "broadcasters": [
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "New York Knicks",
+   "away": "SA Spurs"
   },
   {
    "id": "se-495032",

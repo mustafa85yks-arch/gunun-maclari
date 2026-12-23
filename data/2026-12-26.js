@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T19:11:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T22:45:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-26",
- "generatedAt": "2026-12-23T19:11:48+03:00",
+ "generatedAt": "2026-12-23T22:45:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -269,6 +269,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-500774",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-26T14:00:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Gelişim",
+   "away": "TED Kolejliler"
+  },
+  {
    "id": "se-500775",
    "sport": "voleybol",
    "competition": "TVF Erkekler 2. Lig",
@@ -285,20 +301,20 @@ GM_REGISTER_DAY({
    "away": "Fenerbahçe Medicana"
   },
   {
-   "id": "se-500774",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-26T14:00:00+03:00",
+   "id": "se-500776",
+   "sport": "buz hokeyi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi",
+   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "kickoff": "2026-12-26T15:00:00+03:00",
    "broadcasters": [
-    "HT Spor"
+    "Buz Hokeyi TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Fenerbahçe Gelişim",
-   "away": "TED Kolejliler"
+   "home": "Kocaeli Akincilar",
+   "away": "Yükseliş SK"
   },
   {
    "id": "se-502755",
@@ -347,22 +363,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Kayseri Basket",
    "away": "Çankaya Üni."
-  },
-  {
-   "id": "se-500776",
-   "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
-   "kickoff": "2026-12-26T15:00:00+03:00",
-   "broadcasters": [
-    "Buz Hokeyi TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kocaeli Akincilar",
-   "away": "Yükseliş SK"
   },
   {
    "id": "se-502161",
