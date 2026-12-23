@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-22T23:06:55+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-23T04:14:53+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-24",
- "generatedAt": "2026-12-22T23:06:55+03:00",
+ "generatedAt": "2026-12-23T04:14:53+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,6 +9,38 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-502714",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-24T00:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "M.Van Gerwen",
+   "away": "K.Barry"
+  },
+  {
+   "id": "se-495016",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-24T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Atlanta Hawks",
+   "away": "Detroit Pistons"
+  },
   {
    "id": "se-495017",
    "sport": "basketbol",
@@ -40,22 +72,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Washington Wizards",
    "away": "Cleveland Cavaliers"
-  },
-  {
-   "id": "se-495016",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-24T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Atlanta Hawks",
-   "away": "Detroit Pistons"
   },
   {
    "id": "se-486285",
