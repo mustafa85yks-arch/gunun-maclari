@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T14:18:25+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T19:01:52+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-24T14:18:25+03:00",
+ "generatedAt": "2026-12-24T19:01:52+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -114,6 +114,54 @@ GM_REGISTER_DAY({
    "away": "Memphis Grizzlies"
   },
   {
+   "id": "se-503294",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T10:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Çağdaş Kolejliler",
+   "away": "ÇBK Mersin"
+  },
+  {
+   "id": "se-503293",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T10:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Adana BB",
+   "away": "Kayseri Basket"
+  },
+  {
+   "id": "se-503286",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T10:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Trabzonspor",
+   "away": "Denizli Basket"
+  },
+  {
    "id": "se-501695",
    "sport": "futbol",
    "competition": "Avustralya A Ligi",
@@ -144,6 +192,54 @@ GM_REGISTER_DAY({
    ],
    "home": "Adelaide United",
    "away": "CC Mariners"
+  },
+  {
+   "id": "se-503287",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T12:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bandırma Bordo",
+   "away": "Bursaspor"
+  },
+  {
+   "id": "se-503295",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T12:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Çankaya Üni.",
+   "away": "Galatasaray"
+  },
+  {
+   "id": "se-503296",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T12:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Botaş",
+   "away": "TED Kolejliler"
   },
   {
    "id": "se-500904",
@@ -226,6 +322,54 @@ GM_REGISTER_DAY({
    "away": "Hibernian"
   },
   {
+   "id": "se-503288",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Petkimspor",
+   "away": "Fenerbahçe Tarfin"
+  },
+  {
+   "id": "se-503289",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karşıyaka",
+   "away": "Türk Telekom"
+  },
+  {
+   "id": "se-503297",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Emlak Konut",
+   "away": "İstanbul Gençlik"
+  },
+  {
    "id": "se-500899",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -241,6 +385,22 @@ GM_REGISTER_DAY({
    "home": "Karşıyaka",
    "away": "Tofaş",
    "turkish": true
+  },
+  {
+   "id": "se-503284",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-27T15:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kerasusspor",
+   "away": "Akhisar Bel"
   },
   {
    "id": "se-502165",
@@ -290,22 +450,6 @@ GM_REGISTER_DAY({
    "away": "Dev Ataşehir"
   },
   {
-   "id": "se-502725",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-27T17:00:00+03:00",
-   "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Stal Ostrow Wielkopolski",
-   "away": "GTK Gliwice"
-  },
-  {
    "id": "se-497792",
    "sport": "hentbol",
    "competition": "Hentbol Kadinlar Süper Ligi",
@@ -320,6 +464,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Yalıkavak",
    "away": "Manisa BB"
+  },
+  {
+   "id": "se-503285",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karatay Bld.",
+   "away": "Kütahya Bld."
   },
   {
    "id": "se-499159",
@@ -339,6 +499,54 @@ GM_REGISTER_DAY({
    "away": "Chelsea"
   },
   {
+   "id": "se-502725",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Stal Ostrow Wielkopolski",
+   "away": "GTK Gliwice"
+  },
+  {
+   "id": "se-503290",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T17:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Körfez Basket",
+   "away": "Çayırova Bld."
+  },
+  {
+   "id": "se-503298",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T17:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Beşiktaş",
+   "away": "OGM Orman"
+  },
+  {
    "id": "se-502767",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -355,20 +563,21 @@ GM_REGISTER_DAY({
    "away": "Anadolu Efes"
   },
   {
-   "id": "se-499645",
+   "id": "se-500900",
    "sport": "basketbol",
-   "competition": "İtalya Basketbol Ligi",
-   "competitionId": "italya-basketbol-ligi",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
    "kickoff": "2026-12-27T18:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "beIN SPORTS 5"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Olimpia Milano",
-   "away": "Maxima Roma"
+   "home": "Bandırma Bordo",
+   "away": "Esenler Erokspor",
+   "turkish": true
   },
   {
    "id": "se-500898",
@@ -387,21 +596,20 @@ GM_REGISTER_DAY({
    "away": "Kahramanmaraş İstiklal"
   },
   {
-   "id": "se-500900",
+   "id": "se-499645",
    "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
    "kickoff": "2026-12-27T18:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "Euroleague TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Bandırma Bordo",
-   "away": "Esenler Erokspor",
-   "turkish": true
+   "home": "Olimpia Milano",
+   "away": "Maxima Roma"
   },
   {
    "id": "se-500903",
@@ -455,6 +663,54 @@ GM_REGISTER_DAY({
    "away": "Nottingham Forest"
   },
   {
+   "id": "se-503291",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T20:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Bahçeşehir Klj"
+  },
+  {
+   "id": "se-503292",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T20:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Beşiktaş",
+   "away": "Esenler Erokspor"
+  },
+  {
+   "id": "se-503299",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T20:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Turgutlu Bld.",
+   "away": "Fenerbahçe"
+  },
+  {
    "id": "se-502166",
    "sport": "amerikan futbolu",
    "competition": "NFL",
@@ -470,21 +726,20 @@ GM_REGISTER_DAY({
    "title": "NFL Red Zone"
   },
   {
-   "id": "se-499161",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
+   "id": "se-502726",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
    "kickoff": "2026-12-27T22:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 3"
+    "Polonya Basketbol Ligi Youtube"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
-   "home": "Crystal Palace",
-   "away": "Arsenal"
+   "home": "Astoria Bydgoszcz",
+   "away": "Dziki Warszawa"
   },
   {
    "id": "se-502167",
@@ -502,20 +757,21 @@ GM_REGISTER_DAY({
    "title": "Yayın 20"
   },
   {
-   "id": "se-502726",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
+   "id": "se-499161",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
    "kickoff": "2026-12-27T22:00:00+03:00",
    "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
-   "home": "Astoria Bydgoszcz",
-   "away": "Dziki Warszawa"
+   "home": "Crystal Palace",
+   "away": "Arsenal"
   },
   {
    "id": "se-502496",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T14:18:25+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T19:01:52+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-28",
- "generatedAt": "2026-12-24T14:18:25+03:00",
+ "generatedAt": "2026-12-24T19:01:52+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -26,7 +26,7 @@ GM_REGISTER_DAY({
    "away": "Washington Wizards"
   },
   {
-   "id": "se-495046",
+   "id": "se-495049",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -38,24 +38,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Miami Heat",
-   "away": "Charlotte Hornets"
-  },
-  {
-   "id": "se-495047",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-28T02:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "New York Knicks",
-   "away": "Brooklyn Nets"
+   "home": "Sacramento Kings",
+   "away": "Utah Jazz"
   },
   {
    "id": "se-495048",
@@ -74,7 +58,7 @@ GM_REGISTER_DAY({
    "away": "Milwaukee Bucks"
   },
   {
-   "id": "se-495049",
+   "id": "se-495047",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -86,8 +70,24 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Sacramento Kings",
-   "away": "Utah Jazz"
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets"
+  },
+  {
+   "id": "se-495046",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-28T02:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets"
   },
   {
    "id": "se-495050",
@@ -233,6 +233,22 @@ GM_REGISTER_DAY({
    "title": "Yayın 21"
   },
   {
+   "id": "se-503300",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-28T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Egospor",
+   "away": "Petkimspor Gelişim"
+  },
+  {
    "id": "se-500995",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -248,6 +264,22 @@ GM_REGISTER_DAY({
    "home": "Bursaspor",
    "away": "Petkimspor",
    "turkish": true
+  },
+  {
+   "id": "se-503301",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-28T19:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İlkler Şehri Uşak",
+   "away": "Türk Telekom Gelişim"
   },
   {
    "id": "se-502657",

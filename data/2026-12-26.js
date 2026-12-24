@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T14:18:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T19:01:49+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-26",
- "generatedAt": "2026-12-24T14:18:23+03:00",
+ "generatedAt": "2026-12-24T19:01:49+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -269,22 +269,6 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-500774",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-26T14:00:00+03:00",
-   "broadcasters": [
-    "HT Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Gelişim",
-   "away": "TED Kolejliler"
-  },
-  {
    "id": "se-500775",
    "sport": "voleybol",
    "competition": "TVF Erkekler 2. Lig",
@@ -299,6 +283,22 @@ GM_REGISTER_DAY({
    ],
    "home": "İstanbul Voleybol",
    "away": "Fenerbahçe Medicana"
+  },
+  {
+   "id": "se-500774",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-26T14:00:00+03:00",
+   "broadcasters": [
+    "HT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Gelişim",
+   "away": "TED Kolejliler"
   },
   {
    "id": "se-500776",
@@ -379,6 +379,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Sheffield Utd",
    "away": "Middlesbrough"
+  },
+  {
+   "id": "se-503303",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-26T15:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
   },
   {
    "id": "se-500778",
@@ -609,6 +624,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Manisa BB",
    "away": "Antalya Gençlik PB"
+  },
+  {
+   "id": "se-503304",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-26T17:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
   },
   {
    "id": "se-502756",

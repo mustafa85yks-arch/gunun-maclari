@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T14:18:15+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T19:01:39+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T14:18:15+03:00",
+ "generatedAt": "2026-12-24T19:01:39+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -42,6 +42,22 @@ GM_REGISTER_DAY({
    "away": "D.Chisnall"
   },
   {
+   "id": "se-495016",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-24T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Atlanta Hawks",
+   "away": "Detroit Pistons"
+  },
+  {
    "id": "se-495017",
    "sport": "basketbol",
    "competition": "NBA",
@@ -72,22 +88,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Washington Wizards",
    "away": "Cleveland Cavaliers"
-  },
-  {
-   "id": "se-495016",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-24T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Atlanta Hawks",
-   "away": "Detroit Pistons"
   },
   {
    "id": "se-486285",
@@ -186,22 +186,6 @@ GM_REGISTER_DAY({
    "away": "Toronto Raptors"
   },
   {
-   "id": "se-495026",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-24T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "NO Pelicans",
-   "away": "OKC Thunder"
-  },
-  {
    "id": "se-495025",
    "sport": "basketbol",
    "competition": "NBA",
@@ -216,6 +200,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Milwaukee Bucks",
    "away": "Minnesota TW"
+  },
+  {
+   "id": "se-495026",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-24T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "NO Pelicans",
+   "away": "OKC Thunder"
   },
   {
    "id": "se-495027",
@@ -299,6 +299,38 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-503312",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-24T14:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Zob Ahan Isfahan",
+   "away": "Khaybar"
+  },
+  {
+   "id": "se-503313",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-24T14:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fajr Sepasi",
+   "away": "Shams Azar"
+  },
+  {
    "id": "se-502216",
    "sport": "futbol",
    "competition": "Ziraat Türkiye Kupasi ZTK",
@@ -314,6 +346,22 @@ GM_REGISTER_DAY({
    "home": "Keçiörengücü",
    "away": "Kocaelispor",
    "turkish": true
+  },
+  {
+   "id": "se-503314",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-24T16:00:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Paykan",
+   "away": "Sepahan Isfahan"
   },
   {
    "id": "se-502217",
