@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T14:25:54+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T19:10:23+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-28",
- "generatedAt": "2026-12-25T14:25:54+03:00",
+ "generatedAt": "2026-12-25T19:10:23+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,6 +9,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-503479",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2026-12-28T00:25:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kansas Chiefs",
+   "away": "SF 49ers"
+  },
   {
    "id": "se-495045",
    "sport": "basketbol",
@@ -26,7 +42,7 @@ GM_REGISTER_DAY({
    "away": "Washington Wizards"
   },
   {
-   "id": "se-495049",
+   "id": "se-495046",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -38,24 +54,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Sacramento Kings",
-   "away": "Utah Jazz"
-  },
-  {
-   "id": "se-495048",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-28T02:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Orlando Magic",
-   "away": "Milwaukee Bucks"
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets"
   },
   {
    "id": "se-495047",
@@ -74,7 +74,7 @@ GM_REGISTER_DAY({
    "away": "Brooklyn Nets"
   },
   {
-   "id": "se-495046",
+   "id": "se-495048",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -86,8 +86,24 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Miami Heat",
-   "away": "Charlotte Hornets"
+   "home": "Orlando Magic",
+   "away": "Milwaukee Bucks"
+  },
+  {
+   "id": "se-495049",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-28T02:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sacramento Kings",
+   "away": "Utah Jazz"
   },
   {
    "id": "se-495050",

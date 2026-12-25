@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T14:25:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T19:10:14+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T14:25:43+03:00",
+ "generatedAt": "2026-12-25T19:10:14+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,10 +18,10 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-502730",
+   "id": "se-502739",
    "sport": "basketbol",
-   "competition": "Basketbol Gençler Ligi",
-   "competitionId": "basketbol-gencler-ligi",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
    "kickoff": "2026-12-25T10:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
@@ -30,8 +30,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Çayırova Bld.",
-   "away": "Trabzonspor"
+   "home": "Botaş",
+   "away": "Kayseri Basket"
   },
   {
    "id": "se-502738",
@@ -50,10 +50,10 @@ GM_REGISTER_DAY({
    "away": "Nesibe Aydın"
   },
   {
-   "id": "se-502739",
+   "id": "se-502730",
    "sport": "basketbol",
-   "competition": "Kizlar Basketbol Gençler Ligi",
-   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
    "kickoff": "2026-12-25T10:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
@@ -62,8 +62,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Botaş",
-   "away": "Kayseri Basket"
+   "home": "Çayırova Bld.",
+   "away": "Trabzonspor"
   },
   {
    "id": "se-502740",
@@ -178,6 +178,38 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Kadınlar"
+  },
+  {
+   "id": "se-503480",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-25T15:45:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Persepolis",
+   "away": "Chadormalu"
+  },
+  {
+   "id": "se-503481",
+   "sport": "futbol",
+   "competition": "İran Pro Lig",
+   "competitionId": "iran-pro-lig",
+   "kickoff": "2026-12-25T16:30:00+03:00",
+   "broadcasters": [
+    "Sorkhabi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Foolad Khuzestan",
+   "away": "Golgohar"
   },
   {
    "id": "se-503419",

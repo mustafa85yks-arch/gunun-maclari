@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T14:25:54+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T19:10:23+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-25T14:25:54+03:00",
+ "generatedAt": "2026-12-25T19:10:23+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -178,6 +178,21 @@ GM_REGISTER_DAY({
    "away": "Auckland FC"
   },
   {
+   "id": "se-503453",
+   "sport": "atletizm",
+   "competition": "TAF Büyük Atatürk Koşusu",
+   "competitionId": "taf-buyuk-ataturk-kosusu",
+   "kickoff": "2026-12-27T11:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Ankara"
+  },
+  {
    "id": "se-501696",
    "sport": "futbol",
    "competition": "Avustralya A Ligi",
@@ -274,54 +289,6 @@ GM_REGISTER_DAY({
    "away": "Xinjiang"
   },
   {
-   "id": "se-500897",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2026-12-27T15:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Konya BB",
-   "away": "Final Spor"
-  },
-  {
-   "id": "se-500902",
-   "sport": "buz hokeyi",
-   "competition": "Intercity Buz Hokeyi Süper Ligi",
-   "competitionId": "intercity-buz-hokeyi-super-ligi",
-   "kickoff": "2026-12-27T15:00:00+03:00",
-   "broadcasters": [
-    "Buz Hokeyi TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Kocaeli Akincilar",
-   "away": "Yükseliş SK"
-  },
-  {
-   "id": "se-502164",
-   "sport": "futbol",
-   "competition": "İskoçya Premier Lig",
-   "competitionId": "iskocya-premier-lig",
-   "kickoff": "2026-12-27T15:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Hearts",
-   "away": "Hibernian"
-  },
-  {
    "id": "se-503288",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -336,22 +303,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Petkimspor",
    "away": "Fenerbahçe Tarfin"
-  },
-  {
-   "id": "se-503289",
-   "sport": "basketbol",
-   "competition": "Basketbol Gençler Ligi",
-   "competitionId": "basketbol-gencler-ligi",
-   "kickoff": "2026-12-27T15:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Karşıyaka",
-   "away": "Türk Telekom"
   },
   {
    "id": "se-503297",
@@ -370,6 +321,87 @@ GM_REGISTER_DAY({
    "away": "İstanbul Gençlik"
   },
   {
+   "id": "se-503289",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karşıyaka",
+   "away": "Türk Telekom"
+  },
+  {
+   "id": "se-502164",
+   "sport": "futbol",
+   "competition": "İskoçya Premier Lig",
+   "competitionId": "iskocya-premier-lig",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Hearts",
+   "away": "Hibernian"
+  },
+  {
+   "id": "se-500902",
+   "sport": "buz hokeyi",
+   "competition": "Intercity Buz Hokeyi Süper Ligi",
+   "competitionId": "intercity-buz-hokeyi-super-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "Buz Hokeyi TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kocaeli Akincilar",
+   "away": "Yükseliş SK"
+  },
+  {
+   "id": "se-500897",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Konya BB",
+   "away": "Final Spor"
+  },
+  {
+   "id": "se-500899",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-27T15:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karşıyaka",
+   "away": "Tofaş",
+   "turkish": true
+  },
+  {
    "id": "se-502165",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -383,21 +415,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 19"
-  },
-  {
-   "id": "se-503420",
-   "sport": "bisiklet",
-   "competition": "Bisikletli Kros Dünya Kupasi",
-   "competitionId": "bisikletli-kros-dunya-kupasi",
-   "kickoff": "2026-12-27T15:30:00+03:00",
-   "broadcasters": [
-    "Eurosport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Kadınlar"
   },
   {
    "id": "se-503284",
@@ -416,21 +433,19 @@ GM_REGISTER_DAY({
    "away": "Akhisar Bel"
   },
   {
-   "id": "se-500899",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "id": "se-503420",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
    "kickoff": "2026-12-27T15:30:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "Eurosport"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Karşıyaka",
-   "away": "Tofaş",
-   "turkish": true
+   "title": "Kadınlar"
   },
   {
    "id": "se-500905",
@@ -481,37 +496,6 @@ GM_REGISTER_DAY({
    "away": "Manisa BB"
   },
   {
-   "id": "se-503421",
-   "sport": "bisiklet",
-   "competition": "Bisikletli Kros Dünya Kupasi",
-   "competitionId": "bisikletli-kros-dunya-kupasi",
-   "kickoff": "2026-12-27T17:00:00+03:00",
-   "broadcasters": [
-    "Eurosport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Erkekler"
-  },
-  {
-   "id": "se-503285",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
-   "kickoff": "2026-12-27T17:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Karatay Bld.",
-   "away": "Kütahya Bld."
-  },
-  {
    "id": "se-499159",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -545,6 +529,53 @@ GM_REGISTER_DAY({
    "away": "GTK Gliwice"
   },
   {
+   "id": "se-503285",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Karatay Bld.",
+   "away": "Kütahya Bld."
+  },
+  {
+   "id": "se-503421",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
+  },
+  {
+   "id": "se-502767",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-27T17:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Tofaş",
+   "away": "Anadolu Efes"
+  },
+  {
    "id": "se-503290",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -575,22 +606,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Beşiktaş",
    "away": "OGM Orman"
-  },
-  {
-   "id": "se-502767",
-   "sport": "basketbol",
-   "competition": "Basketbol Gençler Ligi",
-   "competitionId": "basketbol-gencler-ligi",
-   "kickoff": "2026-12-27T17:30:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Tofaş",
-   "away": "Anadolu Efes"
   },
   {
    "id": "se-500900",
@@ -742,6 +757,22 @@ GM_REGISTER_DAY({
    "away": "Fenerbahçe"
   },
   {
+   "id": "se-503478",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2026-12-27T21:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Pittsburgh Steelers",
+   "away": "Carolina Panthers"
+  },
+  {
    "id": "se-502166",
    "sport": "amerikan futbolu",
    "competition": "NFL",
@@ -755,37 +786,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "NFL Red Zone"
-  },
-  {
-   "id": "se-502726",
-   "sport": "basketbol",
-   "competition": "Polonya Basketbol Ligi",
-   "competitionId": "polonya-basketbol-ligi",
-   "kickoff": "2026-12-27T22:00:00+03:00",
-   "broadcasters": [
-    "Polonya Basketbol Ligi Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Astoria Bydgoszcz",
-   "away": "Dziki Warszawa"
-  },
-  {
-   "id": "se-502167",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
-   "kickoff": "2026-12-27T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Yayın 20"
   },
   {
    "id": "se-499161",
@@ -803,6 +803,37 @@ GM_REGISTER_DAY({
    ],
    "home": "Crystal Palace",
    "away": "Arsenal"
+  },
+  {
+   "id": "se-502167",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-27T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 20"
+  },
+  {
+   "id": "se-502726",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-27T22:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Astoria Bydgoszcz",
+   "away": "Dziki Warszawa"
   },
   {
    "id": "se-502496",
