@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T22:44:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T04:14:05+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-30",
- "generatedAt": "2026-12-24T22:44:50+03:00",
+ "generatedAt": "2026-12-25T04:14:05+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -144,7 +144,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-30T06:30:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -168,6 +170,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Brisbane Roar",
    "away": "Perth Glory"
+  },
+  {
+   "id": "se-503324",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-30T15:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 25"
   },
   {
    "id": "se-499704",
@@ -283,22 +300,6 @@ GM_REGISTER_DAY({
    "away": "BC Roma"
   },
   {
-   "id": "se-499710",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-30T22:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Basket Napoli",
-   "away": "Neptunas"
-  },
-  {
    "id": "se-499711",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -315,14 +316,44 @@ GM_REGISTER_DAY({
    "away": "Le Mans Basket"
   },
   {
+   "id": "se-503325",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-30T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 26"
+  },
+  {
+   "id": "se-499710",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-30T22:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Basket Napoli",
+   "away": "Neptunas"
+  },
+  {
    "id": "se-497539",
    "sport": "basketbol",
    "competition": "Euroleague",
    "competitionId": "euroleague",
    "kickoff": "2026-12-30T22:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -355,8 +386,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-30T22:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -452,8 +482,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-30T22:45:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -461,6 +490,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Paris",
    "away": "Kizilyildiz"
+  },
+  {
+   "id": "se-503328",
+   "sport": "futbol",
+   "competition": "İskoçya Premier Lig",
+   "competitionId": "iskocya-premier-lig",
+   "kickoff": "2026-12-30T22:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dundee United",
+   "away": "Celtic"
   },
   {
    "id": "se-499170",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T22:44:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T04:14:05+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-29",
- "generatedAt": "2026-12-24T22:44:50+03:00",
+ "generatedAt": "2026-12-25T04:14:05+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -9,6 +9,22 @@ GM_REGISTER_DAY({
   }
  ],
  "events": [
+  {
+   "id": "se-503315",
+   "sport": "basketbol",
+   "competition": "NCAA",
+   "competitionId": "ncaa",
+   "kickoff": "2026-12-29T03:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kentucky Wildcats",
+   "away": "Gardner Webb"
+  },
   {
    "id": "se-495056",
    "sport": "basketbol",
@@ -32,7 +48,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-29T04:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -40,6 +58,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Boston Celtics",
    "away": "Cleveland Cavaliers"
+  },
+  {
+   "id": "se-503316",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2026-12-29T04:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Detroit Lions",
+   "away": "NY Giants"
   },
   {
    "id": "se-495058",
@@ -106,6 +140,21 @@ GM_REGISTER_DAY({
    "away": "Melbourne United"
   },
   {
+   "id": "se-503317",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-29T15:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Yayın 23"
+  },
+  {
    "id": "se-499696",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -120,6 +169,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Türk Telekom",
    "away": "London Lions"
+  },
+  {
+   "id": "se-503320",
+   "sport": "dövüş sporları",
+   "competition": "MMA Kafes Dövüşü",
+   "competitionId": "mma-kafes-dovusu",
+   "kickoff": "2026-12-29T20:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "K.Jotko",
+   "away": "M.Muradov"
   },
   {
    "id": "se-497532",
@@ -139,23 +204,6 @@ GM_REGISTER_DAY({
    "away": "Panathinaikos"
   },
   {
-   "id": "se-497533",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-29T21:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Hapoel Tel Aviv",
-   "away": "Maccabi Fox"
-  },
-  {
    "id": "se-499697",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -170,6 +218,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Buducnost",
    "away": "Energia Trento"
+  },
+  {
+   "id": "se-503321",
+   "sport": "futbol",
+   "competition": "İngiltere Championship",
+   "competitionId": "ingiltere-championship",
+   "kickoff": "2026-12-29T21:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Wrexham",
+   "away": "Blackburn"
   },
   {
    "id": "se-499698",
@@ -204,20 +268,19 @@ GM_REGISTER_DAY({
    "away": "Bahçeşehir Klj"
   },
   {
-   "id": "se-499700",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
+   "id": "se-503322",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
    "kickoff": "2026-12-29T22:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Rostock",
-   "away": "Tortona"
+   "title": "Yayın 24"
   },
   {
    "id": "se-499701",
@@ -236,14 +299,45 @@ GM_REGISTER_DAY({
    "away": "La Laguna Tenerife"
   },
   {
+   "id": "se-499700",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-29T22:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rostock",
+   "away": "Tortona"
+  },
+  {
+   "id": "se-497533",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-29T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Hapoel Tel Aviv",
+   "away": "Maccabi Fox"
+  },
+  {
    "id": "se-497534",
    "sport": "basketbol",
    "competition": "Euroleague",
    "competitionId": "euroleague",
    "kickoff": "2026-12-29T22:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -323,8 +417,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-29T22:45:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -340,8 +433,7 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-29T23:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -365,6 +457,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Everton",
    "away": "Manchester City"
+  },
+  {
+   "id": "se-503323",
+   "sport": "futbol",
+   "competition": "İngiltere Championship",
+   "competitionId": "ingiltere-championship",
+   "kickoff": "2026-12-29T23:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Southampton",
+   "away": "West Ham"
   }
  ]
 });

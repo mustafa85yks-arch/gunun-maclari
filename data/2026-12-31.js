@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-24T22:44:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T04:14:05+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-31",
- "generatedAt": "2026-12-24T22:44:50+03:00",
+ "generatedAt": "2026-12-25T04:14:05+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -42,6 +42,22 @@ GM_REGISTER_DAY({
    "away": "Washington Wizards"
   },
   {
+   "id": "se-503344",
+   "sport": "basketbol",
+   "competition": "NCAA Amerikan Futbolu",
+   "competitionId": "ncaa-amerikan-futbolu",
+   "kickoff": "2026-12-31T03:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Utah Utes",
+   "away": "Miami"
+  },
+  {
    "id": "se-495071",
    "sport": "basketbol",
    "competition": "NBA",
@@ -64,7 +80,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-31T05:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -128,7 +146,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2026-12-31T21:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
