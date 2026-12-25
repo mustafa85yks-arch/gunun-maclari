@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T05:46:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T14:25:51+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-26",
- "generatedAt": "2026-12-25T05:46:30+03:00",
+ "generatedAt": "2026-12-25T14:25:51+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -518,7 +518,7 @@ GM_REGISTER_DAY({
    "competitionId": "efeler-ligi",
    "kickoff": "2026-12-26T16:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "tabii Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [

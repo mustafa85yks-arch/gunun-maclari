@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T05:46:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T14:25:43+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T05:46:23+03:00",
+ "generatedAt": "2026-12-25T14:25:43+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -66,6 +66,22 @@ GM_REGISTER_DAY({
    "away": "Kayseri Basket"
   },
   {
+   "id": "se-502740",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-25T12:30:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Turgutlu Bld.",
+   "away": "TED Kolejliler"
+  },
+  {
    "id": "se-502731",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -98,11 +114,11 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom"
   },
   {
-   "id": "se-502740",
+   "id": "se-502742",
    "sport": "basketbol",
    "competition": "Kizlar Basketbol Gençler Ligi",
    "competitionId": "kizlar-basketbol-gencler-ligi",
-   "kickoff": "2026-12-25T12:30:00+03:00",
+   "kickoff": "2026-12-25T15:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
    ],
@@ -110,8 +126,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Turgutlu Bld.",
-   "away": "TED Kolejliler"
+   "home": "Çağdaş Kolejliler",
+   "away": "OGM Orman"
   },
   {
    "id": "se-502741",
@@ -133,22 +149,6 @@ GM_REGISTER_DAY({
    ]
   },
   {
-   "id": "se-502742",
-   "sport": "basketbol",
-   "competition": "Kizlar Basketbol Gençler Ligi",
-   "competitionId": "kizlar-basketbol-gencler-ligi",
-   "kickoff": "2026-12-25T15:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Çağdaş Kolejliler",
-   "away": "OGM Orman"
-  },
-  {
    "id": "se-502733",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -163,6 +163,36 @@ GM_REGISTER_DAY({
    ],
    "home": "Bandırma Bordo",
    "away": "Beşiktaş"
+  },
+  {
+   "id": "se-503418",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-25T15:35:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
+  },
+  {
+   "id": "se-503419",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-25T17:05:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
   },
   {
    "id": "se-502734",
@@ -213,20 +243,19 @@ GM_REGISTER_DAY({
    "away": "Fenerbahçe"
   },
   {
-   "id": "se-502744",
-   "sport": "basketbol",
-   "competition": "Kizlar Basketbol Gençler Ligi",
-   "competitionId": "kizlar-basketbol-gencler-ligi",
-   "kickoff": "2026-12-25T19:00:00+03:00",
+   "id": "se-503441",
+   "sport": "güreş",
+   "competition": "Büyükler Serbest Güreş Şampiyonasi",
+   "competitionId": "buyukler-serbest-gures-sampiyonasi",
+   "kickoff": "2026-12-25T18:00:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Türkiye",
-   "away": "İstanbul Gençlik"
+   "title": "Final Müsabakaları"
   },
   {
    "id": "se-500769",
@@ -248,6 +277,22 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502744",
+   "sport": "basketbol",
+   "competition": "Kizlar Basketbol Gençler Ligi",
+   "competitionId": "kizlar-basketbol-gencler-ligi",
+   "kickoff": "2026-12-25T19:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türkiye",
+   "away": "İstanbul Gençlik"
+  },
+  {
    "id": "se-502745",
    "sport": "basketbol",
    "competition": "Kizlar Basketbol Gençler Ligi",
@@ -262,22 +307,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Çankaya Üni.",
    "away": "ÇBK Mersin"
-  },
-  {
-   "id": "se-502737",
-   "sport": "basketbol",
-   "competition": "Basketbol Gençler Ligi",
-   "competitionId": "basketbol-gencler-ligi",
-   "kickoff": "2026-12-25T20:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Tofaş",
-   "away": "Petkimspor"
   },
   {
    "id": "se-502736",
@@ -313,6 +342,22 @@ GM_REGISTER_DAY({
    ],
    "home": "New York Knicks",
    "away": "SA Spurs"
+  },
+  {
+   "id": "se-502737",
+   "sport": "basketbol",
+   "competition": "Basketbol Gençler Ligi",
+   "competitionId": "basketbol-gencler-ligi",
+   "kickoff": "2026-12-25T20:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Tofaş",
+   "away": "Petkimspor"
   },
   {
    "id": "se-495032",

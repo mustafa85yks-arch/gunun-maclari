@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T05:46:31+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-25T14:25:54+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-25T05:46:31+03:00",
+ "generatedAt": "2026-12-25T14:25:54+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -370,21 +370,34 @@ GM_REGISTER_DAY({
    "away": "İstanbul Gençlik"
   },
   {
-   "id": "se-500899",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "id": "se-502165",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
    "kickoff": "2026-12-27T15:30:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Karşıyaka",
-   "away": "Tofaş",
-   "turkish": true
+   "title": "Yayın 19"
+  },
+  {
+   "id": "se-503420",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-27T15:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
   },
   {
    "id": "se-503284",
@@ -403,19 +416,21 @@ GM_REGISTER_DAY({
    "away": "Akhisar Bel"
   },
   {
-   "id": "se-502165",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "id": "se-500899",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
    "kickoff": "2026-12-27T15:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "beIN SPORTS 5"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 19"
+   "home": "Karşıyaka",
+   "away": "Tofaş",
+   "turkish": true
   },
   {
    "id": "se-500905",
@@ -464,6 +479,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Yalıkavak",
    "away": "Manisa BB"
+  },
+  {
+   "id": "se-503421",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-27T17:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
   },
   {
    "id": "se-503285",
@@ -602,6 +632,7 @@ GM_REGISTER_DAY({
    "competitionId": "italya-basketbol-ligi",
    "kickoff": "2026-12-27T18:00:00+03:00",
    "broadcasters": [
+    "İtalya Basketbol Ligi Youtube",
     "Euroleague TV"
    ],
    "verification": "tek_kaynak",
