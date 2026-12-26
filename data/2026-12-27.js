@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T18:27:02+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T21:34:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-26T18:27:02+03:00",
+ "generatedAt": "2026-12-26T21:34:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -304,6 +304,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Baskonia",
    "away": "Breogan"
+  },
+  {
+   "id": "se-503559",
+   "sport": "basketbol",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
+   "kickoff": "2026-12-27T14:00:00+03:00",
+   "broadcasters": [
+    "İtalya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "BC Roma",
+   "away": "Bernardo Cantu"
   },
   {
    "id": "se-499644",
