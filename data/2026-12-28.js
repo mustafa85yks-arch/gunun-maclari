@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T05:38:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T13:53:48+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-28",
- "generatedAt": "2026-12-26T05:38:38+03:00",
+ "generatedAt": "2026-12-26T13:53:48+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -24,6 +24,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Kansas Chiefs",
    "away": "SF 49ers"
+  },
+  {
+   "id": "se-503507",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-28T01:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Littler",
+   "away": "S.Williams"
   },
   {
    "id": "se-495045",
@@ -170,22 +186,6 @@ GM_REGISTER_DAY({
    "away": "Minnesota TW"
   },
   {
-   "id": "se-495054",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-28T05:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "LA Clippers",
-   "away": "Philadelphia 76ers"
-  },
-  {
    "id": "se-495055",
    "sport": "basketbol",
    "competition": "NBA",
@@ -200,6 +200,22 @@ GM_REGISTER_DAY({
    ],
    "home": "LA Lakers",
    "away": "Memphis Grizzlies"
+  },
+  {
+   "id": "se-495054",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-28T05:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "LA Clippers",
+   "away": "Philadelphia 76ers"
   },
   {
    "id": "se-501697",
@@ -218,6 +234,36 @@ GM_REGISTER_DAY({
    "away": "Macarthur Bulls"
   },
   {
+   "id": "se-503550",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-28T11:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Dev Slalom Ayak 1"
+  },
+  {
+   "id": "se-503551",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-28T13:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler İniş"
+  },
+  {
    "id": "se-499646",
    "sport": "basketbol",
    "competition": "Çin CBA Basketbol Ligi",
@@ -234,6 +280,36 @@ GM_REGISTER_DAY({
    "away": "Liaoning"
   },
   {
+   "id": "se-503552",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-28T15:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Dev Slalom Ayak 2"
+  },
+  {
+   "id": "se-503553",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-28T15:25:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 137 Elemeleri"
+  },
+  {
    "id": "se-502168",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -246,7 +322,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 21"
+   "home": "A.Soutar",
+   "away": "N.Springer"
   },
   {
    "id": "se-503300",
@@ -263,6 +340,53 @@ GM_REGISTER_DAY({
    ],
    "home": "Egospor",
    "away": "Petkimspor Gelişim"
+  },
+  {
+   "id": "se-503554",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-28T17:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 137"
+  },
+  {
+   "id": "se-503508",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-28T17:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.Self",
+   "away": "A.Gilding"
+  },
+  {
+   "id": "se-503509",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-28T18:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "J.Hood",
+   "away": "G.Anderson"
   },
   {
    "id": "se-500995",
@@ -298,6 +422,21 @@ GM_REGISTER_DAY({
    "away": "Türk Telekom Gelişim"
   },
   {
+   "id": "se-503555",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-28T19:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 137 Elemeleri"
+  },
+  {
    "id": "se-502657",
    "sport": "futbol",
    "competition": "Portekiz Liga NOS",
@@ -326,7 +465,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 22"
+   "home": "R.Smith",
+   "away": "N.Zonneveld"
   },
   {
    "id": "se-502658",
@@ -343,6 +483,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Porto",
    "away": "Nacional"
+  },
+  {
+   "id": "se-503510",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-28T23:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Humphries",
+   "away": "R.Edhouse"
   }
  ]
 });

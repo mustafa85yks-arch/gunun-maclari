@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T05:38:36+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T13:53:46+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T05:38:36+03:00",
+ "generatedAt": "2026-12-26T13:53:46+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -149,6 +149,22 @@ GM_REGISTER_DAY({
    "away": "Newcastle Jets"
   },
   {
+   "id": "se-503523",
+   "sport": "futbol",
+   "competition": "Ampute Futbol Süper Ligi",
+   "competitionId": "ampute-futbol-super-ligi",
+   "kickoff": "2026-12-26T11:54:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Depsaş Enerji",
+   "away": "TSK Rehabilitasyon"
+  },
+  {
    "id": "se-502753",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -198,6 +214,40 @@ GM_REGISTER_DAY({
    ],
    "home": "Galatasaray",
    "away": "Adana BB"
+  },
+  {
+   "id": "se-503527",
+   "sport": "basketbol",
+   "competition": "Tekerlekli Sandalye Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-26T12:49:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Şanlıurfa BB",
+   "away": "İskenderun Engelliler",
+   "turkish": true
+  },
+  {
+   "id": "se-503528",
+   "sport": "basketbol",
+   "competition": "Tekerlekli Sandalye Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-26T12:56:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gazişehir SK",
+   "away": "İzmir BB",
+   "turkish": true
   },
   {
    "id": "se-500770",
@@ -363,6 +413,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Kayseri Basket",
    "away": "Çankaya Üni."
+  },
+  {
+   "id": "se-503526",
+   "sport": "güreş",
+   "competition": "Büyükler Serbest Güreş Şampiyonasi",
+   "competitionId": "buyukler-serbest-gures-sampiyonasi",
+   "kickoff": "2026-12-26T15:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Müsabakaları"
   },
   {
    "id": "se-499152",

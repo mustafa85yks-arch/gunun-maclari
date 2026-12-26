@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T05:38:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-26T13:53:48+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-26T05:38:38+03:00",
+ "generatedAt": "2026-12-26T13:53:48+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -464,7 +464,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 19"
+   "home": "A.Gawlas",
+   "away": "J.Wattimena"
   },
   {
    "id": "se-503284",
@@ -610,6 +611,22 @@ GM_REGISTER_DAY({
    "title": "Erkekler"
   },
   {
+   "id": "se-503504",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-27T17:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "C.Dekker",
+   "away": "K.Doets"
+  },
+  {
    "id": "se-502767",
    "sport": "basketbol",
    "competition": "Basketbol Gençler Ligi",
@@ -722,6 +739,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Buz Adamlar GSK",
    "away": "Kocaeli Akincilar"
+  },
+  {
+   "id": "se-503505",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-27T18:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "C.Rydz",
+   "away": "R.Cross"
   },
   {
    "id": "se-501131",
@@ -884,7 +917,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 20"
+   "home": "M.Schindler",
+   "away": "K.Ratajski"
   },
   {
    "id": "se-502726",
@@ -937,6 +971,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Houston Rockets",
    "away": "OKC Thunder"
+  },
+  {
+   "id": "se-503506",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-27T23:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "B.Greaves",
+   "away": "J.Drayton"
   }
  ]
 });
