@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-27T04:54:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-27T14:02:13+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T04:54:50+03:00",
+ "generatedAt": "2026-12-27T14:02:13+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -257,6 +257,71 @@ GM_REGISTER_DAY({
    "away": "TED Kolejliler"
   },
   {
+   "id": "se-503578",
+   "sport": "futbol",
+   "competition": "Ampute Futbol Süper Ligi",
+   "competitionId": "ampute-futbol-super-ligi",
+   "kickoff": "2026-12-27T12:50:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Şahinbey",
+   "away": "Pendik Engelliler"
+  },
+  {
+   "id": "se-503579",
+   "sport": "futbol",
+   "competition": "Ampute Futbol Süper Ligi",
+   "competitionId": "ampute-futbol-super-ligi",
+   "kickoff": "2026-12-27T12:53:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Batıkent Ampute",
+   "away": "Trabzon BB Ampute"
+  },
+  {
+   "id": "se-503580",
+   "sport": "futbol",
+   "competition": "Ampute Futbol Süper Ligi",
+   "competitionId": "ampute-futbol-super-ligi",
+   "kickoff": "2026-12-27T12:54:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sakarya Bedensel Engelliler",
+   "away": "Sıfır Atık Ampute"
+  },
+  {
+   "id": "se-503577",
+   "sport": "basketbol",
+   "competition": "Tekerlekli Sandalye Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2026-12-27T12:57:00+03:00",
+   "broadcasters": [
+    "Bedensel Engelliler Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Pamukkale Bld.",
+   "away": "Beşiktaş Viennalife",
+   "turkish": true
+  },
+  {
    "id": "se-500904",
    "sport": "voleybol",
    "competition": "TVF Erkekler 1. Lig",
@@ -449,6 +514,21 @@ GM_REGISTER_DAY({
    ],
    "home": "La Laguna Tenerife",
    "away": "Bilbao Basket"
+  },
+  {
+   "id": "se-503563",
+   "sport": "güreş",
+   "competition": "Büyükler Serbest Güreş Şampiyonasi",
+   "competitionId": "buyukler-serbest-gures-sampiyonasi",
+   "kickoff": "2026-12-27T15:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Final Müsabakaları"
   },
   {
    "id": "se-500899",
@@ -980,10 +1060,9 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "ssport.tv"
+    "sporekrani.com"
    ],
    "home": "Houston Rockets",
    "away": "OKC Thunder"
