@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-27T03:35:35+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-27T04:54:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-28",
- "generatedAt": "2026-12-27T03:35:35+03:00",
+ "generatedAt": "2026-12-27T04:54:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -328,8 +328,8 @@ GM_REGISTER_DAY({
   {
    "id": "se-503300",
    "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
+   "competition": "Basketbol 2. Ligi  Basketbolyayınları",
+   "competitionId": "basketbol-2-ligi-basketbolyayinlari",
    "kickoff": "2026-12-28T16:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
