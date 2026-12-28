@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T03:56:13+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:30+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-04",
- "generatedAt": "2026-12-28T03:56:13+03:00",
+ "generatedAt": "2026-12-28T05:23:30+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
