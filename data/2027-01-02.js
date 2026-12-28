@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:29+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T15:55:42+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-02",
- "generatedAt": "2026-12-28T05:23:29+03:00",
+ "generatedAt": "2026-12-28T15:55:42+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2027-01-02"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -100,9 +108,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Houston Rockets",
    "away": "Dallas Mavericks"
@@ -212,31 +221,16 @@ GM_REGISTER_DAY({
    "competitionId": "bsl",
    "kickoff": "2027-01-02T13:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Esenler Erokspor",
    "away": "Denizli Basket",
-   "turkish": true
-  },
-  {
-   "id": "se-501617",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
-   "kickoff": "2027-01-02T14:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Vakifbank",
-   "away": "Göztepe",
    "turkish": true
   },
   {
@@ -254,6 +248,23 @@ GM_REGISTER_DAY({
    ],
    "home": "Doğu Akademi",
    "away": "Gölcük Bld."
+  },
+  {
+   "id": "se-501617",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
+   "kickoff": "2027-01-02T14:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Vakifbank",
+   "away": "Göztepe",
+   "turkish": true
   },
   {
    "id": "se-503087",
@@ -298,7 +309,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T15:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -459,7 +470,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -475,7 +486,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -491,7 +502,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -507,7 +518,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -523,7 +534,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T18:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -689,7 +700,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-02T20:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -786,7 +797,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-02T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -802,7 +813,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-02T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -818,7 +829,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-02T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -834,7 +845,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-02T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -858,6 +869,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Granada",
    "away": "Almeria"
+  },
+  {
+   "id": "se-503658",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2027-01-02T23:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Sporting Lisbon",
+   "away": "Santa Clara"
   }
  ]
 });

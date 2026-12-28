@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:27+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T15:55:24+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T05:23:27+03:00",
+ "generatedAt": "2026-12-28T15:55:24+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -194,22 +194,6 @@ GM_REGISTER_DAY({
    "away": "Minnesota TW"
   },
   {
-   "id": "se-495055",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-28T05:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "LA Lakers",
-   "away": "Memphis Grizzlies"
-  },
-  {
    "id": "se-495054",
    "sport": "basketbol",
    "competition": "NBA",
@@ -224,6 +208,22 @@ GM_REGISTER_DAY({
    ],
    "home": "LA Clippers",
    "away": "Philadelphia 76ers"
+  },
+  {
+   "id": "se-495055",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-28T05:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "LA Lakers",
+   "away": "Memphis Grizzlies"
   },
   {
    "id": "se-501697",
@@ -397,6 +397,22 @@ GM_REGISTER_DAY({
    "away": "G.Anderson"
   },
   {
+   "id": "se-503301",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2026-12-28T19:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "İlkler Şehri Uşak",
+   "away": "Türk Telekom Gelişim"
+  },
+  {
    "id": "se-500995",
    "sport": "basketbol",
    "competition": "Basketbol Süper Ligi",
@@ -412,22 +428,6 @@ GM_REGISTER_DAY({
    "home": "Bursaspor",
    "away": "Petkimspor",
    "turkish": true
-  },
-  {
-   "id": "se-503301",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
-   "kickoff": "2026-12-28T19:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "İlkler Şehri Uşak",
-   "away": "Türk Telekom Gelişim"
   },
   {
    "id": "se-503555",

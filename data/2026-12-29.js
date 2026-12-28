@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:27+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T15:55:28+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-29",
- "generatedAt": "2026-12-28T05:23:27+03:00",
+ "generatedAt": "2026-12-28T15:55:28+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2026-12-29"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -44,7 +52,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-495056",
    "sport": "basketbol",
-   "competition": "NBA  NBAmaçları",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2026-12-29T03:30:00+03:00",
    "broadcasters": [
@@ -68,9 +76,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Boston Celtics",
    "away": "Cleveland Cavaliers"
@@ -106,6 +115,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Phoenix Suns",
    "away": "GS Warriors"
+  },
+  {
+   "id": "se-503659",
+   "sport": "basketbol",
+   "competition": "NBA G-League",
+   "competitionId": "nba",
+   "kickoff": "2026-12-29T06:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "San Diego Clippers",
+   "away": "Coachella Valley Lakers"
   },
   {
    "id": "se-495059",
@@ -156,6 +181,51 @@ GM_REGISTER_DAY({
    "away": "Melbourne United"
   },
   {
+   "id": "se-503632",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-29T11:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Slalom Ayak 1"
+  },
+  {
+   "id": "se-503633",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-29T13:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Super G"
+  },
+  {
+   "id": "se-503634",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2026-12-29T15:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Slalom Ayak 2"
+  },
+  {
    "id": "se-503317",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -172,6 +242,36 @@ GM_REGISTER_DAY({
    "away": "M. L.Leung"
   },
   {
+   "id": "se-503635",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-29T15:30:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
+  },
+  {
+   "id": "se-503636",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2026-12-29T17:00:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
+  },
+  {
    "id": "se-503512",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -186,6 +286,21 @@ GM_REGISTER_DAY({
    ],
    "home": "M.Hopp",
    "away": "D.Chisnall"
+  },
+  {
+   "id": "se-503637",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-29T18:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 137"
   },
   {
    "id": "se-503513",
@@ -245,9 +360,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Fenerbahçe Tarfin",
    "away": "Panathinaikos"
@@ -317,6 +433,22 @@ GM_REGISTER_DAY({
    "away": "Bahçeşehir Klj"
   },
   {
+   "id": "se-499700",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-29T22:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Rostock",
+   "away": "Tortona"
+  },
+  {
    "id": "se-503322",
    "sport": "dart",
    "competition": "PDC Dünya Dart Şampiyonasi",
@@ -349,22 +481,6 @@ GM_REGISTER_DAY({
    "away": "La Laguna Tenerife"
   },
   {
-   "id": "se-499700",
-   "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-29T22:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Rostock",
-   "away": "Tortona"
-  },
-  {
    "id": "se-497533",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -379,22 +495,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Hapoel Tel Aviv",
    "away": "Maccabi Fox"
-  },
-  {
-   "id": "se-503514",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
-   "kickoff": "2026-12-29T22:15:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "M.Van Gerwen",
-   "away": "R.Joyce"
   },
   {
    "id": "se-497534",
@@ -419,11 +519,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-29T22:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Hull City",
    "away": "Leeds United"
@@ -435,11 +536,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-29T22:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Tottenham",
    "away": "Brighton"
@@ -515,11 +617,12 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2026-12-29T23:15:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Everton",
    "away": "Manchester City"
@@ -539,6 +642,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Southampton",
    "away": "West Ham"
+  },
+  {
+   "id": "se-503657",
+   "sport": "futbol",
+   "competition": "Portekiz Liga NOS",
+   "competitionId": "portekiz-liga-nos",
+   "kickoff": "2026-12-29T23:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Benfica",
+   "away": "Sporting Lisbon"
   }
  ]
 });

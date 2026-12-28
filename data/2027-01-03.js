@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T15:55:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2026-12-28T05:23:30+03:00",
+ "generatedAt": "2026-12-28T15:55:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -396,6 +396,22 @@ GM_REGISTER_DAY({
    "away": "Sevilla"
   },
   {
+   "id": "se-501768",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
+   "kickoff": "2027-01-03T16:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Maliye Voleybol",
+   "away": "Seydişehir Bld."
+  },
+  {
    "id": "se-501766",
    "sport": "hentbol",
    "competition": "Hentbol Kadinlar Süper Ligi",
@@ -410,22 +426,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Üsküdar Bld.",
    "away": "Göztepe"
-  },
-  {
-   "id": "se-501749",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2027-01-03T16:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Final Spor",
-   "away": "iLab Basketbol"
   },
   {
    "id": "se-501622",
@@ -445,20 +445,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-501768",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
+   "id": "se-501749",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Maliye Voleybol",
-   "away": "Seydişehir Bld."
+   "home": "Final Spor",
+   "away": "iLab Basketbol"
   },
   {
    "id": "se-501750",
@@ -493,6 +493,38 @@ GM_REGISTER_DAY({
    "away": "Balıkesir BB"
   },
   {
+   "id": "se-503054",
+   "sport": "futbol",
+   "competition": "Fransa Ligue 1",
+   "competitionId": "ligue-1",
+   "kickoff": "2027-01-03T17:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Le Mans",
+   "away": "Lyon"
+  },
+  {
+   "id": "se-503093",
+   "sport": "futbol",
+   "competition": "İtalya Serie A",
+   "competitionId": "serie-a",
+   "kickoff": "2027-01-03T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Como",
+   "away": "Lecce"
+  },
+  {
    "id": "se-503094",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -515,7 +547,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-03T17:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -523,38 +555,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Chelsea",
    "away": "Newcastle"
-  },
-  {
-   "id": "se-503093",
-   "sport": "futbol",
-   "competition": "İtalya Serie A",
-   "competitionId": "serie-a",
-   "kickoff": "2027-01-03T17:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Como",
-   "away": "Lecce"
-  },
-  {
-   "id": "se-503054",
-   "sport": "futbol",
-   "competition": "Fransa Ligue 1",
-   "competitionId": "ligue-1",
-   "kickoff": "2027-01-03T17:00:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Le Mans",
-   "away": "Lyon"
   },
   {
    "id": "se-501760",
@@ -622,6 +622,22 @@ GM_REGISTER_DAY({
    "away": "Getafe"
   },
   {
+   "id": "se-502821",
+   "sport": "basketbol",
+   "competition": "Fransa Basketbol Ligi LNB",
+   "competitionId": "fransa-basketbol-ligi-lnb",
+   "kickoff": "2027-01-03T19:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nancy",
+   "away": "JL Bourg"
+  },
+  {
    "id": "se-501620",
    "sport": "voleybol",
    "competition": "TVF Sultanlar Ligi",
@@ -637,22 +653,6 @@ GM_REGISTER_DAY({
    "home": "Aras Kargo",
    "away": "Eczacibasi",
    "turkish": true
-  },
-  {
-   "id": "se-502821",
-   "sport": "basketbol",
-   "competition": "Fransa Basketbol Ligi LNB",
-   "competitionId": "fransa-basketbol-ligi-lnb",
-   "kickoff": "2027-01-03T19:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Nancy",
-   "away": "JL Bourg"
   },
   {
    "id": "se-501776",
@@ -677,7 +677,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-03T19:15:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -693,7 +693,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-03T19:15:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -709,7 +709,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-03T19:30:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -820,7 +820,7 @@ GM_REGISTER_DAY({
    "competitionId": "ligue-1",
    "kickoff": "2027-01-03T22:45:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 4"
    ],
    "verification": "tek_kaynak",
    "sources": [

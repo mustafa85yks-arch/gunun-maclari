@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:28+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T15:55:37+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-28T05:23:28+03:00",
+ "generatedAt": "2026-12-28T15:55:37+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -175,7 +175,8 @@ GM_REGISTER_DAY({
    "competitionId": "bsl",
    "kickoff": "2027-01-01T19:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "beIN SPORTS 5",
+    "beIN SPORTS HABER"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -255,7 +256,7 @@ GM_REGISTER_DAY({
    "competitionId": "premier-league",
    "kickoff": "2027-01-01T23:00:00+03:00",
    "broadcasters": [
-    "beIN CONNECT"
+    "beIN SPORTS 3"
    ],
    "verification": "tek_kaynak",
    "sources": [

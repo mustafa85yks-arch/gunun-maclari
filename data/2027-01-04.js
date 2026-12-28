@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T05:23:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T15:55:45+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-04",
- "generatedAt": "2026-12-28T05:23:30+03:00",
+ "generatedAt": "2026-12-28T15:55:45+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -186,6 +186,38 @@ GM_REGISTER_DAY({
    ],
    "home": "Leganes",
    "away": "Celta Vigo B"
+  },
+  {
+   "id": "se-503655",
+   "sport": "futbol",
+   "competition": "Fransa Ligue 2",
+   "competitionId": "fransa-ligue-2",
+   "kickoff": "2027-01-04T22:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 3"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Metz",
+   "away": "Nancy"
+  },
+  {
+   "id": "se-503656",
+   "sport": "futbol",
+   "competition": "Fransa Ligue 2",
+   "competitionId": "fransa-ligue-2",
+   "kickoff": "2027-01-04T22:45:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Annecy",
+   "away": "St. Etienne"
   },
   {
    "id": "se-502912",
