@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T22:39:22+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T02:36:08+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-30",
- "generatedAt": "2026-12-28T22:39:22+03:00",
+ "generatedAt": "2026-12-29T02:36:08+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,22 +18,6 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-495061",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-30T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Charlotte Hornets",
-   "away": "Orlando Magic"
-  },
-  {
    "id": "se-495060",
    "sport": "basketbol",
    "competition": "NBA",
@@ -48,6 +32,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Atlanta Hawks",
    "away": "Chicago Bulls"
+  },
+  {
+   "id": "se-495061",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-30T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Charlotte Hornets",
+   "away": "Orlando Magic"
   },
   {
    "id": "se-495062",
@@ -84,7 +84,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-495064",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  BasketbolOyna",
    "competitionId": "nba",
    "kickoff": "2026-12-30T04:00:00+03:00",
    "broadcasters": [
@@ -196,20 +196,20 @@ GM_REGISTER_DAY({
    "title": "Yayın 25"
   },
   {
-   "id": "se-499704",
+   "id": "se-499706",
    "sport": "basketbol",
    "competition": "Eurocup",
    "competitionId": "eurocup",
    "kickoff": "2026-12-30T20:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TRT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Cluj Napoca",
-   "away": "Skyliners Frankfurt"
+   "home": "Tofaş",
+   "away": "Slask Wroclaw"
   },
   {
    "id": "se-499705",
@@ -228,7 +228,7 @@ GM_REGISTER_DAY({
    "away": "SP Burgos"
   },
   {
-   "id": "se-499706",
+   "id": "se-499704",
    "sport": "basketbol",
    "competition": "Eurocup",
    "competitionId": "eurocup",
@@ -240,8 +240,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Tofaş",
-   "away": "Slask Wroclaw"
+   "home": "Cluj Napoca",
+   "away": "Skyliners Frankfurt"
   },
   {
    "id": "se-497537",
@@ -310,20 +310,22 @@ GM_REGISTER_DAY({
    "away": "BC Roma"
   },
   {
-   "id": "se-499711",
+   "id": "se-497538",
    "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
    "kickoff": "2026-12-30T22:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "S Sport Plus",
+    "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
-   "home": "Hapoel Jerusalem",
-   "away": "Le Mans Basket"
+   "home": "Bayern Münih",
+   "away": "Beşiktaş Fuzul"
   },
   {
    "id": "se-503325",
@@ -339,6 +341,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Yayın 26"
+  },
+  {
+   "id": "se-499711",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-30T22:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Hapoel Jerusalem",
+   "away": "Le Mans Basket"
   },
   {
    "id": "se-499710",
@@ -371,24 +389,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Asvel Villeurbanne",
    "away": "Olympiakos"
-  },
-  {
-   "id": "se-497538",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-30T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "ssport.tv"
-   ],
-   "home": "Bayern Münih",
-   "away": "Beşiktaş Fuzul"
   },
   {
    "id": "se-497540",
@@ -447,9 +447,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Fulham",
    "away": "Arsenal"
@@ -494,11 +495,13 @@ GM_REGISTER_DAY({
    "competitionId": "euroleague",
    "kickoff": "2026-12-30T22:45:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Paris",
    "away": "Kizilyildiz"

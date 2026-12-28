@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T22:39:22+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T02:36:08+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-31",
- "generatedAt": "2026-12-28T22:39:22+03:00",
+ "generatedAt": "2026-12-29T02:36:08+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -34,22 +34,6 @@ GM_REGISTER_DAY({
    "away": "NO Pelicans"
   },
   {
-   "id": "se-495070",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-31T03:30:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Toronto Raptors",
-   "away": "Washington Wizards"
-  },
-  {
    "id": "se-503344",
    "sport": "basketbol",
    "competition": "NCAA Amerikan Futbolu",
@@ -64,6 +48,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Utah Utes",
    "away": "Miami"
+  },
+  {
+   "id": "se-495070",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-31T03:30:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards"
   },
   {
    "id": "se-495071",

@@ -1,11 +1,19 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T22:39:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T02:36:22+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2026-12-28T22:39:33+03:00",
+ "generatedAt": "2026-12-29T02:36:22+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2027-01-03"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
@@ -42,20 +50,20 @@ GM_REGISTER_DAY({
    "away": "Florida Gators"
   },
   {
-   "id": "se-503360",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2027-01-03T03:00:00+03:00",
+   "id": "se-503770",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T02:30:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "beIN SPORTS MAX 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "NO Pelicans",
-   "away": "Miami Heat"
+   "home": "A.Blockx",
+   "away": "T.Etcheverry"
   },
   {
    "id": "se-503359",
@@ -72,6 +80,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Indiana Pacers",
    "away": "Minnesota TW"
+  },
+  {
+   "id": "se-503360",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2027-01-03T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "NO Pelicans",
+   "away": "Miami Heat"
   },
   {
    "id": "se-503361",
@@ -138,6 +162,22 @@ GM_REGISTER_DAY({
    "away": "Brooklyn Nets"
   },
   {
+   "id": "se-503771",
+   "sport": "tenis",
+   "competition": "WTA United Cup",
+   "competitionId": "wta",
+   "kickoff": "2027-01-03T04:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "E.Mertens",
+   "away": "S.Sierra"
+  },
+  {
    "id": "se-503365",
    "sport": "basketbol",
    "competition": "NBA",
@@ -152,6 +192,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Phoenix Suns",
    "away": "Sacramento Kings"
+  },
+  {
+   "id": "se-503773",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T05:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Y.Hanfmann",
+   "away": "J.Kym"
   },
   {
    "id": "se-503366",
@@ -170,6 +226,37 @@ GM_REGISTER_DAY({
    "away": "Boston Celtics"
   },
   {
+   "id": "se-503772",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T06:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler"
+  },
+  {
+   "id": "se-503774",
+   "sport": "tenis",
+   "competition": "WTA United Cup",
+   "competitionId": "wta",
+   "kickoff": "2027-01-03T07:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "T.Korpatsch",
+   "away": "B.Bencic"
+  },
+  {
    "id": "se-501762",
    "sport": "futbol",
    "competition": "Avustralya A Ligi",
@@ -184,6 +271,101 @@ GM_REGISTER_DAY({
    ],
    "home": "Melbourne Victory",
    "away": "Perth Glory"
+  },
+  {
+   "id": "se-503775",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T09:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler"
+  },
+  {
+   "id": "se-503776",
+   "sport": "tenis",
+   "competition": "WTA United Cup",
+   "competitionId": "wta",
+   "kickoff": "2027-01-03T09:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "T.Gibson",
+   "away": "E.Raducanu"
+  },
+  {
+   "id": "se-503777",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T11:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Hijikata",
+   "away": "A.Fery"
+  },
+  {
+   "id": "se-503779",
+   "sport": "tenis",
+   "competition": "WTA United Cup",
+   "competitionId": "wta",
+   "kickoff": "2027-01-03T12:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "V.Mboko",
+   "away": "E.Cocciaretto"
+  },
+  {
+   "id": "se-501770",
+   "sport": "voleybol",
+   "competition": "TVF Kadinlar 1. Lig",
+   "competitionId": "tvf-kadinlar-1-lig",
+   "kickoff": "2027-01-03T13:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe Medicana",
+   "away": "Denizli BB"
+  },
+  {
+   "id": "se-501767",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
+   "kickoff": "2027-01-03T13:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Başkent Beşiktaşlılar",
+   "away": "Çankırı Birlik Spor"
   },
   {
    "id": "se-501753",
@@ -203,52 +385,19 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-501767",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
-   "kickoff": "2027-01-03T13:00:00+03:00",
+   "id": "se-503778",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T13:30:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "beIN SPORTS MAX 2"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Başkent Beşiktaşlılar",
-   "away": "Çankırı Birlik Spor"
-  },
-  {
-   "id": "se-501770",
-   "sport": "voleybol",
-   "competition": "TVF Kadinlar 1. Lig",
-   "competitionId": "tvf-kadinlar-1-lig",
-   "kickoff": "2027-01-03T13:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Fenerbahçe Medicana",
-   "away": "Denizli BB"
-  },
-  {
-   "id": "se-502819",
-   "sport": "basketbol",
-   "competition": "İtalya Basketbol Ligi",
-   "competitionId": "italya-basketbol-ligi",
-   "kickoff": "2027-01-03T14:00:00+03:00",
-   "broadcasters": [
-    "Euroleague TV"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Basket Napoli",
-   "away": "Virtus Bologna"
+   "title": "Karışık Çiftler"
   },
   {
    "id": "se-501763",
@@ -267,17 +416,51 @@ GM_REGISTER_DAY({
    "away": "Yalıkavak"
   },
   {
+   "id": "se-502819",
+   "sport": "basketbol",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
+   "kickoff": "2027-01-03T14:00:00+03:00",
+   "broadcasters": [
+    "Euroleague TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Basket Napoli",
+   "away": "Virtus Bologna"
+  },
+  {
+   "id": "se-503780",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T14:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "F.Auger Aliassime",
+   "away": "F.Cobolli"
+  },
+  {
    "id": "se-503092",
    "sport": "futbol",
    "competition": "İtalya Serie A",
    "competitionId": "serie-a",
    "kickoff": "2027-01-03T14:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Inter",
    "away": "Sassuolo"
@@ -299,22 +482,6 @@ GM_REGISTER_DAY({
    "away": "Sichuan"
   },
   {
-   "id": "se-501748",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2027-01-03T15:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Gaziantep Basket",
-   "away": "Keçiören Bld"
-  },
-  {
    "id": "se-501764",
    "sport": "hentbol",
    "competition": "Hentbol Kadinlar Süper Ligi",
@@ -329,6 +496,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Manisa BB",
    "away": "Odunpazari"
+  },
+  {
+   "id": "se-503341",
+   "sport": "futbol",
+   "competition": "İskoçya Premier Lig",
+   "competitionId": "iskocya-premier-lig",
+   "kickoff": "2027-01-03T15:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Glasgow Rangers",
+   "away": "Celtic"
   },
   {
    "id": "se-501765",
@@ -347,20 +530,20 @@ GM_REGISTER_DAY({
    "away": "Bursa BB"
   },
   {
-   "id": "se-503341",
-   "sport": "futbol",
-   "competition": "İskoçya Premier Lig",
-   "competitionId": "iskocya-premier-lig",
+   "id": "se-501748",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
    "kickoff": "2027-01-03T15:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Glasgow Rangers",
-   "away": "Celtic"
+   "home": "Gaziantep Basket",
+   "away": "Keçiören Bld"
   },
   {
    "id": "se-501754",
@@ -380,36 +563,54 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-501622",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
+   "kickoff": "2027-01-03T16:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nilüfer Bld.",
+   "away": "Galatasaray Daikin",
+   "turkish": true
+  },
+  {
+   "id": "se-503781",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-03T16:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler"
+  },
+  {
    "id": "se-502907",
    "sport": "futbol",
    "competition": "İspanya La Liga",
    "competitionId": "la-liga",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Villarreal",
    "away": "Sevilla"
-  },
-  {
-   "id": "se-501768",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
-   "kickoff": "2027-01-03T16:00:00+03:00",
-   "broadcasters": [
-    "TVF Voleybol TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Maliye Voleybol",
-   "away": "Seydişehir Bld."
   },
   {
    "id": "se-501766",
@@ -428,21 +629,20 @@ GM_REGISTER_DAY({
    "away": "Göztepe"
   },
   {
-   "id": "se-501622",
+   "id": "se-501768",
    "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Nilüfer Bld.",
-   "away": "Galatasaray Daikin",
-   "turkish": true
+   "home": "Maliye Voleybol",
+   "away": "Seydişehir Bld."
   },
   {
    "id": "se-501749",
@@ -501,9 +701,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Le Mans",
    "away": "Lyon"
@@ -515,11 +716,13 @@ GM_REGISTER_DAY({
    "competitionId": "serie-a",
    "kickoff": "2027-01-03T17:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Como",
    "away": "Lecce"
@@ -549,9 +752,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Chelsea",
    "away": "Newcastle"
@@ -612,11 +816,13 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2027-01-03T18:15:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Real Madrid",
    "away": "Getafe"
@@ -679,9 +885,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Lille",
    "away": "Strasbourg"
@@ -711,9 +918,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Manchester City",
    "away": "Tottenham"
@@ -725,11 +933,13 @@ GM_REGISTER_DAY({
    "competitionId": "serie-a",
    "kickoff": "2027-01-03T20:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Parma",
    "away": "Napoli"
@@ -757,11 +967,13 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2027-01-03T20:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Racing Santander",
    "away": "Athletic Bilbao"
@@ -814,6 +1026,22 @@ GM_REGISTER_DAY({
    "title": "NFL Red Zone"
   },
   {
+   "id": "se-503750",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2027-01-03T21:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Carolina Panthers",
+   "away": "Seattle Seahawks"
+  },
+  {
    "id": "se-503057",
    "sport": "futbol",
    "competition": "Fransa Ligue 1",
@@ -822,9 +1050,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 4"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Lens",
    "away": "PSG"
@@ -836,11 +1065,13 @@ GM_REGISTER_DAY({
    "competitionId": "serie-a",
    "kickoff": "2027-01-03T22:45:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Bologna",
    "away": "Juventus"
@@ -852,11 +1083,13 @@ GM_REGISTER_DAY({
    "competitionId": "la-liga",
    "kickoff": "2027-01-03T23:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Celta Vigo",
    "away": "Deportivo"

@@ -1,14 +1,38 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T22:39:33+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T02:36:22+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-04",
- "generatedAt": "2026-12-28T22:39:33+03:00",
+ "generatedAt": "2026-12-29T02:36:22+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
    "url": "https://www.sporekrani.com/home/day/2027-01-04"
+  },
+  {
+   "name": "ssport.tv",
+   "url": "https://www.ssport.tv/yayin-akisi"
+  },
+  {
+   "name": "beinsports.com.tr",
+   "url": "https://www.beinsports.com.tr/yayin-akisi"
   }
  ],
  "events": [
+  {
+   "id": "se-503751",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2027-01-04T00:25:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Chicago Bears",
+   "away": "Detroit Lions"
+  },
   {
    "id": "se-503367",
    "sport": "basketbol",
@@ -68,9 +92,10 @@ GM_REGISTER_DAY({
     "S Sport Plus",
     "S Sport"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Houston Rockets",
    "away": "Cleveland Cavaliers"

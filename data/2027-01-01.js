@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-28T22:39:24+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T02:36:12+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-28T22:39:24+03:00",
+ "generatedAt": "2026-12-29T02:36:12+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -98,6 +98,22 @@ GM_REGISTER_DAY({
    "away": "New York Knicks"
   },
   {
+   "id": "se-503752",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-01T05:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Prizmic",
+   "away": "A.Shevchenko"
+  },
+  {
    "id": "se-501702",
    "sport": "futbol",
    "competition": "Avustralya A Ligi",
@@ -112,6 +128,37 @@ GM_REGISTER_DAY({
    ],
    "home": "Auckland FC",
    "away": "Adelaide United"
+  },
+  {
+   "id": "se-503753",
+   "sport": "tenis",
+   "competition": "WTA United Cup",
+   "competitionId": "wta",
+   "kickoff": "2027-01-01T07:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "D.Vekic",
+   "away": "Y.Putintseva"
+  },
+  {
+   "id": "se-503754",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-01T09:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler"
   },
   {
    "id": "se-501703",
@@ -130,19 +177,36 @@ GM_REGISTER_DAY({
    "away": "Macarthur Bulls"
   },
   {
-   "id": "se-503330",
-   "sport": "dart",
-   "competition": "PDC Dünya Dart Şampiyonasi",
-   "competitionId": "pdc-dunya-dart-sampiyonasi",
-   "kickoff": "2027-01-01T15:30:00+03:00",
+   "id": "se-503755",
+   "sport": "tenis",
+   "competition": "WTA United Cup",
+   "competitionId": "wta",
+   "kickoff": "2027-01-01T12:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Çeyrek Final Yayın 1"
+   "home": "M.Chwalinska",
+   "away": "B.Bencic"
+  },
+  {
+   "id": "se-503756",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-01T14:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "H.Hurkacz",
+   "away": "J.Kym"
   },
   {
    "id": "se-503329",
@@ -159,6 +223,36 @@ GM_REGISTER_DAY({
    ],
    "home": "Millwall",
    "away": "Wolves"
+  },
+  {
+   "id": "se-503330",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2027-01-01T15:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Çeyrek Final Yayın 1"
+  },
+  {
+   "id": "se-503757",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-01T16:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 1"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Karışık Çiftler"
   },
   {
    "id": "se-503334",
@@ -267,9 +361,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Leeds United",
    "away": "Everton"
