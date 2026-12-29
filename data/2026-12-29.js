@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T07:25:12+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T15:12:44+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T07:25:12+03:00",
+ "generatedAt": "2026-12-29T15:12:44+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -401,20 +401,20 @@ GM_REGISTER_DAY({
    "away": "Blackburn"
   },
   {
-   "id": "se-499699",
+   "id": "se-503817",
    "sport": "basketbol",
-   "competition": "Eurocup",
-   "competitionId": "eurocup",
-   "kickoff": "2026-12-29T21:30:00+03:00",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-29T21:00:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "Polonya Basketbol Ligi Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "PAOK",
-   "away": "Bahçeşehir Klj"
+   "home": "Legia Varşova",
+   "away": "Trefl Sopot"
   },
   {
    "id": "se-499698",
@@ -431,6 +431,22 @@ GM_REGISTER_DAY({
    ],
    "home": "JL Bourg",
    "away": "Chemnitz"
+  },
+  {
+   "id": "se-499699",
+   "sport": "basketbol",
+   "competition": "Eurocup",
+   "competitionId": "eurocup",
+   "kickoff": "2026-12-29T21:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "PAOK",
+   "away": "Bahçeşehir Klj"
   },
   {
    "id": "se-497533",
@@ -497,6 +513,56 @@ GM_REGISTER_DAY({
    "away": "R.Joyce"
   },
   {
+   "id": "se-497534",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Baskonia",
+   "away": "Valencia Basket"
+  },
+  {
+   "id": "se-499162",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Hull City",
+   "away": "Leeds United"
+  },
+  {
+   "id": "se-499163",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 4"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "beinsports.com.tr"
+   ],
+   "home": "Tottenham",
+   "away": "Brighton"
+  },
+  {
    "id": "se-499702",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -527,56 +593,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Maxima Roma",
    "away": "BC Siauliai"
-  },
-  {
-   "id": "se-499163",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-29T22:30:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 4"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Tottenham",
-   "away": "Brighton"
-  },
-  {
-   "id": "se-499162",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-29T22:30:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 2"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
-   ],
-   "home": "Hull City",
-   "away": "Leeds United"
-  },
-  {
-   "id": "se-497534",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-29T22:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Baskonia",
-   "away": "Valencia Basket"
   },
   {
    "id": "se-497535",

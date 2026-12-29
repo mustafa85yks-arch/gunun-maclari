@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T07:25:23+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T15:12:54+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-29T07:25:23+03:00",
+ "generatedAt": "2026-12-29T15:12:54+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -252,7 +252,7 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Karışık Çiftler"
+   "title": "Karışık Çiftler Yayın 2"
   },
   {
    "id": "se-503334",

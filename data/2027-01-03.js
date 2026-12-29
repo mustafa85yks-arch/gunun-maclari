@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T07:25:34+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T15:13:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2026-12-29T07:25:34+03:00",
+ "generatedAt": "2026-12-29T15:13:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -285,7 +285,7 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Karışık Çiftler"
+   "title": "Karışık Çiftler Yayın 2"
   },
   {
    "id": "se-503776",
@@ -397,7 +397,7 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Karışık Çiftler"
+   "title": "Karışık Çiftler Yayın 3"
   },
   {
    "id": "se-501763",
@@ -592,7 +592,7 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Karışık Çiftler"
+   "title": "Karışık Çiftler Yayın 4"
   },
   {
    "id": "se-502907",
