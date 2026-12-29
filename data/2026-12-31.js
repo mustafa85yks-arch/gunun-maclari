@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T15:12:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-29T19:54:23+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-31",
- "generatedAt": "2026-12-29T15:12:50+03:00",
+ "generatedAt": "2026-12-29T19:54:23+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -34,22 +34,6 @@ GM_REGISTER_DAY({
    "away": "NO Pelicans"
   },
   {
-   "id": "se-495070",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-31T03:30:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Toronto Raptors",
-   "away": "Washington Wizards"
-  },
-  {
    "id": "se-503344",
    "sport": "basketbol",
    "competition": "NCAA Amerikan Futbolu",
@@ -64,6 +48,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Utah Utes",
    "away": "Miami"
+  },
+  {
+   "id": "se-495070",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-31T03:30:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards"
   },
   {
    "id": "se-495071",
@@ -147,6 +147,51 @@ GM_REGISTER_DAY({
    ],
    "home": "CC Mariners",
    "away": "Melbourne City"
+  },
+  {
+   "id": "se-503833",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-31T14:10:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 142 Elemeleri"
+  },
+  {
+   "id": "se-503834",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-31T15:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar HS 142"
+  },
+  {
+   "id": "se-503835",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2026-12-31T18:15:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 142 Elemeleri"
   },
   {
    "id": "se-495075",
