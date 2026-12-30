@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:56+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T19:44:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2026-12-30T14:41:56+03:00",
+ "generatedAt": "2026-12-30T19:44:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -563,21 +563,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-501622",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
+   "id": "se-501749",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Nilüfer Bld.",
-   "away": "Galatasaray Daikin",
-   "turkish": true
+   "home": "Final Spor",
+   "away": "iLab Basketbol"
   },
   {
    "id": "se-503781",
@@ -645,20 +644,21 @@ GM_REGISTER_DAY({
    "away": "Seydişehir Bld."
   },
   {
-   "id": "se-501749",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
+   "id": "se-501622",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "TRT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Final Spor",
-   "away": "iLab Basketbol"
+   "home": "Nilüfer Bld.",
+   "away": "Galatasaray Daikin",
+   "turkish": true
   },
   {
    "id": "se-501750",
@@ -828,20 +828,20 @@ GM_REGISTER_DAY({
    "away": "Getafe"
   },
   {
-   "id": "se-502821",
-   "sport": "basketbol",
-   "competition": "Fransa Basketbol Ligi LNB",
-   "competitionId": "fransa-basketbol-ligi-lnb",
+   "id": "se-501776",
+   "sport": "voleybol",
+   "competition": "TVF Kadinlar 2. Lig",
+   "competitionId": "tvf-kadinlar-2-lig",
    "kickoff": "2027-01-03T19:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Nancy",
-   "away": "JL Bourg"
+   "home": "Ataşehir Kartalları",
+   "away": "Galatasaray"
   },
   {
    "id": "se-501620",
@@ -861,20 +861,20 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-501776",
-   "sport": "voleybol",
-   "competition": "TVF Kadinlar 2. Lig",
-   "competitionId": "tvf-kadinlar-2-lig",
+   "id": "se-502821",
+   "sport": "basketbol",
+   "competition": "Fransa Basketbol Ligi LNB",
+   "competitionId": "fransa-basketbol-ligi-lnb",
    "kickoff": "2027-01-03T19:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "Euroleague TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Ataşehir Kartalları",
-   "away": "Galatasaray"
+   "home": "Nancy",
+   "away": "JL Bourg"
   },
   {
    "id": "se-503055",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:56+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T19:44:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-05",
- "generatedAt": "2026-12-30T14:41:56+03:00",
+ "generatedAt": "2026-12-30T19:44:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -32,7 +32,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2027-01-05T03:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -56,6 +58,22 @@ GM_REGISTER_DAY({
    ],
    "home": "NO Pelicans",
    "away": "Dallas Mavericks"
+  },
+  {
+   "id": "se-504052",
+   "sport": "amerikan futbolu",
+   "competition": "NFL",
+   "competitionId": "nfl",
+   "kickoff": "2027-01-05T04:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "GB Packers",
+   "away": "Houston Texans"
   },
   {
    "id": "se-503378",

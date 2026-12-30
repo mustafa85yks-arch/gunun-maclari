@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:56+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T19:44:40+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-06",
- "generatedAt": "2026-12-30T14:41:56+03:00",
+ "generatedAt": "2026-12-30T19:44:40+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -58,6 +58,22 @@ GM_REGISTER_DAY({
    "away": "LA Lakers"
   },
   {
+   "id": "se-504053",
+   "sport": "basketbol",
+   "competition": "NCAA",
+   "competitionId": "ncaa",
+   "kickoff": "2027-01-06T03:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Syracuse",
+   "away": "Duke"
+  },
+  {
    "id": "se-503381",
    "sport": "basketbol",
    "competition": "NBA",
@@ -112,7 +128,9 @@ GM_REGISTER_DAY({
    "competitionId": "nba",
    "kickoff": "2027-01-06T04:00:00+03:00",
    "broadcasters": [
-    "Prime Video"
+    "Prime Video",
+    "S Sport Plus",
+    "S Sport"
    ],
    "verification": "tek_kaynak",
    "sources": [
@@ -186,22 +204,6 @@ GM_REGISTER_DAY({
    "away": "Torino"
   },
   {
-   "id": "se-503102",
-   "sport": "futbol",
-   "competition": "İtalya Serie A",
-   "competitionId": "serie-a",
-   "kickoff": "2027-01-06T17:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Lecce",
-   "away": "Parma"
-  },
-  {
    "id": "se-503101",
    "sport": "futbol",
    "competition": "İtalya Serie A",
@@ -216,6 +218,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Frosinone",
    "away": "Bologna"
+  },
+  {
+   "id": "se-503102",
+   "sport": "futbol",
+   "competition": "İtalya Serie A",
+   "competitionId": "serie-a",
+   "kickoff": "2027-01-06T17:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Lecce",
+   "away": "Parma"
   },
   {
    "id": "se-502076",

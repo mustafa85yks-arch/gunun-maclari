@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:50+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T19:44:33+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-02",
- "generatedAt": "2026-12-30T14:41:50+03:00",
+ "generatedAt": "2026-12-30T19:44:33+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -82,22 +82,6 @@ GM_REGISTER_DAY({
    "away": "Orlando Magic"
   },
   {
-   "id": "se-503354",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2027-01-02T04:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Milwaukee Bucks",
-   "away": "Philadelphia 76ers"
-  },
-  {
    "id": "se-503338",
    "sport": "basketbol",
    "competition": "NCAA",
@@ -112,6 +96,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Wake Forest",
    "away": "Texas Longhorns"
+  },
+  {
+   "id": "se-503354",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2027-01-02T04:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Milwaukee Bucks",
+   "away": "Philadelphia 76ers"
   },
   {
    "id": "se-503355",
@@ -196,22 +196,6 @@ GM_REGISTER_DAY({
    "title": "Karışık Çiftler"
   },
   {
-   "id": "se-503762",
-   "sport": "tenis",
-   "competition": "ATP United Cup",
-   "competitionId": "atp",
-   "kickoff": "2027-01-02T07:00:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "F.Cobolli",
-   "away": "H.Rune"
-  },
-  {
    "id": "se-501714",
    "sport": "futbol",
    "competition": "Avustralya A Ligi",
@@ -226,6 +210,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Wellington Phoenix",
    "away": "Newcastle Jets"
+  },
+  {
+   "id": "se-503762",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
+   "kickoff": "2027-01-02T07:00:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "F.Cobolli",
+   "away": "H.Rune"
   },
   {
    "id": "se-503763",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T19:44:25+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-30T14:41:43+03:00",
+ "generatedAt": "2026-12-30T19:44:25+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -240,6 +240,21 @@ GM_REGISTER_DAY({
    "title": "Çeyrek Final Yayın 1"
   },
   {
+   "id": "se-503859",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Trophy",
+   "competitionId": "bisikletli-kros-trophy",
+   "kickoff": "2027-01-01T15:40:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
+  },
+  {
    "id": "se-503757",
    "sport": "tenis",
    "competition": "ATP United Cup",
@@ -253,6 +268,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Karışık Çiftler Yayın 2"
+  },
+  {
+   "id": "se-503860",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Trophy",
+   "competitionId": "bisikletli-kros-trophy",
+   "kickoff": "2027-01-01T16:55:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
   },
   {
    "id": "se-503334",
@@ -269,6 +299,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Wrexham",
    "away": "Bolton Wanderers"
+  },
+  {
+   "id": "se-503861",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2027-01-01T18:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 142"
   },
   {
    "id": "se-501701",

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:39+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T19:44:21+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T14:41:39+03:00",
+ "generatedAt": "2026-12-30T19:44:21+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -245,6 +245,21 @@ GM_REGISTER_DAY({
    "away": "S.Bunting"
   },
   {
+   "id": "se-503858",
+   "sport": "satranç",
+   "competition": "Satranç Şampiyonasi",
+   "competitionId": "satranc-sampiyonasi",
+   "kickoff": "2026-12-30T17:30:00+03:00",
+   "broadcasters": [
+    "TRT Spor Yildiz"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Dünya Hızlı Ve Yıldırım Satranç Şampiyonası"
+  },
+  {
    "id": "se-499704",
    "sport": "basketbol",
    "competition": "Eurocup",
@@ -356,6 +371,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Ratiopharm Ulm",
    "away": "BC Lietkabelis"
+  },
+  {
+   "id": "se-503886",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2026-12-30T21:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dziki Warszawa",
+   "away": "GTK Gliwice"
   },
   {
    "id": "se-499709",
