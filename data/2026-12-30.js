@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T00:01:17+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T04:50:53+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T00:01:17+03:00",
+ "generatedAt": "2026-12-30T04:50:53+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -18,7 +18,23 @@ GM_REGISTER_DAY({
  ],
  "events": [
   {
-   "id": "se-495061",
+   "id": "se-503848",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-30T01:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Littler",
+   "away": "C.Dekker"
+  },
+  {
+   "id": "se-495060",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -30,8 +46,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Charlotte Hornets",
-   "away": "Orlando Magic"
+   "home": "Atlanta Hawks",
+   "away": "Chicago Bulls"
   },
   {
    "id": "se-495062",
@@ -50,7 +66,7 @@ GM_REGISTER_DAY({
    "away": "LA Clippers"
   },
   {
-   "id": "se-495060",
+   "id": "se-495061",
    "sport": "basketbol",
    "competition": "NBA",
    "competitionId": "nba",
@@ -62,8 +78,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Atlanta Hawks",
-   "away": "Chicago Bulls"
+   "home": "Charlotte Hornets",
+   "away": "Orlando Magic"
   },
   {
    "id": "se-495063",
@@ -193,7 +209,40 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 25"
+   "home": "R.Joyce",
+   "away": "D.Chisnall"
+  },
+  {
+   "id": "se-503849",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-30T15:40:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Humphries",
+   "away": "J.Wattimena"
+  },
+  {
+   "id": "se-503850",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-30T15:40:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "R.Smith",
+   "away": "S.Bunting"
   },
   {
    "id": "se-499706",
@@ -340,6 +389,24 @@ GM_REGISTER_DAY({
    "title": "Erkekler"
   },
   {
+   "id": "se-497538",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-30T22:00:00+03:00",
+   "broadcasters": [
+    "S Sport Plus",
+    "S Sport 2"
+   ],
+   "verification": "dogrulandi",
+   "sources": [
+    "sporekrani.com",
+    "ssport.tv"
+   ],
+   "home": "Bayern Münih",
+   "away": "Beşiktaş Fuzul"
+  },
+  {
    "id": "se-497539",
    "sport": "basketbol",
    "competition": "Euroleague",
@@ -400,25 +467,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yayın 26"
-  },
-  {
-   "id": "se-497538",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-30T22:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus",
-    "S Sport 2"
-   ],
-   "verification": "dogrulandi",
-   "sources": [
-    "sporekrani.com",
-    "ssport.tv"
-   ],
-   "home": "Bayern Münih",
-   "away": "Beşiktaş Fuzul"
+   "home": "A.Soutar",
+   "away": "C.Crabtree"
   },
   {
    "id": "se-499167",
@@ -584,6 +634,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Ipswich Town",
    "away": "Chelsea"
+  },
+  {
+   "id": "se-503851",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2026-12-30T23:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "A.Gilding",
+   "away": "M.Schindler"
   }
  ]
 });
