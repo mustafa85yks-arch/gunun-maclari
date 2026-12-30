@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T06:00:38+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:39+03:00) */
 GM_REGISTER_DAY({
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T06:00:38+03:00",
+ "generatedAt": "2026-12-30T14:41:39+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -50,22 +50,6 @@ GM_REGISTER_DAY({
    "away": "Chicago Bulls"
   },
   {
-   "id": "se-495062",
-   "sport": "basketbol",
-   "competition": "NBA",
-   "competitionId": "nba",
-   "kickoff": "2026-12-30T03:00:00+03:00",
-   "broadcasters": [
-    "Prime Video"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Indiana Pacers",
-   "away": "LA Clippers"
-  },
-  {
    "id": "se-495061",
    "sport": "basketbol",
    "competition": "NBA",
@@ -80,6 +64,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Charlotte Hornets",
    "away": "Orlando Magic"
+  },
+  {
+   "id": "se-495062",
+   "sport": "basketbol",
+   "competition": "NBA",
+   "competitionId": "nba",
+   "kickoff": "2026-12-30T03:00:00+03:00",
+   "broadcasters": [
+    "Prime Video"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Indiana Pacers",
+   "away": "LA Clippers"
   },
   {
    "id": "se-495063",
@@ -245,20 +245,20 @@ GM_REGISTER_DAY({
    "away": "S.Bunting"
   },
   {
-   "id": "se-499706",
+   "id": "se-499704",
    "sport": "basketbol",
    "competition": "Eurocup",
    "competitionId": "eurocup",
    "kickoff": "2026-12-30T20:00:00+03:00",
    "broadcasters": [
-    "TRT Spor"
+    "Euroleague TV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Tofaş",
-   "away": "Slask Wroclaw"
+   "home": "Cluj Napoca",
+   "away": "Skyliners Frankfurt"
   },
   {
    "id": "se-499705",
@@ -277,20 +277,20 @@ GM_REGISTER_DAY({
    "away": "SP Burgos"
   },
   {
-   "id": "se-499704",
+   "id": "se-499706",
    "sport": "basketbol",
    "competition": "Eurocup",
    "competitionId": "eurocup",
    "kickoff": "2026-12-30T20:00:00+03:00",
    "broadcasters": [
-    "Euroleague TV"
+    "TRT Spor"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Cluj Napoca",
-   "away": "Skyliners Frankfurt"
+   "home": "Tofaş",
+   "away": "Slask Wroclaw"
   },
   {
    "id": "se-503831",
@@ -471,6 +471,54 @@ GM_REGISTER_DAY({
    "away": "C.Crabtree"
   },
   {
+   "id": "se-497540",
+   "sport": "basketbol",
+   "competition": "Euroleague",
+   "competitionId": "euroleague",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Virtus Bologna",
+   "away": "Olimpia Milano"
+  },
+  {
+   "id": "se-499165",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "broadcasters": [
+    "beIN CONNECT"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Coventry",
+   "away": "Brentford"
+  },
+  {
+   "id": "se-499166",
+   "sport": "futbol",
+   "competition": "İngiltere Premier Lig",
+   "competitionId": "premier-league",
+   "kickoff": "2026-12-30T22:30:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS MAX 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Crystal Palace",
+   "away": "Bournemouth"
+  },
+  {
    "id": "se-499167",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
@@ -486,22 +534,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Fulham",
    "away": "Arsenal"
-  },
-  {
-   "id": "se-499169",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-30T22:30:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS MAX 1"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Newcastle",
-   "away": "Nottingham Forest"
   },
   {
    "id": "se-499168",
@@ -521,52 +553,20 @@ GM_REGISTER_DAY({
    "away": "Sunderland"
   },
   {
-   "id": "se-499166",
+   "id": "se-499169",
    "sport": "futbol",
    "competition": "İngiltere Premier Lig",
    "competitionId": "premier-league",
    "kickoff": "2026-12-30T22:30:00+03:00",
    "broadcasters": [
-    "beIN SPORTS MAX 2"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Crystal Palace",
-   "away": "Bournemouth"
-  },
-  {
-   "id": "se-499165",
-   "sport": "futbol",
-   "competition": "İngiltere Premier Lig",
-   "competitionId": "premier-league",
-   "kickoff": "2026-12-30T22:30:00+03:00",
-   "broadcasters": [
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Coventry",
-   "away": "Brentford"
-  },
-  {
-   "id": "se-497540",
-   "sport": "basketbol",
-   "competition": "Euroleague",
-   "competitionId": "euroleague",
-   "kickoff": "2026-12-30T22:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Virtus Bologna",
-   "away": "Olimpia Milano"
+   "home": "Newcastle",
+   "away": "Nottingham Forest"
   },
   {
    "id": "se-497541",

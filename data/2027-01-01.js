@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T06:00:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T14:41:43+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-30T06:00:43+03:00",
+ "generatedAt": "2026-12-30T14:41:43+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -209,7 +209,7 @@ GM_REGISTER_DAY({
    "away": "J.Kym"
   },
   {
-   "id": "se-503853",
+   "id": "se-503329",
    "sport": "futbol",
    "competition": "İngiltere Championship",
    "competitionId": "ingiltere-championship",
@@ -222,7 +222,7 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "home": "Millwall",
-   "away": "Wolverhampton"
+   "away": "Wolves"
   },
   {
    "id": "se-503330",
@@ -238,22 +238,6 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Çeyrek Final Yayın 1"
-  },
-  {
-   "id": "se-503329",
-   "sport": "futbol",
-   "competition": "İngiltere Championship",
-   "competitionId": "ingiltere-championship",
-   "kickoff": "2027-01-01T15:30:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Millwall",
-   "away": "Wolves"
   },
   {
    "id": "se-503757",
