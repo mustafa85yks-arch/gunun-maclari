@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T06:03:40+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T15:03:22+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-31T06:03:40+03:00",
+ "generatedAt": "2026-12-31T15:03:22+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -193,6 +193,21 @@ GM_REGISTER_DAY({
    "away": "B.Bencic"
   },
   {
+   "id": "se-504092",
+   "sport": "kayakla atlama",
+   "competition": "Tour de Ski",
+   "competitionId": "tour-de-ski",
+   "kickoff": "2027-01-01T13:40:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Klasik Stil Sprint Elemeleri"
+  },
+  {
    "id": "se-503756",
    "sport": "tenis",
    "competition": "ATP United Cup",
@@ -268,6 +283,21 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Karışık Çiftler Yayın 2"
+  },
+  {
+   "id": "se-504093",
+   "sport": "kayakla atlama",
+   "competition": "Tour de Ski",
+   "competitionId": "tour-de-ski",
+   "kickoff": "2027-01-01T16:05:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Klasik Stil Sprint"
   },
   {
    "id": "se-503860",

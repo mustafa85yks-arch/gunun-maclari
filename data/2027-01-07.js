@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T06:03:53+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T15:03:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-07",
- "generatedAt": "2026-12-31T06:03:53+03:00",
+ "generatedAt": "2026-12-31T15:03:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -223,6 +223,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Zalgiris Kaunas",
    "away": "Paris"
+  },
+  {
+   "id": "se-504115",
+   "sport": "voleybol",
+   "competition": "CEV Erkekler Şampiyonlar Ligi",
+   "competitionId": "cev-erkekler-sampiyonlar-ligi",
+   "kickoff": "2027-01-07T22:15:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Ljubljana",
+   "away": "Galatasaray Madeş"
   },
   {
    "id": "se-503229",

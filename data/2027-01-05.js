@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T06:03:53+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T15:03:34+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-05",
- "generatedAt": "2026-12-31T06:03:53+03:00",
+ "generatedAt": "2026-12-31T15:03:34+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -139,6 +139,22 @@ GM_REGISTER_DAY({
    "home": "Afyon Bld.",
    "away": "Eczacibasi",
    "turkish": true
+  },
+  {
+   "id": "se-504113",
+   "sport": "voleybol",
+   "competition": "CEV Erkekler Şampiyonlar Ligi",
+   "competitionId": "cev-erkekler-sampiyonlar-ligi",
+   "kickoff": "2027-01-05T20:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Dinamo Bükreş",
+   "away": "Ziraat Bankkart"
   },
   {
    "id": "se-503097",
@@ -319,6 +335,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Milan",
    "away": "Fiorentina"
+  },
+  {
+   "id": "se-504114",
+   "sport": "voleybol",
+   "competition": "CEV Erkekler Şampiyonlar Ligi",
+   "competitionId": "cev-erkekler-sampiyonlar-ligi",
+   "kickoff": "2027-01-05T23:00:00+03:00",
+   "broadcasters": [
+    "CEV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Montpellier",
+   "away": "Perugia"
   },
   {
    "id": "se-503151",
