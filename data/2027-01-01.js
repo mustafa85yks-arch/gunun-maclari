@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-30T23:31:09+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T04:39:13+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-30T23:31:09+03:00",
+ "generatedAt": "2026-12-31T04:39:13+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -406,10 +406,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Leeds United",
    "away": "Everton"
