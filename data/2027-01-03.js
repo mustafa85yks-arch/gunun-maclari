@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T20:01:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T00:06:47+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2027-01-01T20:01:44+03:00",
+ "generatedAt": "2027-01-02T00:06:47+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -922,10 +922,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Chelsea",
    "away": "Newcastle"
@@ -1182,10 +1181,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Manchester City",
    "away": "Tottenham"
