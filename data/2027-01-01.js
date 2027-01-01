@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T06:14:30+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T15:27:37+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T06:14:30+03:00",
+ "generatedAt": "2027-01-01T15:27:37+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -332,6 +332,21 @@ GM_REGISTER_DAY({
    "away": "R.Smith"
   },
   {
+   "id": "se-503861",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2027-01-01T18:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 142"
+  },
+  {
    "id": "se-503334",
    "sport": "futbol",
    "competition": "İngiltere Championship",
@@ -346,21 +361,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Wrexham",
    "away": "Bolton Wanderers"
-  },
-  {
-   "id": "se-503861",
-   "sport": "kayakla atlama",
-   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
-   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
-   "kickoff": "2027-01-01T18:00:00+03:00",
-   "broadcasters": [
-    "Eurosport"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "title": "Erkekler HS 142"
   },
   {
    "id": "se-501701",

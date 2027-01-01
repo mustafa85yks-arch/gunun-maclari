@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T06:14:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T15:27:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-05",
- "generatedAt": "2027-01-01T06:14:44+03:00",
+ "generatedAt": "2027-01-01T15:27:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -157,20 +157,24 @@ GM_REGISTER_DAY({
    "away": "Ziraat Bankkart"
   },
   {
-   "id": "se-503097",
+   "id": "se-504170",
    "sport": "futbol",
-   "competition": "İtalya Serie A",
-   "competitionId": "serie-a",
+   "competition": "TFF Süper Kupa",
+   "competitionId": "tff-super-kupa",
    "kickoff": "2027-01-05T20:30:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "ATV"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Genoa",
-   "away": "Monza"
+   "home": "Trabzonspor",
+   "away": "Fenerbahçe",
+   "turkish": true,
+   "tags": [
+    "derbi"
+   ]
   },
   {
    "id": "se-503098",
@@ -187,6 +191,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Venezia",
    "away": "Roma"
+  },
+  {
+   "id": "se-503097",
+   "sport": "futbol",
+   "competition": "İtalya Serie A",
+   "competitionId": "serie-a",
+   "kickoff": "2027-01-05T20:30:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Genoa",
+   "away": "Monza"
   },
   {
    "id": "se-503483",
@@ -206,7 +226,7 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-503486",
+   "id": "se-503484",
    "sport": "espor",
    "competition": "TEFL Türkiye Espor Futbol Ligi",
    "competitionId": "tefl-turkiye-espor-futbol-ligi",
@@ -218,8 +238,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Beşiktaş",
-   "away": "Kayserispor",
+   "home": "Gaziantep FK",
+   "away": "Trabzonspor",
    "turkish": true
   },
   {
@@ -240,7 +260,7 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-503484",
+   "id": "se-503486",
    "sport": "espor",
    "competition": "TEFL Türkiye Espor Futbol Ligi",
    "competitionId": "tefl-turkiye-espor-futbol-ligi",
@@ -252,8 +272,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Gaziantep FK",
-   "away": "Trabzonspor",
+   "home": "Beşiktaş",
+   "away": "Kayserispor",
    "turkish": true
   },
   {

@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T06:14:44+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T15:27:50+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2027-01-01T06:14:44+03:00",
+ "generatedAt": "2027-01-01T15:27:50+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -320,6 +320,21 @@ GM_REGISTER_DAY({
    "away": "A.Fery"
   },
   {
+   "id": "se-504153",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2027-01-03T11:45:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Slalom Ayak 1"
+  },
+  {
    "id": "se-503779",
    "sport": "tenis",
    "competition": "WTA United Cup",
@@ -383,6 +398,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Fenerbahçe Medicana",
    "away": "Denizli BB"
+  },
+  {
+   "id": "se-504154",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2027-01-03T13:20:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Bayrak"
   },
   {
    "id": "se-503778",
@@ -514,6 +544,21 @@ GM_REGISTER_DAY({
    "away": "Sichuan"
   },
   {
+   "id": "se-504155",
+   "sport": "alp disiplini",
+   "competition": "Alp Disiplini Dünya Kupasi",
+   "competitionId": "alp-disiplini-dunya-kupasi",
+   "kickoff": "2027-01-03T14:55:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler Slalom Ayak 2"
+  },
+  {
    "id": "se-501748",
    "sport": "basketbol",
    "competition": "Basketbol 1. Ligi",
@@ -592,6 +637,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Kağıtspor",
    "away": "Egospor"
+  },
+  {
+   "id": "se-504156",
+   "sport": "kayakla atlama",
+   "competition": "Tour de Ski",
+   "competitionId": "tour-de-ski",
+   "kickoff": "2027-01-03T15:10:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar 15km Serbest Stil Takip"
   },
   {
    "id": "se-501754",
@@ -741,6 +801,36 @@ GM_REGISTER_DAY({
    "away": "Teşvikiye"
   },
   {
+   "id": "se-504157",
+   "sport": "biatlon",
+   "competition": "Biatlon Dünya Kupasi",
+   "competitionId": "biatlon-dunya-kupasi",
+   "kickoff": "2027-01-03T16:00:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar Bayrak"
+  },
+  {
+   "id": "se-504158",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2027-01-03T16:10:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Kadınlar"
+  },
+  {
    "id": "se-501750",
    "sport": "basketbol",
    "competition": "Basketbol 1. Ligi",
@@ -832,10 +922,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Chelsea",
    "away": "Newcastle"
@@ -855,6 +944,36 @@ GM_REGISTER_DAY({
    ],
    "home": "Kütahya Bld.",
    "away": "Manisa BB"
+  },
+  {
+   "id": "se-504159",
+   "sport": "bisiklet",
+   "competition": "Bisikletli Kros Dünya Kupasi",
+   "competitionId": "bisikletli-kros-dunya-kupasi",
+   "kickoff": "2027-01-03T17:00:00+03:00",
+   "broadcasters": [
+    "Eurosport 2"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler"
+  },
+  {
+   "id": "se-504160",
+   "sport": "kayakla atlama",
+   "competition": "Tour de Ski",
+   "competitionId": "tour-de-ski",
+   "kickoff": "2027-01-03T17:30:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler 15km Serbest Stil Takip"
   },
   {
    "id": "se-501752",
@@ -938,6 +1057,21 @@ GM_REGISTER_DAY({
    ],
    "home": "Real Madrid",
    "away": "Getafe"
+  },
+  {
+   "id": "se-504161",
+   "sport": "kayakla atlama",
+   "competition": "Kayakla Atlama 4 Tepe Turnuvasi",
+   "competitionId": "kayakla-atlama-4-tepe-turnuvasi",
+   "kickoff": "2027-01-03T18:20:00+03:00",
+   "broadcasters": [
+    "Eurosport"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "title": "Erkekler HS 128"
   },
   {
    "id": "se-501620",
@@ -1047,10 +1181,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Manchester City",
    "away": "Tottenham"
