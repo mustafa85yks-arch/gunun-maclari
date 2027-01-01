@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T23:45:34+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T04:52:23+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-01",
- "generatedAt": "2026-12-31T23:45:34+03:00",
+ "generatedAt": "2027-01-01T04:52:23+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -252,7 +252,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Çeyrek Final Yayın 1"
+   "home": "A.Soutar",
+   "away": "R.Joyce"
   },
   {
    "id": "se-503859",
@@ -313,6 +314,22 @@ GM_REGISTER_DAY({
     "sporekrani.com"
    ],
    "title": "Erkekler"
+  },
+  {
+   "id": "se-504139",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2027-01-01T17:15:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "G.Anderson",
+   "away": "R.Smith"
   },
   {
    "id": "se-503334",
@@ -425,7 +442,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Çeyrek Final Yayın 2"
+   "home": "L.Humphries",
+   "away": "A.Gilding"
   },
   {
    "id": "se-503137",
@@ -443,6 +461,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Leeds United",
    "away": "Everton"
+  },
+  {
+   "id": "se-504140",
+   "sport": "dart",
+   "competition": "PDC Dünya Dart Şampiyonasi",
+   "competitionId": "pdc-dunya-dart-sampiyonasi",
+   "kickoff": "2027-01-01T23:45:00+03:00",
+   "broadcasters": [
+    "S Sport Plus"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "L.Littler",
+   "away": "R.Cross"
   },
   {
    "id": "se-503337",

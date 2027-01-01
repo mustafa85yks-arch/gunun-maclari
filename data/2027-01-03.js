@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2026-12-31T23:45:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-01T04:52:33+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2026-12-31T23:45:48+03:00",
+ "generatedAt": "2027-01-01T04:52:33+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -336,20 +336,21 @@ GM_REGISTER_DAY({
    "away": "E.Cocciaretto"
   },
   {
-   "id": "se-501770",
-   "sport": "voleybol",
-   "competition": "TVF Kadinlar 1. Lig",
-   "competitionId": "tvf-kadinlar-1-lig",
+   "id": "se-501753",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
    "kickoff": "2027-01-03T13:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "beIN SPORTS 5"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Fenerbahçe Medicana",
-   "away": "Denizli BB"
+   "home": "Petkimspor",
+   "away": "Beşiktaş Fuzul",
+   "turkish": true
   },
   {
    "id": "se-501767",
@@ -368,21 +369,20 @@ GM_REGISTER_DAY({
    "away": "Çankırı Birlik Spor"
   },
   {
-   "id": "se-501753",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "id": "se-501770",
+   "sport": "voleybol",
+   "competition": "TVF Kadinlar 1. Lig",
+   "competitionId": "tvf-kadinlar-1-lig",
    "kickoff": "2027-01-03T13:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Petkimspor",
-   "away": "Beşiktaş Fuzul",
-   "turkish": true
+   "home": "Fenerbahçe Medicana",
+   "away": "Denizli BB"
   },
   {
    "id": "se-503778",
@@ -400,52 +400,20 @@ GM_REGISTER_DAY({
    "title": "Karışık Çiftler Yayın 3"
   },
   {
-   "id": "se-503780",
-   "sport": "tenis",
-   "competition": "ATP United Cup",
-   "competitionId": "atp",
+   "id": "se-501763",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Süper Ligi",
+   "competitionId": "hentbol-kadinlar-super-ligi",
    "kickoff": "2027-01-03T14:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS MAX 1"
+    "THF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "F.Auger Aliassime",
-   "away": "F.Cobolli"
-  },
-  {
-   "id": "se-504106",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
-   "kickoff": "2027-01-03T14:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Antalya Gençlik PB",
-   "away": "İlkler Şehri Uşak"
-  },
-  {
-   "id": "se-504105",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
-   "kickoff": "2027-01-03T14:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Akhisar Bel",
-   "away": "Çorum Bld."
+   "home": "Yozgat GSK",
+   "away": "Yalıkavak"
   },
   {
    "id": "se-502819",
@@ -464,20 +432,52 @@ GM_REGISTER_DAY({
    "away": "Virtus Bologna"
   },
   {
-   "id": "se-501763",
-   "sport": "hentbol",
-   "competition": "Hentbol Kadinlar Süper Ligi",
-   "competitionId": "hentbol-kadinlar-super-ligi",
+   "id": "se-503780",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
    "kickoff": "2027-01-03T14:00:00+03:00",
    "broadcasters": [
-    "THF TV Youtube"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Yozgat GSK",
-   "away": "Yalıkavak"
+   "home": "F.Auger Aliassime",
+   "away": "F.Cobolli"
+  },
+  {
+   "id": "se-504105",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2027-01-03T14:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Akhisar Bel",
+   "away": "Çorum Bld."
+  },
+  {
+   "id": "se-504106",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2027-01-03T14:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Antalya Gençlik PB",
+   "away": "İlkler Şehri Uşak"
   },
   {
    "id": "se-503092",
@@ -530,36 +530,20 @@ GM_REGISTER_DAY({
    "away": "Keçiören Bld"
   },
   {
-   "id": "se-504107",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
+   "id": "se-501764",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Süper Ligi",
+   "competitionId": "hentbol-kadinlar-super-ligi",
    "kickoff": "2027-01-03T15:00:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "THF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Kağıtspor",
-   "away": "Egospor"
-  },
-  {
-   "id": "se-503341",
-   "sport": "futbol",
-   "competition": "İskoçya Premier Lig",
-   "competitionId": "iskocya-premier-lig",
-   "kickoff": "2027-01-03T15:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Glasgow Rangers",
-   "away": "Celtic"
+   "home": "Manisa BB",
+   "away": "Odunpazari"
   },
   {
    "id": "se-501765",
@@ -578,20 +562,36 @@ GM_REGISTER_DAY({
    "away": "Bursa BB"
   },
   {
-   "id": "se-501764",
-   "sport": "hentbol",
-   "competition": "Hentbol Kadinlar Süper Ligi",
-   "competitionId": "hentbol-kadinlar-super-ligi",
+   "id": "se-503341",
+   "sport": "futbol",
+   "competition": "İskoçya Premier Lig",
+   "competitionId": "iskocya-premier-lig",
    "kickoff": "2027-01-03T15:00:00+03:00",
    "broadcasters": [
-    "THF TV Youtube"
+    "S Sport Plus"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Manisa BB",
-   "away": "Odunpazari"
+   "home": "Glasgow Rangers",
+   "away": "Celtic"
+  },
+  {
+   "id": "se-504107",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2027-01-03T15:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Kağıtspor",
+   "away": "Egospor"
   },
   {
    "id": "se-501754",
@@ -611,10 +611,27 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
-   "id": "se-504109",
+   "id": "se-501622",
+   "sport": "voleybol",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
+   "kickoff": "2027-01-03T16:00:00+03:00",
+   "broadcasters": [
+    "TRT Spor"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Nilüfer Bld.",
+   "away": "Galatasaray Daikin",
+   "turkish": true
+  },
+  {
+   "id": "se-501749",
    "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
@@ -623,39 +640,40 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Türk Telekom Gelişim",
-   "away": "Teşvikiye"
+   "home": "Final Spor",
+   "away": "iLab Basketbol"
   },
   {
-   "id": "se-504108",
-   "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
+   "id": "se-501766",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Süper Ligi",
+   "competitionId": "hentbol-kadinlar-super-ligi",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "THF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Konya Gelişim",
-   "away": "Güngören Doruk"
+   "home": "Üsküdar Bld.",
+   "away": "Göztepe"
   },
   {
-   "id": "se-503781",
-   "sport": "tenis",
-   "competition": "ATP United Cup",
-   "competitionId": "atp",
+   "id": "se-501768",
+   "sport": "voleybol",
+   "competition": "TVF Erkekler 2. Lig",
+   "competitionId": "tvf-erkekler-2-lig",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS MAX 1"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Karışık Çiftler Yayın 4"
+   "home": "Maliye Voleybol",
+   "away": "Seydişehir Bld."
   },
   {
    "id": "se-502907",
@@ -676,59 +694,25 @@ GM_REGISTER_DAY({
    "away": "Sevilla"
   },
   {
-   "id": "se-501768",
-   "sport": "voleybol",
-   "competition": "TVF Erkekler 2. Lig",
-   "competitionId": "tvf-erkekler-2-lig",
+   "id": "se-503781",
+   "sport": "tenis",
+   "competition": "ATP United Cup",
+   "competitionId": "atp",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "beIN SPORTS MAX 1"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Maliye Voleybol",
-   "away": "Seydişehir Bld."
+   "title": "Karışık Çiftler Yayın 4"
   },
   {
-   "id": "se-501622",
-   "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
-   "kickoff": "2027-01-03T16:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Nilüfer Bld.",
-   "away": "Galatasaray Daikin",
-   "turkish": true
-  },
-  {
-   "id": "se-501766",
-   "sport": "hentbol",
-   "competition": "Hentbol Kadinlar Süper Ligi",
-   "competitionId": "hentbol-kadinlar-super-ligi",
-   "kickoff": "2027-01-03T16:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Üsküdar Bld.",
-   "away": "Göztepe"
-  },
-  {
-   "id": "se-501749",
+   "id": "se-504108",
    "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
    "kickoff": "2027-01-03T16:00:00+03:00",
    "broadcasters": [
     "TBF TV Youtube"
@@ -737,8 +721,24 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Final Spor",
-   "away": "iLab Basketbol"
+   "home": "Konya Gelişim",
+   "away": "Güngören Doruk"
+  },
+  {
+   "id": "se-504109",
+   "sport": "basketbol",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
+   "kickoff": "2027-01-03T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Türk Telekom Gelişim",
+   "away": "Teşvikiye"
   },
   {
    "id": "se-501750",
@@ -873,20 +873,21 @@ GM_REGISTER_DAY({
    "away": "TED Kolejliler"
   },
   {
-   "id": "se-504112",
+   "id": "se-501755",
    "sport": "basketbol",
-   "competition": "Basketbol 2. Ligi",
-   "competitionId": "basketbol-2-ligi",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
    "kickoff": "2027-01-03T18:00:00+03:00",
    "broadcasters": [
-    "TBF TV Youtube"
+    "beIN SPORTS 5"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Watergarden HT",
-   "away": "Bayrampaşa Bld."
+   "home": "Trabzonspor",
+   "away": "Çayırova Bld.",
+   "turkish": true
   },
   {
    "id": "se-504111",
@@ -905,21 +906,20 @@ GM_REGISTER_DAY({
    "away": "Kerasusspor"
   },
   {
-   "id": "se-501755",
+   "id": "se-504112",
    "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
+   "competition": "Basketbol 2. Ligi",
+   "competitionId": "basketbol-2-ligi",
    "kickoff": "2027-01-03T18:00:00+03:00",
    "broadcasters": [
-    "beIN SPORTS 5"
+    "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Trabzonspor",
-   "away": "Çayırova Bld.",
-   "turkish": true
+   "home": "Watergarden HT",
+   "away": "Bayrampaşa Bld."
   },
   {
    "id": "se-502908",
@@ -940,20 +940,21 @@ GM_REGISTER_DAY({
    "away": "Getafe"
   },
   {
-   "id": "se-501776",
+   "id": "se-501620",
    "sport": "voleybol",
-   "competition": "TVF Kadinlar 2. Lig",
-   "competitionId": "tvf-kadinlar-2-lig",
+   "competition": "TVF Sultanlar Ligi",
+   "competitionId": "sultanlar-ligi",
    "kickoff": "2027-01-03T19:00:00+03:00",
    "broadcasters": [
-    "TVF Voleybol TV Youtube"
+    "TRT Spor Yildiz"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Ataşehir Kartalları",
-   "away": "Galatasaray"
+   "home": "Aras Kargo",
+   "away": "Eczacibasi",
+   "turkish": true
   },
   {
    "id": "se-501760",
@@ -972,21 +973,20 @@ GM_REGISTER_DAY({
    "away": "Kocaeli Akincilar"
   },
   {
-   "id": "se-501620",
+   "id": "se-501776",
    "sport": "voleybol",
-   "competition": "TVF Sultanlar Ligi",
-   "competitionId": "sultanlar-ligi",
+   "competition": "TVF Kadinlar 2. Lig",
+   "competitionId": "tvf-kadinlar-2-lig",
    "kickoff": "2027-01-03T19:00:00+03:00",
    "broadcasters": [
-    "TRT Spor Yildiz"
+    "TVF Voleybol TV Youtube"
    ],
    "verification": "tek_kaynak",
    "sources": [
     "sporekrani.com"
    ],
-   "home": "Aras Kargo",
-   "away": "Eczacibasi",
-   "turkish": true
+   "home": "Ataşehir Kartalları",
+   "away": "Galatasaray"
   },
   {
    "id": "se-502821",
