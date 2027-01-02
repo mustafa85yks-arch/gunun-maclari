@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T00:06:42+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T04:56:24+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T00:06:42+03:00",
+ "generatedAt": "2027-01-02T04:56:24+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -688,11 +688,13 @@ GM_REGISTER_DAY({
    "competitionId": "serie-a",
    "kickoff": "2027-01-02T17:00:00+03:00",
    "broadcasters": [
-    "S Sport Plus"
+    "S Sport Plus",
+    "S Sport 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "ssport.tv"
    ],
    "home": "Fiorentina",
    "away": "Lazio"
@@ -1093,7 +1095,8 @@ GM_REGISTER_DAY({
    "sources": [
     "sporekrani.com"
    ],
-   "title": "Yarı Finaller"
+   "home": "R.Smith",
+   "away": "R.Joyce"
   },
   {
    "id": "se-503091",

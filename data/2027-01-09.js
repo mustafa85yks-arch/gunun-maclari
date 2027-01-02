@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T00:06:47+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T04:56:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-09",
- "generatedAt": "2027-01-02T00:06:47+03:00",
+ "generatedAt": "2027-01-02T04:56:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -469,22 +469,6 @@ GM_REGISTER_DAY({
    "away": "Racing Santander"
   },
   {
-   "id": "se-502402",
-   "sport": "hentbol",
-   "competition": "Hentbol Kadinlar Süper Ligi",
-   "competitionId": "hentbol-kadinlar-super-ligi",
-   "kickoff": "2027-01-09T16:00:00+03:00",
-   "broadcasters": [
-    "THF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Göztepe",
-   "away": "Ortahisar Bld"
-  },
-  {
    "id": "se-502401",
    "sport": "basketbol",
    "competition": "Basketbol 1. Ligi",
@@ -499,6 +483,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Göztepe",
    "away": "OGM Orman"
+  },
+  {
+   "id": "se-502402",
+   "sport": "hentbol",
+   "competition": "Hentbol Kadinlar Süper Ligi",
+   "competitionId": "hentbol-kadinlar-super-ligi",
+   "kickoff": "2027-01-09T16:00:00+03:00",
+   "broadcasters": [
+    "THF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "Ortahisar Bld"
   },
   {
    "id": "se-502400",
@@ -665,23 +665,6 @@ GM_REGISTER_DAY({
    "away": "Augsburg"
   },
   {
-   "id": "se-502410",
-   "sport": "basketbol",
-   "competition": "Basketbol Süper Ligi",
-   "competitionId": "bsl",
-   "kickoff": "2027-01-09T18:00:00+03:00",
-   "broadcasters": [
-    "beIN SPORTS 5"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Bursaspor",
-   "away": "Anadolu Efes",
-   "turkish": true
-  },
-  {
    "id": "se-502411",
    "sport": "voleybol",
    "competition": "TVF Sultanlar Ligi",
@@ -699,6 +682,23 @@ GM_REGISTER_DAY({
    "turkish": true
   },
   {
+   "id": "se-502410",
+   "sport": "basketbol",
+   "competition": "Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2027-01-09T18:00:00+03:00",
+   "broadcasters": [
+    "beIN SPORTS 5"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Bursaspor",
+   "away": "Anadolu Efes",
+   "turkish": true
+  },
+  {
    "id": "se-502915",
    "sport": "futbol",
    "competition": "İspanya La Liga",
@@ -713,24 +713,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Deportivo",
    "away": "Rayo Vallecano"
-  },
-  {
-   "id": "se-501565",
-   "sport": "futbol",
-   "competition": "Trendyol 1. Lig",
-   "competitionId": "1-lig",
-   "kickoff": "2027-01-09T19:00:00+03:00",
-   "broadcasters": [
-    "TRT Spor",
-    "beIN CONNECT"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Manisa FK",
-   "away": "Boluspor",
-   "turkish": true
   },
   {
    "id": "se-501566",

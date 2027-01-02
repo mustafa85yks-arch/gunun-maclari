@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T00:06:47+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T04:56:29+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2027-01-02T00:06:47+03:00",
+ "generatedAt": "2027-01-02T04:56:29+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -32,22 +32,6 @@ GM_REGISTER_DAY({
    ],
    "home": "Denver Nuggets",
    "away": "New York Knicks"
-  },
-  {
-   "id": "se-503340",
-   "sport": "basketbol",
-   "competition": "NCAA",
-   "competitionId": "ncaa",
-   "kickoff": "2027-01-03T02:00:00+03:00",
-   "broadcasters": [
-    "S Sport Plus"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Texas Longhorns",
-   "away": "Florida Gators"
   },
   {
    "id": "se-503770",
@@ -922,9 +906,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Chelsea",
    "away": "Newcastle"
@@ -1181,9 +1166,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 3"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Manchester City",
    "away": "Tottenham"
