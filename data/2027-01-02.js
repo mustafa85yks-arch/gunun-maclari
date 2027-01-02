@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T05:55:43+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T14:15:06+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T05:55:43+03:00",
+ "generatedAt": "2027-01-02T14:15:06+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -503,6 +503,22 @@ GM_REGISTER_DAY({
    "away": "Genoa"
   },
   {
+   "id": "se-504189",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2027-01-02T14:30:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Gornik Walbrzych",
+   "away": "Czarni Slupsk"
+  },
+  {
    "id": "se-504097",
    "sport": "alp disiplini",
    "competition": "Alp Disiplini Dünya Kupasi",
@@ -714,6 +730,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Torino",
    "away": "Venezia"
+  },
+  {
+   "id": "se-504190",
+   "sport": "basketbol",
+   "competition": "Polonya Basketbol Ligi",
+   "competitionId": "polonya-basketbol-ligi",
+   "kickoff": "2027-01-02T17:00:00+03:00",
+   "broadcasters": [
+    "Polonya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Twarde Pierniki Torun",
+   "away": "Dziki Warszawa"
   },
   {
    "id": "se-504100",
@@ -1081,6 +1113,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Charlotte Hornets",
    "away": "Cleveland Cavaliers"
+  },
+  {
+   "id": "se-504191",
+   "sport": "basketbol",
+   "competition": "İtalya Basketbol Ligi",
+   "competitionId": "italya-basketbol-ligi",
+   "kickoff": "2027-01-02T22:00:00+03:00",
+   "broadcasters": [
+    "İtalya Basketbol Ligi Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Reggiana",
+   "away": "BC Roma"
   },
   {
    "id": "se-503332",

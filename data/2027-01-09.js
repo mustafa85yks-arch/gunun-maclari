@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T05:55:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T14:15:11+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-09",
- "generatedAt": "2027-01-02T05:55:48+03:00",
+ "generatedAt": "2027-01-02T14:15:11+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -469,22 +469,6 @@ GM_REGISTER_DAY({
    "away": "Racing Santander"
   },
   {
-   "id": "se-502401",
-   "sport": "basketbol",
-   "competition": "Basketbol 1. Ligi",
-   "competitionId": "basketbol-1-ligi",
-   "kickoff": "2027-01-09T16:00:00+03:00",
-   "broadcasters": [
-    "TBF TV Youtube"
-   ],
-   "verification": "tek_kaynak",
-   "sources": [
-    "sporekrani.com"
-   ],
-   "home": "Göztepe",
-   "away": "OGM Orman"
-  },
-  {
    "id": "se-502402",
    "sport": "hentbol",
    "competition": "Hentbol Kadinlar Süper Ligi",
@@ -499,6 +483,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Göztepe",
    "away": "Ortahisar Bld"
+  },
+  {
+   "id": "se-502401",
+   "sport": "basketbol",
+   "competition": "Basketbol 1. Ligi",
+   "competitionId": "basketbol-1-ligi",
+   "kickoff": "2027-01-09T16:00:00+03:00",
+   "broadcasters": [
+    "TBF TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Göztepe",
+   "away": "OGM Orman"
   },
   {
    "id": "se-502400",
@@ -567,6 +567,22 @@ GM_REGISTER_DAY({
    ],
    "home": "Mersin Spor",
    "away": "Ankaragücü"
+  },
+  {
+   "id": "se-502442",
+   "sport": "voleybol",
+   "competition": "TVF Kadinlar 2. Lig",
+   "competitionId": "tvf-kadinlar-2-lig",
+   "kickoff": "2027-01-09T17:00:00+03:00",
+   "broadcasters": [
+    "TVF Voleybol TV Youtube"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Galatasaray",
+   "away": "Alp Spor"
   },
   {
    "id": "se-503107",

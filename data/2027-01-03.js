@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T05:55:48+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T14:15:11+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2027-01-02T05:55:48+03:00",
+ "generatedAt": "2027-01-02T14:15:11+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -84,7 +84,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-503361",
    "sport": "basketbol",
-   "competition": "NBA  BasketbolOyna",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2027-01-03T03:30:00+03:00",
    "broadcasters": [
@@ -164,7 +164,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-503365",
    "sport": "basketbol",
-   "competition": "NBA  BasketbolOyna",
+   "competition": "NBA",
    "competitionId": "nba",
    "kickoff": "2027-01-03T05:00:00+03:00",
    "broadcasters": [
@@ -333,6 +333,23 @@ GM_REGISTER_DAY({
    ],
    "home": "V.Mboko",
    "away": "E.Cocciaretto"
+  },
+  {
+   "id": "se-504195",
+   "sport": "basketbol",
+   "competition": "Tekerlekli Sandalye Basketbol Süper Ligi",
+   "competitionId": "bsl",
+   "kickoff": "2027-01-03T12:00:00+03:00",
+   "broadcasters": [
+    "FB TV"
+   ],
+   "verification": "tek_kaynak",
+   "sources": [
+    "sporekrani.com"
+   ],
+   "home": "Fenerbahçe İstanbul Jet",
+   "away": "Pamukkale Bld.",
+   "turkish": true
   },
   {
    "id": "se-501753",
@@ -837,6 +854,7 @@ GM_REGISTER_DAY({
    "competitionId": "basketbol-1-ligi",
    "kickoff": "2027-01-03T16:30:00+03:00",
    "broadcasters": [
+    "FB TV",
     "TBF TV Youtube"
    ],
    "verification": "tek_kaynak",
@@ -1149,9 +1167,10 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "tek_kaynak",
+   "verification": "dogrulandi",
    "sources": [
-    "sporekrani.com"
+    "sporekrani.com",
+    "beinsports.com.tr"
    ],
    "home": "Paris FC",
    "away": "Le Havre"
