@@ -1,7 +1,7 @@
-/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T04:56:29+03:00) */
+/* Otomatik üretildi: scripts/veri_cek.py (2027-01-02T05:55:48+03:00) */
 GM_REGISTER_DAY({
  "date": "2027-01-03",
- "generatedAt": "2027-01-02T04:56:29+03:00",
+ "generatedAt": "2027-01-02T05:55:48+03:00",
  "sources": [
   {
    "name": "sporekrani.com",
@@ -84,7 +84,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-503361",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  BasketbolOyna",
    "competitionId": "nba",
    "kickoff": "2027-01-03T03:30:00+03:00",
    "broadcasters": [
@@ -164,7 +164,7 @@ GM_REGISTER_DAY({
   {
    "id": "se-503365",
    "sport": "basketbol",
-   "competition": "NBA",
+   "competition": "NBA  BasketbolOyna",
    "competitionId": "nba",
    "kickoff": "2027-01-03T05:00:00+03:00",
    "broadcasters": [
@@ -1149,10 +1149,9 @@ GM_REGISTER_DAY({
    "broadcasters": [
     "beIN SPORTS 2"
    ],
-   "verification": "dogrulandi",
+   "verification": "tek_kaynak",
    "sources": [
-    "sporekrani.com",
-    "beinsports.com.tr"
+    "sporekrani.com"
    ],
    "home": "Paris FC",
    "away": "Le Havre"
